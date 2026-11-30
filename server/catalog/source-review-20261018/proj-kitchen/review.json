@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-10-18T06:07:51.627Z",
+  "website": "https://proj.kitchen/",
+  "repository": "https://github.com/chenranj/proj.kitchen",
+  "revision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+  "recipeCount": 341,
+  "liveRecipeCount": 341,
+  "liveMatchesPinnedRecipeObjects": true,
+  "softwareLicense": "MIT",
+  "recipeContentLicense": "MIT, explicitly applies to repository recipes in Guidelines.tsx",
+  "licenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+  "licenseSha256": "124b747b3b607ac9dba2fec6acb8ebf205719c1cb58ab8fc07a31dbb3e69ae04",
+  "recipeLicenseEvidenceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/src/pages/Guidelines.tsx#L40-L42",
+  "attribution": "Copyright (c) 2026 Open Kitchen Contributors. Preserve MIT copyright and permission text.",
+  "publicDataEndpoints": [
+    "https://proj.kitchen/api/recipes",
+    "https://proj.kitchen/api/recipes/{id}",
+    "https://proj.kitchen/api/all-recipes.json"
+  ],
+  "pinnedDataPath": "https://github.com/chenranj/proj.kitchen/tree/faa89fa8008a87b45c264078a3c960deb5470f05/recipes",
+  "howtocookSourceRevisionCompared": "743d7f46b7644c43673e0b2e255c745f6fa8ca5e",
+  "howtocookTransformationCount": 336,
+  "independentJsonCandidateCount": 5,
+  "unmatchedCount": 0,
+  "categoryCounts": {
+    "饮品": 18,
+    "家常菜": 3,
+    "川菜": 2,
+    "素菜": 57,
+    "主食": 57,
+    "荤菜": 100,
+    "半成品加工": 9,
+    "汤与粥": 18,
+    "甜品": 18,
+    "早餐": 24,
+    "水产": 27,
+    "调味品": 8
+  },
+  "dataCautions": [
+    "336 JSON derive from HowToCook; use original Markdown and existing stronger importer instead of importing this mirror again.",
+    "Mirror categories are dish types, not reliable diet types: 上汤娃娃菜 is labeled 素菜 but contains luncheon meat.",
+    "Mirror parser may omit ingredients appearing outside calculation section, and includes Markdown image references as steps.",
+    "Five independently worded JSON candidates have an explicit recipe-content MIT grant, but four omit oil/water/salt appearing in their own steps; supplement only from original text, never invent quantities.",
+    "No nutrition data in these five candidates. None should be made eligible for nutrition-based selection without separate complete formulation review.",
+    "The footer calls upstream HowToCook MIT; that is inaccurate for the compared upstream snapshot, whose own LICENSE is Unlicense. Preserve upstream licensing separately."
+  ]
+}

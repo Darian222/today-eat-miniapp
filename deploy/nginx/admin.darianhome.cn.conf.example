@@ -1,0 +1,81 @@
+# Standalone virtual host for the recipe administration service.
+# Add the DNS A record "admin" for this server before enabling this file.
+# Obtain the Certbot certificate for admin.darianhome.cn first.
+# These paths match the confirmed certificate lineage on this server.
+# Keep the existing darianhome.cn / www.darianhome.cn virtual hosts unchanged.
+# The Node service must already listen on 127.0.0.1:3000, with a persistent
+# ADMIN_TOKEN of at least 9 characters; do not publish a token in this file.
+
+server {
+    listen 80;
+    server_name admin.darianhome.cn;
+
+    # Keep HTTP-01 certificate renewal reachable without a redirect.
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/lib/today-eat-acme;
+        default_type text/plain;
+        try_files $uri =404;
+    }
+
+    location / {
+        return 301 https://admin.darianhome.cn$request_uri;
+    }
+}
+
+server {
+    listen 443 ssl;
+    server_name admin.darianhome.cn;
+
+    # Compress the recipe JSON and static assets transferred during login.
+    gzip on;
+    gzip_types application/json text/javascript application/javascript text/css;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_comp_level 5;
+    gzip_proxied no-store private auth;
+
+    ssl_certificate /etc/letsencrypt/live/admin.darianhome.cn/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/admin.darianhome.cn/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+
+    # Match the application's maximum recipe-import JSON body size (5 MiB).
+    client_max_body_size 5m;
+
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
+    proxy_set_header Host $host;
+    proxy_set_header Authorization $http_authorization;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_read_timeout 60s;
+
+    location = / {
+        return 302 /admin/;
+    }
+
+    location = /admin {
+        return 302 /admin/;
+    }
+
+    location ^~ /admin/ {
+        # No trailing URI: preserve /admin/ for HTML, CSS and JavaScript.
+        proxy_pass http://127.0.0.1:3000;
+    }
+
+    location ^~ /api/admin/ {
+        # The application still checks ADMIN_TOKEN for every admin API call.
+        proxy_pass http://127.0.0.1:3000;
+    }
+
+    location ^~ /api/ {
+        # Preserve the full URI and Authorization header for mini-program APIs.
+        # The more specific /api/admin/ location and backend admin auth remain.
+        proxy_pass http://127.0.0.1:3000;
+    }
+
+    # Unrelated paths stay unavailable; Node remains bound to loopback only.
+    location / {
+        return 404;
+    }
+}

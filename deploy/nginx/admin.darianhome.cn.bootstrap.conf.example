@@ -1,0 +1,16 @@
+# Temporary HTTP-only virtual host for ACME validation.
+# Do not expose the administration login or API until HTTPS is configured.
+server {
+    listen 80;
+    server_name admin.darianhome.cn;
+
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/lib/today-eat-acme;
+        default_type text/plain;
+        try_files $uri =404;
+    }
+
+    location / {
+        return 404;
+    }
+}

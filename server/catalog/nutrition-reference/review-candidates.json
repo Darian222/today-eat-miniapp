@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "description": "对少量具体配方的人工可审核缺口清单。未提供实测克重和熟成品重量，不生成完整草稿。",
+  "items": [
+    {
+      "recipeId": 60,
+      "reviewIssues": [
+        { "code": "UNCONFIRMED_EDIBLE_WEIGHT", "original": "鸡蛋 1 个（约 60g ）", "message": "原文约60g未说明是否包含蛋壳，不把带壳重量当可食蛋液重量。" },
+        { "code": "RECIPE_INGREDIENT_DUPLICATION", "message": "原料清单还含‘原文必备：新鲜鸡蛋’和器具，需明确同一鸡蛋不重复计量，分别排除器具及非食用煮蛋/冷却用水。" }
+      ]
+    },
+    {
+      "recipeId": 62,
+      "reviewIssues": [
+        { "code": "UNKNOWN_SEASONING_GRAMS", "original": "香油 几滴（出锅用）", "message": "几滴香油没有实际克重，不默认0；温水或高汤、可选生抽也须明确选项和实际用量。" }
+      ]
+    },
+    {
+      "recipeId": 184,
+      "reviewIssues": [
+        { "code": "REFERENCE_SPECIES_MISMATCH", "original": "小米 100 克", "message": "USDA SR Legacy Millet, raw (169702)学名为Panicum miliaceum L.；不能作为未核实的中国小米(Setaria italica)参考。" },
+        { "code": "UNCONFIRMED_WATER_SOURCE", "original": "水（山泉水最佳） 2000 克", "message": "山泉水与通用瓶装水矿物质含量不同，未确认来源时不能把钠当0。" },
+        { "code": "MISSING_YIELD", "message": "开盖煮粥有蒸发，原料合计2100g不是已核实的熟成品重量。" }
+      ]
+    },
+    {
+      "recipeId": 261,
+      "reviewIssues": [
+        { "code": "UNCONFIRMED_EDIBLE_WEIGHT", "original": "南瓜 300 g", "message": "原文300g未说明去瓜瓤籽、去皮前后的可食重量；南瓜品种也尚未精确匹配营养参考。" },
+        { "code": "MISSING_YIELD", "message": "蒸锅用水1000ml不是成品可食重量，须排除工艺用水并称成品。" }
+      ]
+    },
+    {
+      "recipeId": 268,
+      "reviewIssues": [
+        { "code": "UNCONFIRMED_EDIBLE_WEIGHT", "original": "西红柿 2 个（每个西红柿约 100g，共 200g）", "message": "配方先标200g，步骤再去皮去蒂；没有去皮去蒂后实际可食克重。" },
+        { "code": "REFERENCE_PREPARATION_MISMATCH", "message": "现有USDA参考是普通生番茄，不声称其与短时烫/烤后去皮番茄完全相同；需审核或补充对应参考。" }
+      ],
+      "excluded": [
+        { "original": "原文必备（未在计算段列明用量）：冰箱", "category": "equipment", "reason": "冰箱是冷藏器具，不作为可食原料。" }
+      ]
+    },
+    {
+      "recipeId": 330,
+      "reviewIssues": [
+        { "code": "UNMATCHED_REFERENCE_IDENTITY", "original": "黑芝麻250克", "message": "黑芝麻身份、带壳/脱壳与烘炒状态须对应来源，不能借用未注明颜色的普通芝麻条目。" },
+        { "code": "UNMATCHED_REFERENCE_IDENTITY", "original": "绵白糖120克", "message": "绵白糖不自动等同颗粒白砂糖；须核对成分及每100克参考。" }
+      ]
+    }
+  ]
+}

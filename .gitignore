@@ -1,0 +1,22 @@
+project.private.config.json
+server/data/
+server/.env
+server/node_modules/
+server/reports/
+*.log
+
+# Local tools and generated artifacts
+.workbuddy/
+.vscode/
+output/
+.codex-build/
+.docx-work/
+.slidep/
+.cloudbase/
+__pycache__/
+*.pyc
+
+# Local credentials
+.env
+.env.*
+!.env.example

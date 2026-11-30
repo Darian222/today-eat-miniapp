@@ -1,0 +1,114 @@
+{
+  "reviewedAt": "2026-10-18T06:25:22.881Z",
+  "repository": "https://github.com/Jumpy-pku/DiNeR",
+  "revision": "b144feaa8969776c2525126e18644ad828161864",
+  "commitDate": "2024-06-07T05:57:42Z",
+  "license": {
+    "githubApiLicense": null,
+    "repositoryLicenseFileFound": false,
+    "readmeExplicitDataLicenseFound": false,
+    "paperLicenseDoesNotAutomaticallyLicenseRepositoryData": true,
+    "decision": "Do not import/re-publish code, glossary or recipe corpus until reuse permission/data license is confirmed."
+  },
+  "purpose": "DIsh NamE Recognition (DiNeR): recipe-instruction to dish-name NLP compositional generalization benchmark.",
+  "paper": {
+    "url": "https://aclanthology.org/2023.emnlp-main.924/",
+    "pdfUrl": "https://aclanthology.org/2023.emnlp-main.924.pdf",
+    "sourceEvidence": {
+      "section": "3.1 Data Preparation",
+      "page": 3,
+      "source": "XIACHUFANG corpus (Liu et al. 2022), derived from real-world xiachufang.com recipes."
+    },
+    "structuredFoodCompositionEvidenceFound": false,
+    "chinaFoodCompositionTable6thEditionEvidenceFound": false,
+    "notes": "The paper describes food/action/flavor glossaries and dish-name parsing. No nutrition table, nutrient units, per-100g edible-portion standard, or reference to the 6th-edition Chinese Food Composition Tables was found in the repository documentation or relevant paper dataset sections."
+  },
+  "data": {
+    "glossary": {
+      "format": "JSON object",
+      "keys": [
+        "food",
+        "action",
+        "flavour"
+      ],
+      "entryCounts": {
+        "food": 535,
+        "action": 40,
+        "flavour": 35
+      },
+      "valueType": "string canonical cluster labels, not nutrient values",
+      "units": null,
+      "per100gEdiblePortion": false
+    },
+    "trainingCorpus": {
+      "upstreamPath": "data/tmcd_data.json",
+      "downloaded": false,
+      "downloadedOnlyGitLfsPointer": true,
+      "declaredBytes": 125564505,
+      "sha256": "aa2465f4e1285a18ed2a9ca7f23b0ba99766dd5d616b9a11241becf1c51d5c02",
+      "readerFields": [
+        "split.instructions",
+        "split.names"
+      ],
+      "caveat": "Field use confirmed by static reading of dataset.py; full training corpus not downloaded or exhaustively inspected."
+    }
+  },
+  "suitability": {
+    "nutritionIngredientReference": false,
+    "recipeNutritionFill": false,
+    "licensedPublishableRecipeSourceConfirmed": false,
+    "potentialResearchRole": "After license confirmation, food synonyms, cooking-action and flavor naming research; unsuitable for calculating recipe energy, protein, fiber or sodium.",
+    "missingForNutrition": [
+      "per-100g nutrient records",
+      "energy and nutrient units",
+      "edible-portion percentage",
+      "raw/cooked food-state identifiers",
+      "reference food code/version",
+      "per-ingredient edible gram quantity and cooking yield/retention basis"
+    ]
+  },
+  "formalDatabaseChanged": false,
+  "upstreamCodeExecuted": false,
+  "files": [
+    {
+      "upstreamPath": "README.md",
+      "localPath": "README.md",
+      "bytes": 2819,
+      "githubBlob": "e3f7f1037493c167aef4d7b8f2aec1ecc0618533",
+      "sha256": "0e60c0ddcd4604d6bba50b170726ac3a7ee433e62a9899c3eb584bd008179981",
+      "url": "https://github.com/Jumpy-pku/DiNeR/blob/b144feaa8969776c2525126e18644ad828161864/README.md"
+    },
+    {
+      "upstreamPath": "dataset.py",
+      "localPath": "dataset.py",
+      "bytes": 4644,
+      "githubBlob": "6d1ebf8b5bde054fec9836ef3ae86064190747d0",
+      "sha256": "dbb3be71e4d27b4b0c3d03bb97c182db700686317f8057d890ca3582f4d1d0c1",
+      "url": "https://github.com/Jumpy-pku/DiNeR/blob/b144feaa8969776c2525126e18644ad828161864/dataset.py"
+    },
+    {
+      "upstreamPath": "data/glossary.json",
+      "localPath": "data/glossary.json",
+      "bytes": 16976,
+      "githubBlob": "7ec85080d2e6d54a14454fea0704bea2ef0c489b",
+      "sha256": "16748cee8ba7f3d1dc63dda1e4b6a186d46aa1f50b7e343e7edb04eeb3d53069",
+      "url": "https://github.com/Jumpy-pku/DiNeR/blob/b144feaa8969776c2525126e18644ad828161864/data/glossary.json"
+    },
+    {
+      "upstreamPath": "data/tmcd_data.json",
+      "localPath": "data/tmcd_data.lfs-pointer.txt",
+      "bytes": 134,
+      "githubBlob": "7b57dac2edc629422c924f009213c8a845ea7832",
+      "sha256": "a2fac49b1f7e24b47b911d4c1f1020f5df65ed1b7ef7a65cee4725fc2b1f9e88",
+      "url": "https://github.com/Jumpy-pku/DiNeR/blob/b144feaa8969776c2525126e18644ad828161864/data/tmcd_data.json"
+    },
+    {
+      "upstreamPath": ".gitattributes",
+      "localPath": ".gitattributes",
+      "bytes": 56,
+      "githubBlob": "e8249f8146a7f63f5e8bd6e78aed8004f0f26181",
+      "sha256": "d999edc3d3d725a74b1476fef05086f32feb84f5f17f7797c659a5d95c4fce2b",
+      "url": "https://github.com/Jumpy-pku/DiNeR/blob/b144feaa8969776c2525126e18644ad828161864/.gitattributes"
+    }
+  ]
+}

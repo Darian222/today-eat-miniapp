@@ -1,0 +1,78 @@
+{
+  "sha": "b144feaa8969776c2525126e18644ad828161864",
+  "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/trees/b144feaa8969776c2525126e18644ad828161864",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8249f8146a7f63f5e8bd6e78aed8004f0f26181",
+      "size": 56,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/e8249f8146a7f63f5e8bd6e78aed8004f0f26181"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3f7f1037493c167aef4d7b8f2aec1ecc0618533",
+      "size": 2819,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/e3f7f1037493c167aef4d7b8f2aec1ecc0618533"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "242a2074ae63aa91bf2d1a2732dd8a284893ae41",
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/trees/242a2074ae63aa91bf2d1a2732dd8a284893ae41"
+    },
+    {
+      "path": "data/glossary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ec85080d2e6d54a14454fea0704bea2ef0c489b",
+      "size": 16976,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/7ec85080d2e6d54a14454fea0704bea2ef0c489b"
+    },
+    {
+      "path": "data/tmcd_data.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b57dac2edc629422c924f009213c8a845ea7832",
+      "size": 134,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/7b57dac2edc629422c924f009213c8a845ea7832"
+    },
+    {
+      "path": "dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d1ebf8b5bde054fec9836ef3ae86064190747d0",
+      "size": 4644,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/6d1ebf8b5bde054fec9836ef3ae86064190747d0"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6630590db9969e433759dc5a369f5afb65918818",
+      "size": 1354,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/6630590db9969e433759dc5a369f5afb65918818"
+    },
+    {
+      "path": "trainer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0d6b72428f563fcb038035b003a87ae73de6611",
+      "size": 10751,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/b0d6b72428f563fcb038035b003a87ae73de6611"
+    },
+    {
+      "path": "utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b77052714c0506aab871a8236c366af253fadd5e",
+      "size": 1583,
+      "url": "https://api.github.com/repos/Jumpy-pku/DiNeR/git/blobs/b77052714c0506aab871a8236c366af253fadd5e"
+    }
+  ],
+  "truncated": false
+}

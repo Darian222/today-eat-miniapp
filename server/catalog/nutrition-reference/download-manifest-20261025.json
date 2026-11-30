@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+  "provider": "USDA FoodData Central",
+  "officialApiGuide": "https://fdc.nal.usda.gov/api-guide/",
+  "officialDataDocumentation": "https://fdc.nal.usda.gov/data-documentation/",
+  "officialDownloads": "https://fdc.nal.usda.gov/download-datasets/",
+  "officialNutrientBasisDocumentation": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+  "nutrientBasisEvidence": "SR Legacy Documentation 4.5, Table 6, Nutr_Val: reported per 100 g edible portion; foodNutrients units are retained individually.",
+  "license": "CC0 1.0",
+  "licenseEvidence": "https://fdc.nal.usda.gov/api-guide/",
+  "accessMethod": "Only the official API Guide exploration credential was used. No private credentials were read or written; request URLs in this manifest omit credentials.",
+  "foodDataRequestCount": 6,
+  "additionalApiSpecificationDocumentRequestCount": 1,
+  "explorationLimit": {
+    "hourly": 30,
+    "daily": 50,
+    "remainingHeaderAtSnapshot": 7
+  },
+  "requestLog": [
+    {
+      "endpoint": "https://api.nal.usda.gov/fdc/v1/foods/search",
+      "parameters": {
+        "query": "egg whole raw fresh",
+        "dataType": [
+          "SR Legacy"
+        ],
+        "pageSize": 5
+      }
+    },
+    {
+      "endpoint": "https://api.nal.usda.gov/fdc/v1/foods",
+      "parameters": {
+        "fdcIds": [
+          171287,
+          169756,
+          168878,
+          170026,
+          170393,
+          168409,
+          170000,
+          169975,
+          171413,
+          168250,
+          170148,
+          172475,
+          172476
+        ],
+        "format": "full"
+      },
+      "purpose": "Identity discovery only; nonmatching candidates not imported."
+    },
+    {
+      "endpoint": "https://api.nal.usda.gov/fdc/v1/foods/search",
+      "parameters": {
+        "query": "Cabbage chinese pe tsai raw",
+        "dataType": [
+          "SR Legacy"
+        ],
+        "pageSize": 5
+      }
+    },
+    {
+      "endpoint": "https://api.nal.usda.gov/fdc/v1/foods/search",
+      "parameters": {
+        "query": "Pork fresh loin tenderloin separable lean only raw",
+        "dataType": [
+          "SR Legacy"
+        ],
+        "pageSize": 5
+      }
+    },
+    {
+      "endpoint": "https://api.nal.usda.gov/fdc/v1/foods/search",
+      "parameters": {
+        "query": "Beef loin top sirloin steak boneless separable lean only trimmed to 0 fat select raw",
+        "dataType": [
+          "SR Legacy"
+        ],
+        "pageSize": 5
+      }
+    },
+    {
+      "endpoint": "https://api.nal.usda.gov/fdc/v1/foods",
+      "parameters": {
+        "fdcIds": [
+          171287,
+          169756,
+          170026,
+          170393,
+          168409,
+          170000,
+          169979,
+          172475,
+          172476,
+          168249,
+          171769,
+          171413
+        ],
+        "format": "full"
+      },
+      "purpose": "Complete unmodified accepted-food response saved as raw snapshot."
+    }
+  ],
+  "apiEndpoint": "https://api.nal.usda.gov/fdc/v1/foods",
+  "httpStatus": 200,
+  "fdcIds": [
+    171287,
+    169756,
+    170026,
+    170393,
+    168409,
+    170000,
+    169979,
+    172475,
+    172476,
+    168249,
+    171769,
+    171413
+  ],
+  "dataType": "SR Legacy",
+  "datasetVersion": "Final release April 2018; FDC publicationDate 2019-04-01",
+  "rawFile": "raw/foods-sr-legacy-20261025.json",
+  "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+  "rawFileBytes": 437525,
+  "previousReferenceCount": 6,
+  "addedReferenceCount": 12,
+  "totalReferenceCount": 18,
+  "retainedOriginalItemsCanonicalSha256": "47a8fbde7a7260eb4b61724f26c68a0dee2415172ac539034e107d2d892dcdb0",
+  "retainedOriginalItemsCanonicalEncoding": "UTF-8 JSON, ensure_ascii=false, separators=(comma,colon), original item order",
+  "nutrientBasis": "Six explicitly present source values per 100 g edible portion. A source-provided zero is retained with its derivation. Any missing amount is unknown and prevents import. No inferred zero or unit conversion.",
+  "sourceCautions": [
+    "These historical US reference foods are not a Chinese national ingredient composition table and are not new laboratory measurements.",
+    "No recipe, production database, serving size, cooking yield, or retained oil/stock amount is modified or automatically inferred.",
+    "Both tofu entries retain calcium sulfate preparation and original water content; additional pressing/draining or different coagulants require a different verified reference.",
+    "Pork and beef references are exact cuts and trimming states; the beef entry also requires the stated USDA Select grade."
+  ],
+  "excludedDiscoveryCandidates": [
+    {
+      "fdcId": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked",
+      "reason": "Cooked enriched rice is not the requested dry unenriched white rice."
+    },
+    {
+      "fdcId": 169975,
+      "description": "Cabbage, raw",
+      "reason": "Generic cabbage is not a verified pe-tsai Chinese cabbage identity."
+    },
+    {
+      "fdcId": 168250,
+      "description": "Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted",
+      "reason": "Cooked roasted pork does not match raw pork ingredient."
+    },
+    {
+      "fdcId": 170148,
+      "description": "Seeds, hemp seed, hulled",
+      "reason": "Not a beef reference; rejected on full official identity."
+    }
+  ]
+}

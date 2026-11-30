@@ -1,0 +1,365 @@
+{
+  "repository": "https://github.com/chenranj/proj.kitchen",
+  "revision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+  "license": "MIT",
+  "items": [
+    {
+      "file": "recipes/fanqiechaodan.json",
+      "recipe": {
+        "id": "fanqiechaodan",
+        "name": "番茄炒蛋",
+        "category": "家常菜",
+        "difficulty": "简单",
+        "tools": [
+          "炒锅"
+        ],
+        "ingredients": [
+          {
+            "name": "鸡蛋",
+            "amount": "3个"
+          },
+          {
+            "name": "番茄",
+            "amount": "2个"
+          },
+          {
+            "name": "白糖",
+            "amount": "1茶匙"
+          },
+          {
+            "name": "盐",
+            "amount": "适量"
+          },
+          {
+            "name": "葱花",
+            "amount": "适量"
+          },
+          {
+            "name": "食用油",
+            "amount": "适量"
+          }
+        ],
+        "steps": [
+          "番茄顶部划十字，开水烫30秒后去皮，切成小块。",
+          "鸡蛋打入碗中，加少许盐搅散。",
+          "锅中多放些油烧热，倒入蛋液，待底部凝固后用铲子划散成大块，盛出备用。",
+          "锅中留底油，放入番茄块，中火翻炒至出汁变软。",
+          "加入白糖和盐调味，倒回炒好的鸡蛋翻炒均匀。",
+          "撒上葱花出锅。"
+        ],
+        "tips": "炒蛋时油温要够高，蛋才会蓬松；番茄要炒出汁水味道才好。"
+      },
+      "cuisineGroup": "中华菜谱",
+      "cuisineGroupEvidence": "原始 JSON category: 家常菜",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/fanqiechaodan.json",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "recipeLicenseEvidenceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/src/pages/Guidelines.tsx#L40-L42",
+      "supplementIngredientsFromSteps": [],
+      "nutrition": null,
+      "reviewNote": "仅保留源文字，不推算时间、人数、份量或营养；导入前应按现有菜名/变体/下架状态去重，并复核常规熟食步骤。"
+    },
+    {
+      "file": "recipes/gongbaojiding.json",
+      "recipe": {
+        "id": "gongbaojiding",
+        "name": "宫保鸡丁（鸡胸肉版）",
+        "category": "川菜",
+        "difficulty": "中等",
+        "tools": [
+          "炒锅"
+        ],
+        "ingredients": [
+          {
+            "name": "鸡胸肉",
+            "amount": "300g"
+          },
+          {
+            "name": "花生米",
+            "amount": "50g"
+          },
+          {
+            "name": "干辣椒",
+            "amount": "8个"
+          },
+          {
+            "name": "花椒",
+            "amount": "1茶匙"
+          },
+          {
+            "name": "葱白",
+            "amount": "2根"
+          },
+          {
+            "name": "蒜",
+            "amount": "3瓣"
+          },
+          {
+            "name": "姜",
+            "amount": "3片"
+          },
+          {
+            "name": "生抽",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "香醋",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "白糖",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "水淀粉",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "料酒",
+            "amount": "1汤匙"
+          }
+        ],
+        "steps": [
+          "鸡胸肉切1.5厘米丁，加料酒、生抽、水淀粉抓匀腌制15分钟。",
+          "调碗汁：生抽、香醋、白糖、水淀粉混合均匀。",
+          "花生米小火炒至金黄酥脆，盛出备用。",
+          "锅中油烧至七成热，放入花椒和干辣椒段小火炒香。",
+          "放入鸡丁大火快炒至变色。",
+          "加入姜片、蒜片、葱白段翻炒出香味。",
+          "倒入碗汁快速翻炒均匀，收汁。",
+          "关火后加入花生米翻拌均匀。"
+        ],
+        "tips": "花生米关火后再加，保持酥脆口感；碗汁提前调好可以快速完成出锅。"
+      },
+      "cuisineGroup": "中华菜谱",
+      "cuisineGroupEvidence": "原始 JSON category: 川菜",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/gongbaojiding.json",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "recipeLicenseEvidenceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/src/pages/Guidelines.tsx#L40-L42",
+      "supplementIngredientsFromSteps": [
+        "食用油（原文步骤提及，用量未注明）"
+      ],
+      "nutrition": null,
+      "reviewNote": "仅保留源文字，不推算时间、人数、份量或营养；导入前应按现有菜名/变体/下架状态去重，并复核常规熟食步骤。"
+    },
+    {
+      "file": "recipes/hongshaorou.json",
+      "recipe": {
+        "id": "hongshaorou",
+        "name": "红烧肉",
+        "category": "家常菜",
+        "difficulty": "中等",
+        "tools": [
+          "炒锅",
+          "砂锅"
+        ],
+        "ingredients": [
+          {
+            "name": "五花肉",
+            "amount": "500g"
+          },
+          {
+            "name": "冰糖",
+            "amount": "30g"
+          },
+          {
+            "name": "生抽",
+            "amount": "2汤匙"
+          },
+          {
+            "name": "老抽",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "料酒",
+            "amount": "2汤匙"
+          },
+          {
+            "name": "八角",
+            "amount": "2个"
+          },
+          {
+            "name": "桂皮",
+            "amount": "1小块"
+          },
+          {
+            "name": "姜",
+            "amount": "3片"
+          },
+          {
+            "name": "葱",
+            "amount": "2根"
+          }
+        ],
+        "steps": [
+          "五花肉切成3厘米见方的块，冷水下锅，加料酒焯水3分钟，捞出洗净浮沫。",
+          "锅中放少许油，小火加入冰糖，不断搅拌至糖融化变为枣红色。",
+          "放入五花肉块翻炒均匀，使每块肉都裹上糖色。",
+          "加入姜片、葱段、八角、桂皮炒出香味。",
+          "倒入料酒、生抽、老抽翻炒上色。",
+          "加入没过肉的热水，大火烧开后转小火炖40分钟。",
+          "开盖大火收汁至汤汁浓稠即可。"
+        ],
+        "tips": "焯水时冷水下锅可以更好地去除血沫；炒糖色时全程小火，避免炒糊发苦。"
+      },
+      "cuisineGroup": "中华菜谱",
+      "cuisineGroupEvidence": "原始 JSON category: 家常菜",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/hongshaorou.json",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "recipeLicenseEvidenceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/src/pages/Guidelines.tsx#L40-L42",
+      "supplementIngredientsFromSteps": [
+        "食用油（原文步骤：少许）",
+        "热水（原文步骤：没过肉）"
+      ],
+      "nutrition": null,
+      "reviewNote": "仅保留源文字，不推算时间、人数、份量或营养；导入前应按现有菜名/变体/下架状态去重，并复核常规熟食步骤。"
+    },
+    {
+      "file": "recipes/mapodoufu.json",
+      "recipe": {
+        "id": "mapodoufu",
+        "name": "麻婆豆腐（豆瓣酱版）",
+        "category": "川菜",
+        "difficulty": "中等",
+        "tools": [
+          "炒锅"
+        ],
+        "ingredients": [
+          {
+            "name": "嫩豆腐",
+            "amount": "1盒（约400g）"
+          },
+          {
+            "name": "猪肉末",
+            "amount": "100g"
+          },
+          {
+            "name": "郫县豆瓣酱",
+            "amount": "1.5汤匙"
+          },
+          {
+            "name": "花椒粉",
+            "amount": "1茶匙"
+          },
+          {
+            "name": "干辣椒",
+            "amount": "5个"
+          },
+          {
+            "name": "蒜末",
+            "amount": "3瓣"
+          },
+          {
+            "name": "姜末",
+            "amount": "1茶匙"
+          },
+          {
+            "name": "生抽",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "水淀粉",
+            "amount": "2汤匙"
+          },
+          {
+            "name": "葱花",
+            "amount": "适量"
+          }
+        ],
+        "steps": [
+          "豆腐切成2厘米见方的块，放入加了盐的开水中焯2分钟，捞出沥干。",
+          "锅中放油烧热，放入肉末炒至变色发干。",
+          "加入郫县豆瓣酱、姜末、蒜末、干辣椒炒出红油。",
+          "加入半碗水烧开，放入豆腐块，轻轻推动避免弄碎。",
+          "加生抽调味，小火煮3分钟让豆腐入味。",
+          "倒入水淀粉勾芡，轻轻翻动至汤汁浓稠。",
+          "出锅撒花椒粉和葱花。"
+        ],
+        "tips": "豆腐提前焯水可以去豆腥味，也不容易碎；勾芡后不要大力翻炒。"
+      },
+      "cuisineGroup": "中华菜谱",
+      "cuisineGroupEvidence": "原始 JSON category: 川菜",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/mapodoufu.json",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "recipeLicenseEvidenceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/src/pages/Guidelines.tsx#L40-L42",
+      "supplementIngredientsFromSteps": [
+        "盐（原文步骤提及，用量未注明）",
+        "食用油（原文步骤提及，用量未注明）",
+        "水（原文步骤：半碗）"
+      ],
+      "nutrition": null,
+      "reviewNote": "仅保留源文字，不推算时间、人数、份量或营养；导入前应按现有菜名/变体/下架状态去重，并复核常规熟食步骤。"
+    },
+    {
+      "file": "recipes/tangcupaigu.json",
+      "recipe": {
+        "id": "tangcupaigu",
+        "name": "糖醋排骨（炖煮版）",
+        "category": "家常菜",
+        "difficulty": "中等",
+        "tools": [
+          "炒锅"
+        ],
+        "ingredients": [
+          {
+            "name": "小排",
+            "amount": "500g"
+          },
+          {
+            "name": "白糖",
+            "amount": "3汤匙"
+          },
+          {
+            "name": "香醋",
+            "amount": "2汤匙"
+          },
+          {
+            "name": "生抽",
+            "amount": "2汤匙"
+          },
+          {
+            "name": "料酒",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "番茄酱",
+            "amount": "1汤匙"
+          },
+          {
+            "name": "姜",
+            "amount": "3片"
+          },
+          {
+            "name": "白芝麻",
+            "amount": "适量"
+          }
+        ],
+        "steps": [
+          "小排冷水下锅加料酒和姜片焯水，捞出洗净。",
+          "锅中放少许油，加白糖小火炒至焦糖色。",
+          "放入排骨翻炒上色。",
+          "加入生抽、料酒、番茄酱翻炒均匀。",
+          "加入没过排骨的热水，大火烧开后转小火炖30分钟。",
+          "开盖加入香醋，大火收汁至浓稠。",
+          "撒白芝麻装盘。"
+        ],
+        "tips": "醋要最后加，太早加会挥发掉酸味；收汁时要不停翻动防止粘锅。"
+      },
+      "cuisineGroup": "中华菜谱",
+      "cuisineGroupEvidence": "原始 JSON category: 家常菜",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/tangcupaigu.json",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "recipeLicenseEvidenceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/src/pages/Guidelines.tsx#L40-L42",
+      "supplementIngredientsFromSteps": [
+        "食用油（原文步骤：少许）",
+        "热水（原文步骤：没过排骨）"
+      ],
+      "nutrition": null,
+      "reviewNote": "仅保留源文字，不推算时间、人数、份量或营养；导入前应按现有菜名/变体/下架状态去重，并复核常规熟食步骤。"
+    }
+  ]
+}

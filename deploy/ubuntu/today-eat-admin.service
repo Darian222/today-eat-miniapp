@@ -1,0 +1,24 @@
+[Unit]
+Description=Today Eat recipe administration backend
+After=network.target
+
+[Service]
+Type=simple
+User=today-eat
+Group=today-eat
+WorkingDirectory=/opt/today-eat/app/server
+Environment=NODE_ENV=production
+EnvironmentFile=/opt/today-eat/config/server.env
+ExecStart=/opt/today-eat/runtime/current/bin/node src/index.js
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/today-eat/data
+
+[Install]
+WantedBy=multi-user.target

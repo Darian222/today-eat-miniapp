@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "家庭膳食",
+  "enablePullDownRefresh": true,
+  "backgroundColor": "#F8F5EF",
+  "navigationBarBackgroundColor": "#F8F5EF",
+  "navigationBarTextStyle": "black"
+}

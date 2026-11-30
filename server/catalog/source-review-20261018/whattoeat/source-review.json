@@ -1,0 +1,3792 @@
+{
+  "reviewedAt": "2026-10-18",
+  "repository": "https://github.com/ryanuo/whatToEat",
+  "revision": "346c78e24e6fa09fe6e0b18de59c33bf6e1279f7",
+  "revisionEvidence": "git ls-remote https://github.com/ryanuo/whatToEat.git refs/heads/main",
+  "pinnedIndexUrl": "https://raw.githubusercontent.com/ryanuo/whatToEat/346c78e24e6fa09fe6e0b18de59c33bf6e1279f7/public/recipes.json",
+  "liveIndexUrl": "https://eat.ryanuo.cc/recipes.json",
+  "applicationLicense": {
+    "spdx": "MIT",
+    "retainedFile": "LICENSE",
+    "scope": "Application and associated documentation; no independent attribution of third-party recipe prose is inferred."
+  },
+  "recipeOrigin": {
+    "repository": "https://github.com/Anduin2017/HowToCook",
+    "revision": "743d7f46b7644c43673e0b2e255c745f6fa8ca5e",
+    "license": "Unlicense",
+    "licenseUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/LICENSE",
+    "licenseSha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "evidence": "Pinned README references Anduin2017/HowToCook; all index source paths match that snapshot after one documented path move."
+  },
+  "snapshot": {
+    "README.md": {
+      "bytes": 2065,
+      "sha256": "5a2018f043643a2e6798fda69f6f5f49a7235f8b7024de08fe0fc4053160a7ff"
+    },
+    "LICENSE": {
+      "bytes": 1101,
+      "sha256": "74887e17b7f45ee00743fcabc9a618ececbc9e83cb2999bc564f702d30ce07d3"
+    },
+    "recipes-route.ts": {
+      "bytes": 1172,
+      "sha256": "b7897bb480b95f082f27fa1cde32ce21a951afa6312f2903b8aecbe9277a5b1d"
+    },
+    "recipes.json": {
+      "bytes": 68007,
+      "sha256": "c9574a02f1484a449980e912f0ef6ab4381d0da5ca38fb2f85308cb743e2bfa6"
+    },
+    "live-recipes.json": {
+      "bytes": 68007,
+      "sha256": "c9574a02f1484a449980e912f0ef6ab4381d0da5ca38fb2f85308cb743e2bfa6"
+    }
+  },
+  "indexCount": 373,
+  "liveIndexCount": 373,
+  "liveMatchesPinnedBytes": true,
+  "fields": [
+    "category",
+    "link",
+    "name",
+    "source_path"
+  ],
+  "directSourcePathMatches": 372,
+  "aliasedSourcePathMatches": 1,
+  "unmatched": [],
+  "completeRecipesInIndex": 0,
+  "independentRecipeAdditions": 0,
+  "importDisposition": "Do not import this index as another catalog. It contains names and links only. Canonical HowToCook originals are built once by the HowToCook importer, which handles complete recipe validation and deduplication.",
+  "nutritionPolicy": "No calories, portions, nutrient panels, cuisine, or ingredients inferred from this index.",
+  "imagesDownloaded": 0,
+  "mappings": [
+    {
+      "name": "拔丝土豆",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/拔丝土豆/拔丝土豆.md",
+      "canonicalPath": "dishes/vegetable_dish/拔丝土豆/拔丝土豆.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/拔丝土豆/拔丝土豆.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%8B%94%E4%B8%9D%E5%9C%9F%E8%B1%86/%E6%8B%94%E4%B8%9D%E5%9C%9F%E8%B1%86.md",
+      "pathAlias": false
+    },
+    {
+      "name": "白灼菜心",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/白灼菜心/白灼菜心.md",
+      "canonicalPath": "dishes/vegetable_dish/白灼菜心/白灼菜心.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/白灼菜心/白灼菜心.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83.md",
+      "pathAlias": false
+    },
+    {
+      "name": "包菜炒鸡蛋粉丝",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md",
+      "canonicalPath": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "菠菜炒鸡蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒滑蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/炒滑蛋/炒滑蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/炒滑蛋/炒滑蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/炒滑蛋/炒滑蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%82%92%E6%BB%91%E8%9B%8B/%E7%82%92%E6%BB%91%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒茄子",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/炒茄子.md",
+      "canonicalPath": "dishes/vegetable_dish/炒茄子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/炒茄子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%82%92%E8%8C%84%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒青菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/炒青菜.md",
+      "canonicalPath": "dishes/vegetable_dish/炒青菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/炒青菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%82%92%E9%9D%92%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒土豆和胡萝卜蒸菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/炒土豆和胡萝卜蒸菜.md",
+      "canonicalPath": "dishes/vegetable_dish/炒土豆和胡萝卜蒸菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/炒土豆和胡萝卜蒸菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%82%92%E5%9C%9F%E8%B1%86%E5%92%8C%E8%83%A1%E8%90%9D%E5%8D%9C%E8%92%B8%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "葱煎豆腐",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/葱煎豆腐.md",
+      "canonicalPath": "dishes/vegetable_dish/葱煎豆腐.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/葱煎豆腐.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%91%B1%E7%85%8E%E8%B1%86%E8%85%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "脆皮豆腐",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/脆皮豆腐.md",
+      "canonicalPath": "dishes/vegetable_dish/脆皮豆腐.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/脆皮豆腐.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%84%86%E7%9A%AE%E8%B1%86%E8%85%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "地三鲜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/地三鲜/地三鲜.md",
+      "canonicalPath": "dishes/vegetable_dish/地三鲜/地三鲜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/地三鲜/地三鲜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%9C%B0%E4%B8%89%E9%B2%9C/%E5%9C%B0%E4%B8%89%E9%B2%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "干锅花菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+      "canonicalPath": "dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蚝油三鲜菇",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md",
+      "canonicalPath": "dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/蚝油三鲜菇/蚝油三鲜菇.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87/%E8%9A%9D%E6%B2%B9%E4%B8%89%E9%B2%9C%E8%8F%87.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蚝油生菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/蚝油生菜.md",
+      "canonicalPath": "dishes/vegetable_dish/蚝油生菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/蚝油生菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E7%94%9F%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红烧冬瓜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md",
+      "canonicalPath": "dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红烧茄子",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/红烧茄子.md",
+      "canonicalPath": "dishes/vegetable_dish/红烧茄子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/红烧茄子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E8%8C%84%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "虎皮青椒",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.md",
+      "canonicalPath": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/虎皮青椒/虎皮青椒.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.md",
+      "pathAlias": false
+    },
+    {
+      "name": "话梅煮毛豆",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆.md",
+      "canonicalPath": "dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%AF%9D%E6%A2%85%E7%85%AE%E6%AF%9B%E8%B1%86/%E8%AF%9D%E6%A2%85%E7%85%AE%E6%AF%9B%E8%B1%86.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鸡蛋羹",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md",
+      "canonicalPath": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E9%B8%A1%E8%9B%8B%E7%BE%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "微波炉鸡蛋羹",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/鸡蛋羹/微波炉鸡蛋羹.md",
+      "canonicalPath": "dishes/vegetable_dish/鸡蛋羹/微波炉鸡蛋羹.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/鸡蛋羹/微波炉鸡蛋羹.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E5%BE%AE%E6%B3%A2%E7%82%89%E9%B8%A1%E8%9B%8B%E7%BE%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒸箱鸡蛋羹",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/鸡蛋羹/蒸箱鸡蛋羹.md",
+      "canonicalPath": "dishes/vegetable_dish/鸡蛋羹/蒸箱鸡蛋羹.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/鸡蛋羹/蒸箱鸡蛋羹.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E8%92%B8%E7%AE%B1%E9%B8%A1%E8%9B%8B%E7%BE%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鸡蛋花",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/鸡蛋花/鸡蛋花.md",
+      "canonicalPath": "dishes/vegetable_dish/鸡蛋花/鸡蛋花.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/鸡蛋花/鸡蛋花.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E8%8A%B1/%E9%B8%A1%E8%9B%8B%E8%8A%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鸡蛋火腿炒黄瓜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md",
+      "canonicalPath": "dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%81%AB%E8%85%BF%E7%82%92%E9%BB%84%E7%93%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "茄子炖土豆",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/茄子炖土豆.md",
+      "canonicalPath": "dishes/vegetable_dish/茄子炖土豆.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/茄子炖土豆.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%8C%84%E5%AD%90%E7%82%96%E5%9C%9F%E8%B1%86.md",
+      "pathAlias": false
+    },
+    {
+      "name": "家常日本豆腐",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/家常日本豆腐.md",
+      "canonicalPath": "dishes/vegetable_dish/家常日本豆腐.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/家常日本豆腐.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%AE%B6%E5%B8%B8%E6%97%A5%E6%9C%AC%E8%B1%86%E8%85%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "椒盐玉米",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/椒盐玉米/椒盐玉米.md",
+      "canonicalPath": "dishes/vegetable_dish/椒盐玉米/椒盐玉米.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/椒盐玉米/椒盐玉米.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%A4%92%E7%9B%90%E7%8E%89%E7%B1%B3/%E6%A4%92%E7%9B%90%E7%8E%89%E7%B1%B3.md",
+      "pathAlias": false
+    },
+    {
+      "name": "金钱蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/金钱蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/金钱蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/金钱蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%87%91%E9%92%B1%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "金针菇日本豆腐煲",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/金针菇日本豆腐煲.md",
+      "canonicalPath": "dishes/vegetable_dish/金针菇日本豆腐煲.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/金针菇日本豆腐煲.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%87%91%E9%92%88%E8%8F%87%E6%97%A5%E6%9C%AC%E8%B1%86%E8%85%90%E7%85%B2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "韭菜炒蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/韭菜炒蛋/韭菜炒蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/韭菜炒蛋/韭菜炒蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/韭菜炒蛋/韭菜炒蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%9F%AD%E8%8F%9C%E7%82%92%E8%9B%8B/%E9%9F%AD%E8%8F%9C%E7%82%92%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "烤茄子",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/烤茄子/烤茄子.md",
+      "canonicalPath": "dishes/vegetable_dish/烤茄子/烤茄子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/烤茄子/烤茄子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%83%A4%E8%8C%84%E5%AD%90/%E7%83%A4%E8%8C%84%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "榄菜肉末四季豆",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.md",
+      "canonicalPath": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86.md",
+      "pathAlias": false
+    },
+    {
+      "name": "雷椒皮蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/雷椒皮蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/雷椒皮蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/雷椒皮蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%9B%B7%E6%A4%92%E7%9A%AE%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉拌豆腐",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/凉拌豆腐.md",
+      "canonicalPath": "dishes/vegetable_dish/凉拌豆腐.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/凉拌豆腐.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%B1%86%E8%85%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉拌黄瓜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/凉拌黄瓜.md",
+      "canonicalPath": "dishes/vegetable_dish/凉拌黄瓜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/凉拌黄瓜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E9%BB%84%E7%93%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉拌金针菇",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/凉拌金针菇.md",
+      "canonicalPath": "dishes/vegetable_dish/凉拌金针菇.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/凉拌金针菇.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E9%87%91%E9%92%88%E8%8F%87.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉拌木耳",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/凉拌木耳/凉拌木耳.md",
+      "canonicalPath": "dishes/vegetable_dish/凉拌木耳/凉拌木耳.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/凉拌木耳/凉拌木耳.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉拌莴笋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md",
+      "canonicalPath": "dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/凉拌莴笋/凉拌莴笋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B/%E5%87%89%E6%8B%8C%E8%8E%B4%E7%AC%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉拌油麦菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/凉拌油麦菜.md",
+      "canonicalPath": "dishes/vegetable_dish/凉拌油麦菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/凉拌油麦菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%B2%B9%E9%BA%A6%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "皮蛋豆腐",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/皮蛋豆腐.md",
+      "canonicalPath": "dishes/vegetable_dish/皮蛋豆腐.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/皮蛋豆腐.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%9A%AE%E8%9B%8B%E8%B1%86%E8%85%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒲烧茄子",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/蒲烧茄子.md",
+      "canonicalPath": "dishes/vegetable_dish/蒲烧茄子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/蒲烧茄子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%92%B2%E7%83%A7%E8%8C%84%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "乾隆白菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/乾隆白菜/乾隆白菜.md",
+      "canonicalPath": "dishes/vegetable_dish/乾隆白菜/乾隆白菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/乾隆白菜/乾隆白菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "芹菜拌茶树菇",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/芹菜拌茶树菇/芹菜拌茶树菇.md",
+      "canonicalPath": "dishes/vegetable_dish/芹菜拌茶树菇/芹菜拌茶树菇.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/芹菜拌茶树菇/芹菜拌茶树菇.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%8A%B9%E8%8F%9C%E6%8B%8C%E8%8C%B6%E6%A0%91%E8%8F%87/%E8%8A%B9%E8%8F%9C%E6%8B%8C%E8%8C%B6%E6%A0%91%E8%8F%87.md",
+      "pathAlias": false
+    },
+    {
+      "name": "清炒花菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/清炒花菜.md",
+      "canonicalPath": "dishes/vegetable_dish/清炒花菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/清炒花菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%B8%85%E7%82%92%E8%8A%B1%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "清蒸南瓜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/清蒸南瓜.md",
+      "canonicalPath": "dishes/vegetable_dish/清蒸南瓜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/清蒸南瓜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%B8%85%E8%92%B8%E5%8D%97%E7%93%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "陕北熬豆角",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/陕北熬豆角.md",
+      "canonicalPath": "dishes/vegetable_dish/陕北熬豆角.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/陕北熬豆角.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%99%95%E5%8C%97%E7%86%AC%E8%B1%86%E8%A7%92.md",
+      "pathAlias": false
+    },
+    {
+      "name": "上汤娃娃菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md",
+      "canonicalPath": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "手撕包菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/手撕包菜/手撕包菜.md",
+      "canonicalPath": "dishes/vegetable_dish/手撕包菜/手撕包菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/手撕包菜/手撕包菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "水油焖蔬菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/水油焖蔬菜.md",
+      "canonicalPath": "dishes/vegetable_dish/水油焖蔬菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/水油焖蔬菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%B0%B4%E6%B2%B9%E7%84%96%E8%94%AC%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "松仁玉米",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/松仁玉米.md",
+      "canonicalPath": "dishes/vegetable_dish/松仁玉米.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/松仁玉米.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%9D%BE%E4%BB%81%E7%8E%89%E7%B1%B3.md",
+      "pathAlias": false
+    },
+    {
+      "name": "素炒豆角",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/素炒豆角.md",
+      "canonicalPath": "dishes/vegetable_dish/素炒豆角.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/素炒豆角.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%B4%A0%E7%82%92%E8%B1%86%E8%A7%92.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酸辣土豆丝",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/酸辣土豆丝.md",
+      "canonicalPath": "dishes/vegetable_dish/酸辣土豆丝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/酸辣土豆丝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E9%85%B8%E8%BE%A3%E5%9C%9F%E8%B1%86%E4%B8%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒜蓉炒芹菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md",
+      "canonicalPath": "dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒜蓉空心菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md",
+      "canonicalPath": "dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/蒜蓉西兰花.md",
+      "canonicalPath": "dishes/vegetable_dish/蒜蓉西兰花.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/蒜蓉西兰花.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E8%A5%BF%E5%85%B0%E8%8A%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "糖拌西红柿",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md",
+      "canonicalPath": "dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF.md",
+      "pathAlias": false
+    },
+    {
+      "name": "莴笋叶煎饼",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/莴笋叶煎饼/莴笋叶煎饼.md",
+      "canonicalPath": "dishes/vegetable_dish/莴笋叶煎饼/莴笋叶煎饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/莴笋叶煎饼/莴笋叶煎饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%8E%B4%E7%AC%8B%E5%8F%B6%E7%85%8E%E9%A5%BC/%E8%8E%B4%E7%AC%8B%E5%8F%B6%E7%85%8E%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "西红柿炒鸡蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/西红柿炒鸡蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/西红柿炒鸡蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/西红柿炒鸡蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "西红柿豆腐汤羹",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md",
+      "canonicalPath": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "西葫芦炒鸡蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小炒藕丁",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/小炒藕丁/小炒藕丁.md",
+      "canonicalPath": "dishes/vegetable_dish/小炒藕丁/小炒藕丁.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/小炒藕丁/小炒藕丁.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%B0%8F%E7%82%92%E8%97%95%E4%B8%81/%E5%B0%8F%E7%82%92%E8%97%95%E4%B8%81.md",
+      "pathAlias": false
+    },
+    {
+      "name": "洋葱炒鸡蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/洋葱炒鸡蛋/洋葱炒鸡蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/洋葱炒鸡蛋/洋葱炒鸡蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/洋葱炒鸡蛋/洋葱炒鸡蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%B4%8B%E8%91%B1%E7%82%92%E9%B8%A1%E8%9B%8B/%E6%B4%8B%E8%91%B1%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "印度葫芦丸子",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/印度葫芦丸子.md",
+      "canonicalPath": "dishes/vegetable_dish/印度葫芦丸子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/印度葫芦丸子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%8D%B0%E5%BA%A6%E8%91%AB%E8%8A%A6%E4%B8%B8%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "印度土豆花菜",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/印度土豆花菜.md",
+      "canonicalPath": "dishes/vegetable_dish/印度土豆花菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/印度土豆花菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E5%8D%B0%E5%BA%A6%E5%9C%9F%E8%B1%86%E8%8A%B1%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "油醋爆蛋",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/油醋爆蛋.md",
+      "canonicalPath": "dishes/vegetable_dish/油醋爆蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/油醋爆蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E6%B2%B9%E9%86%8B%E7%88%86%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炸洋葱花",
+      "indexCategory": "素菜",
+      "indexPath": "dishes/vegetable_dish/炸洋葱花/炸洋葱花.md",
+      "canonicalPath": "dishes/vegetable_dish/炸洋葱花/炸洋葱花.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/vegetable_dish/炸洋葱花/炸洋葱花.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/vegetable_dish/%E7%82%B8%E6%B4%8B%E8%91%B1%E8%8A%B1/%E7%82%B8%E6%B4%8B%E8%91%B1%E8%8A%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "奥尔良风味烤鸡腿",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/奥尔良风味烤鸡腿/奥尔良风味烤鸡腿.md",
+      "canonicalPath": "dishes/meat_dish/奥尔良风味烤鸡腿/奥尔良风味烤鸡腿.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/奥尔良风味烤鸡腿/奥尔良风味烤鸡腿.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%A5%A5%E5%B0%94%E8%89%AF%E9%A3%8E%E5%91%B3%E7%83%A4%E9%B8%A1%E8%85%BF/%E5%A5%A5%E5%B0%94%E8%89%AF%E9%A3%8E%E5%91%B3%E7%83%A4%E9%B8%A1%E8%85%BF.md",
+      "pathAlias": false
+    },
+    {
+      "name": "澳门湿版免治牛肉饭",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/澳门湿版免治牛肉饭/澳门湿版免治牛肉饭.md",
+      "canonicalPath": "dishes/meat_dish/澳门湿版免治牛肉饭/澳门湿版免治牛肉饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/澳门湿版免治牛肉饭/澳门湿版免治牛肉饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%BE%B3%E9%97%A8%E6%B9%BF%E7%89%88%E5%85%8D%E6%B2%BB%E7%89%9B%E8%82%89%E9%A5%AD/%E6%BE%B3%E9%97%A8%E6%B9%BF%E7%89%88%E5%85%8D%E6%B2%BB%E7%89%9B%E8%82%89%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "巴基斯坦牛肉咖喱",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/巴基斯坦牛肉咖喱/巴基斯坦牛肉咖喱.md",
+      "canonicalPath": "dishes/meat_dish/巴基斯坦牛肉咖喱/巴基斯坦牛肉咖喱.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/巴基斯坦牛肉咖喱/巴基斯坦牛肉咖喱.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%89%9B%E8%82%89%E5%92%96%E5%96%B1/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%89%9B%E8%82%89%E5%92%96%E5%96%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "白菜猪肉炖粉条",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/白菜猪肉炖粉条.md",
+      "canonicalPath": "dishes/meat_dish/白菜猪肉炖粉条.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/白菜猪肉炖粉条.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%99%BD%E8%8F%9C%E7%8C%AA%E8%82%89%E7%82%96%E7%B2%89%E6%9D%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "豉汁排骨",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/豉汁排骨.md",
+      "canonicalPath": "dishes/meat_dish/豉汁排骨.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/豉汁排骨.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%B1%89%E6%B1%81%E6%8E%92%E9%AA%A8.md",
+      "pathAlias": false
+    },
+    {
+      "name": "豉汁蒸白鱔",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/豉汁蒸白鱔/豉汁蒸白鱔.md",
+      "canonicalPath": "dishes/meat_dish/豉汁蒸白鱔/豉汁蒸白鱔.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/豉汁蒸白鱔/豉汁蒸白鱔.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%B1%89%E6%B1%81%E8%92%B8%E7%99%BD%E9%B1%94/%E8%B1%89%E6%B1%81%E8%92%B8%E7%99%BD%E9%B1%94.md",
+      "pathAlias": false
+    },
+    {
+      "name": "葱烧鸡腿",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/葱烧鸡腿.md",
+      "canonicalPath": "dishes/meat_dish/葱烧鸡腿.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/葱烧鸡腿.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%91%B1%E7%83%A7%E9%B8%A1%E8%85%BF.md",
+      "pathAlias": false
+    },
+    {
+      "name": "带把肘子",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/带把肘子.md",
+      "canonicalPath": "dishes/meat_dish/带把肘子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/带把肘子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B8%A6%E6%8A%8A%E8%82%98%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "冬瓜酿肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/冬瓜酿肉/冬瓜酿肉.md",
+      "canonicalPath": "dishes/meat_dish/冬瓜酿肉/冬瓜酿肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/冬瓜酿肉/冬瓜酿肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "冬瓜桑拿鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/冬瓜桑拿鸡.md",
+      "canonicalPath": "dishes/meat_dish/冬瓜桑拿鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/冬瓜桑拿鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%86%AC%E7%93%9C%E6%A1%91%E6%8B%BF%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "豆豉鲮鱼油麦菜",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜.md",
+      "canonicalPath": "dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "番茄红酱",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/番茄红酱.md",
+      "canonicalPath": "dishes/meat_dish/番茄红酱.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/番茄红酱.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%95%AA%E8%8C%84%E7%BA%A2%E9%85%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "粉蒸肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/粉蒸肉.md",
+      "canonicalPath": "dishes/meat_dish/粉蒸肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/粉蒸肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%B2%89%E8%92%B8%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "腐乳肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/腐乳肉.md",
+      "canonicalPath": "dishes/meat_dish/腐乳肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/腐乳肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%85%90%E4%B9%B3%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "干煸仔鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/干煸仔鸡/干煸仔鸡.md",
+      "canonicalPath": "dishes/meat_dish/干煸仔鸡/干煸仔鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/干煸仔鸡/干煸仔鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B9%B2%E7%85%B8%E4%BB%94%E9%B8%A1/%E5%B9%B2%E7%85%B8%E4%BB%94%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "宫保鸡丁",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
+      "canonicalPath": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/宫保鸡丁/宫保鸡丁.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.md",
+      "pathAlias": false
+    },
+    {
+      "name": "咕噜肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/咕噜肉.md",
+      "canonicalPath": "dishes/meat_dish/咕噜肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/咕噜肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%92%95%E5%99%9C%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "广式萝卜牛腩",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.md",
+      "canonicalPath": "dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "贵州辣子鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/贵州辣子鸡/贵州辣子鸡.md",
+      "canonicalPath": "dishes/meat_dish/贵州辣子鸡/贵州辣子鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/贵州辣子鸡/贵州辣子鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%B4%B5%E5%B7%9E%E8%BE%A3%E5%AD%90%E9%B8%A1/%E8%B4%B5%E5%B7%9E%E8%BE%A3%E5%AD%90%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "桂林十八酿",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/桂林十八酿/桂林十八酿.md",
+      "canonicalPath": "dishes/meat_dish/桂林十八酿/桂林十八酿.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/桂林十八酿/桂林十八酿.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%A1%82%E6%9E%97%E5%8D%81%E5%85%AB%E9%85%BF/%E6%A1%82%E6%9E%97%E5%8D%81%E5%85%AB%E9%85%BF.md",
+      "pathAlias": false
+    },
+    {
+      "name": "荷兰豆炒腊肠",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/荷兰豆炒腊肠/荷兰豆炒腊肠.md",
+      "canonicalPath": "dishes/meat_dish/荷兰豆炒腊肠/荷兰豆炒腊肠.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/荷兰豆炒腊肠/荷兰豆炒腊肠.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%8D%B7%E5%85%B0%E8%B1%86%E7%82%92%E8%85%8A%E8%82%A0/%E8%8D%B7%E5%85%B0%E8%B1%86%E7%82%92%E8%85%8A%E8%82%A0.md",
+      "pathAlias": false
+    },
+    {
+      "name": "黑椒牛柳",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.md",
+      "canonicalPath": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/黑椒牛柳/黑椒牛柳.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红烧鸡翅",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/红烧鸡翅.md",
+      "canonicalPath": "dishes/meat_dish/红烧鸡翅.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/红烧鸡翅.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E9%B8%A1%E7%BF%85.md",
+      "pathAlias": false
+    },
+    {
+      "name": "简易红烧肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/红烧肉/简易红烧肉.md",
+      "canonicalPath": "dishes/meat_dish/红烧肉/简易红烧肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/红烧肉/简易红烧肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E8%82%89/%E7%AE%80%E6%98%93%E7%BA%A2%E7%83%A7%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "南派红烧肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/红烧肉/南派红烧肉.md",
+      "canonicalPath": "dishes/meat_dish/红烧肉/南派红烧肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/红烧肉/南派红烧肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E8%82%89/%E5%8D%97%E6%B4%BE%E7%BA%A2%E7%83%A7%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红烧猪蹄",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/红烧猪蹄/红烧猪蹄.md",
+      "canonicalPath": "dishes/meat_dish/红烧猪蹄/红烧猪蹄.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/红烧猪蹄/红烧猪蹄.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84.md",
+      "pathAlias": false
+    },
+    {
+      "name": "湖南家常红烧肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/湖南家常红烧肉/湖南家常红烧肉.md",
+      "canonicalPath": "dishes/meat_dish/湖南家常红烧肉/湖南家常红烧肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/湖南家常红烧肉/湖南家常红烧肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%B9%96%E5%8D%97%E5%AE%B6%E5%B8%B8%E7%BA%A2%E7%83%A7%E8%82%89/%E6%B9%96%E5%8D%97%E5%AE%B6%E5%B8%B8%E7%BA%A2%E7%83%A7%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "虎皮肘子",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/虎皮肘子.md",
+      "canonicalPath": "dishes/meat_dish/虎皮肘子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/虎皮肘子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%99%8E%E7%9A%AE%E8%82%98%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "黄瓜炒肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/黄瓜炒肉.md",
+      "canonicalPath": "dishes/meat_dish/黄瓜炒肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/黄瓜炒肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%BB%84%E7%93%9C%E7%82%92%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "黄焖鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/黄焖鸡.md",
+      "canonicalPath": "dishes/meat_dish/黄焖鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/黄焖鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%BB%84%E7%84%96%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "黄油鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/黄油鸡.md",
+      "canonicalPath": "dishes/meat_dish/黄油鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/黄油鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%BB%84%E6%B2%B9%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "徽派红烧肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/徽派红烧肉/徽派红烧肉.md",
+      "canonicalPath": "dishes/meat_dish/徽派红烧肉/徽派红烧肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/徽派红烧肉/徽派红烧肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%BE%BD%E6%B4%BE%E7%BA%A2%E7%83%A7%E8%82%89/%E5%BE%BD%E6%B4%BE%E7%BA%A2%E7%83%A7%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "回锅肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/回锅肉/回锅肉.md",
+      "canonicalPath": "dishes/meat_dish/回锅肉/回锅肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/回锅肉/回锅肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%9B%9E%E9%94%85%E8%82%89/%E5%9B%9E%E9%94%85%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "尖椒炒牛肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/尖椒炒牛肉.md",
+      "canonicalPath": "dishes/meat_dish/尖椒炒牛肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/尖椒炒牛肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B0%96%E6%A4%92%E7%82%92%E7%89%9B%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "尖叫牛蛙",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/尖叫牛蛙/尖叫牛蛙.md",
+      "canonicalPath": "dishes/meat_dish/尖叫牛蛙/尖叫牛蛙.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/尖叫牛蛙/尖叫牛蛙.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B0%96%E5%8F%AB%E7%89%9B%E8%9B%99/%E5%B0%96%E5%8F%AB%E7%89%9B%E8%9B%99.md",
+      "pathAlias": false
+    },
+    {
+      "name": "煎烤羊排",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/煎烤羊排/煎烤羊排.md",
+      "canonicalPath": "dishes/meat_dish/煎烤羊排/煎烤羊排.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/煎烤羊排/煎烤羊排.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%85%8E%E7%83%A4%E7%BE%8A%E6%8E%92/%E7%85%8E%E7%83%A4%E7%BE%8A%E6%8E%92.md",
+      "pathAlias": false
+    },
+    {
+      "name": "姜炒鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/姜炒鸡/姜炒鸡.md",
+      "canonicalPath": "dishes/meat_dish/姜炒鸡/姜炒鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/姜炒鸡/姜炒鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%A7%9C%E7%82%92%E9%B8%A1/%E5%A7%9C%E7%82%92%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "姜葱捞鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/姜葱捞鸡/姜葱捞鸡.md",
+      "canonicalPath": "dishes/meat_dish/姜葱捞鸡/姜葱捞鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/姜葱捞鸡/姜葱捞鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1/%E5%A7%9C%E8%91%B1%E6%8D%9E%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酱牛肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/酱牛肉/酱牛肉.md",
+      "canonicalPath": "dishes/meat_dish/酱牛肉/酱牛肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/酱牛肉/酱牛肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%85%B1%E7%89%9B%E8%82%89/%E9%85%B1%E7%89%9B%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酱排骨",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/酱排骨/酱排骨.md",
+      "canonicalPath": "dishes/meat_dish/酱排骨/酱排骨.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/酱排骨/酱排骨.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%85%B1%E6%8E%92%E9%AA%A8/%E9%85%B1%E6%8E%92%E9%AA%A8.md",
+      "pathAlias": false
+    },
+    {
+      "name": "茭白炒肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/茭白炒肉/茭白炒肉.md",
+      "canonicalPath": "dishes/meat_dish/茭白炒肉/茭白炒肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/茭白炒肉/茭白炒肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%8C%AD%E7%99%BD%E7%82%92%E8%82%89/%E8%8C%AD%E7%99%BD%E7%82%92%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "椒盐排条",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/椒盐排条.md",
+      "canonicalPath": "dishes/meat_dish/椒盐排条.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/椒盐排条.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%A4%92%E7%9B%90%E6%8E%92%E6%9D%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "芥末罗氏虾",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/芥末罗氏虾/芥末罗氏虾.md",
+      "canonicalPath": "dishes/meat_dish/芥末罗氏虾/芥末罗氏虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/芥末罗氏虾/芥末罗氏虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%8A%A5%E6%9C%AB%E7%BD%97%E6%B0%8F%E8%99%BE/%E8%8A%A5%E6%9C%AB%E7%BD%97%E6%B0%8F%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "咖喱肥牛",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/咖喱肥牛/咖喱肥牛.md",
+      "canonicalPath": "dishes/meat_dish/咖喱肥牛/咖喱肥牛.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/咖喱肥牛/咖喱肥牛.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%92%96%E5%96%B1%E8%82%A5%E7%89%9B/%E5%92%96%E5%96%B1%E8%82%A5%E7%89%9B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "烤鸡翅",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/烤鸡翅.md",
+      "canonicalPath": "dishes/meat_dish/烤鸡翅.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/烤鸡翅.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%83%A4%E9%B8%A1%E7%BF%85.md",
+      "pathAlias": false
+    },
+    {
+      "name": "可乐鸡翅",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/可乐鸡翅.md",
+      "canonicalPath": "dishes/meat_dish/可乐鸡翅.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/可乐鸡翅.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.md",
+      "pathAlias": false
+    },
+    {
+      "name": "空气炸锅脆皮现腌炸鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/空气炸锅脆皮现腌炸鸡/空气炸锅脆皮现腌炸鸡.md",
+      "canonicalPath": "dishes/meat_dish/空气炸锅脆皮现腌炸鸡/空气炸锅脆皮现腌炸鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/空气炸锅脆皮现腌炸鸡/空气炸锅脆皮现腌炸鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E8%84%86%E7%9A%AE%E7%8E%B0%E8%85%8C%E7%82%B8%E9%B8%A1/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E8%84%86%E7%9A%AE%E7%8E%B0%E8%85%8C%E7%82%B8%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "口水鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/口水鸡/口水鸡.md",
+      "canonicalPath": "dishes/meat_dish/口水鸡/口水鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/口水鸡/口水鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%8F%A3%E6%B0%B4%E9%B8%A1/%E5%8F%A3%E6%B0%B4%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "辣椒炒肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/辣椒炒肉.md",
+      "canonicalPath": "dishes/meat_dish/辣椒炒肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/辣椒炒肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%BE%A3%E6%A4%92%E7%82%92%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "老妈蹄花",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/老妈蹄花/老妈蹄花.md",
+      "canonicalPath": "dishes/meat_dish/老妈蹄花/老妈蹄花.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/老妈蹄花/老妈蹄花.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%80%81%E5%A6%88%E8%B9%84%E8%8A%B1/%E8%80%81%E5%A6%88%E8%B9%84%E8%8A%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "老式锅包肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/老式锅包肉/老式锅包肉.md",
+      "canonicalPath": "dishes/meat_dish/老式锅包肉/老式锅包肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/老式锅包肉/老式锅包肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%80%81%E5%BC%8F%E9%94%85%E5%8C%85%E8%82%89/%E8%80%81%E5%BC%8F%E9%94%85%E5%8C%85%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "冷吃兔",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/冷吃兔.md",
+      "canonicalPath": "dishes/meat_dish/冷吃兔.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/冷吃兔.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%86%B7%E5%90%83%E5%85%94.md",
+      "pathAlias": false
+    },
+    {
+      "name": "荔枝肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/荔枝肉/荔枝肉.md",
+      "canonicalPath": "dishes/meat_dish/荔枝肉/荔枝肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/荔枝肉/荔枝肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%8D%94%E6%9E%9D%E8%82%89/%E8%8D%94%E6%9E%9D%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉拌鸡丝",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.md",
+      "canonicalPath": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "卤菜",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/卤菜/卤菜.md",
+      "canonicalPath": "dishes/meat_dish/卤菜/卤菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/卤菜/卤菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%8D%A4%E8%8F%9C/%E5%8D%A4%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "萝卜炖羊排",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/萝卜炖羊排.md",
+      "canonicalPath": "dishes/meat_dish/萝卜炖羊排.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/萝卜炖羊排.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%90%9D%E5%8D%9C%E7%82%96%E7%BE%8A%E6%8E%92.md",
+      "pathAlias": false
+    },
+    {
+      "name": "麻辣香锅",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/麻辣香锅.md",
+      "canonicalPath": "dishes/meat_dish/麻辣香锅.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/麻辣香锅.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%BA%BB%E8%BE%A3%E9%A6%99%E9%94%85.md",
+      "pathAlias": false
+    },
+    {
+      "name": "麻婆豆腐",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
+      "canonicalPath": "dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/麻婆豆腐/麻婆豆腐.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蚂蚁上树",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/蚂蚁上树.md",
+      "canonicalPath": "dishes/meat_dish/蚂蚁上树.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/蚂蚁上树.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%9A%82%E8%9A%81%E4%B8%8A%E6%A0%91.md",
+      "pathAlias": false
+    },
+    {
+      "name": "梅菜扣肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/梅菜扣肉/梅菜扣肉.md",
+      "canonicalPath": "dishes/meat_dish/梅菜扣肉/梅菜扣肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/梅菜扣肉/梅菜扣肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "奶酪培根通心粉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/奶酪培根通心粉/奶酪培根通心粉.md",
+      "canonicalPath": "dishes/meat_dish/奶酪培根通心粉/奶酪培根通心粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/奶酪培根通心粉/奶酪培根通心粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%A5%B6%E9%85%AA%E5%9F%B9%E6%A0%B9%E9%80%9A%E5%BF%83%E7%B2%89/%E5%A5%B6%E9%85%AA%E5%9F%B9%E6%A0%B9%E9%80%9A%E5%BF%83%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "牛排",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/牛排/牛排.md",
+      "canonicalPath": "dishes/meat_dish/牛排/牛排.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/牛排/牛排.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%89%9B%E6%8E%92/%E7%89%9B%E6%8E%92.md",
+      "pathAlias": false
+    },
+    {
+      "name": "农家一碗香",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/农家一碗香/农家一碗香.md",
+      "canonicalPath": "dishes/meat_dish/农家一碗香/农家一碗香.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/农家一碗香/农家一碗香.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%86%9C%E5%AE%B6%E4%B8%80%E7%A2%97%E9%A6%99/%E5%86%9C%E5%AE%B6%E4%B8%80%E7%A2%97%E9%A6%99.md",
+      "pathAlias": false
+    },
+    {
+      "name": "啤酒鸭",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/啤酒鸭/啤酒鸭.md",
+      "canonicalPath": "dishes/meat_dish/啤酒鸭/啤酒鸭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/啤酒鸭/啤酒鸭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "黔式腊肠娃娃菜",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/黔式腊肠娃娃菜/黔式腊肠娃娃菜.md",
+      "canonicalPath": "dishes/meat_dish/黔式腊肠娃娃菜/黔式腊肠娃娃菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/黔式腊肠娃娃菜/黔式腊肠娃娃菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%BB%94%E5%BC%8F%E8%85%8A%E8%82%A0%E5%A8%83%E5%A8%83%E8%8F%9C/%E9%BB%94%E5%BC%8F%E8%85%8A%E8%82%A0%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "青椒酿",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/青椒酿/青椒酿.md",
+      "canonicalPath": "dishes/meat_dish/青椒酿/青椒酿.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/青椒酿/青椒酿.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%9D%92%E6%A4%92%E9%85%BF/%E9%9D%92%E6%A4%92%E9%85%BF.md",
+      "pathAlias": false
+    },
+    {
+      "name": "青椒土豆炒肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/青椒土豆炒肉/青椒土豆炒肉.md",
+      "canonicalPath": "dishes/meat_dish/青椒土豆炒肉/青椒土豆炒肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/青椒土豆炒肉/青椒土豆炒肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%9D%92%E6%A4%92%E5%9C%9F%E8%B1%86%E7%82%92%E8%82%89/%E9%9D%92%E6%A4%92%E5%9C%9F%E8%B1%86%E7%82%92%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "清蒸鳜鱼",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼.md",
+      "canonicalPath": "dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%B8%85%E8%92%B8%E9%B3%9C%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B3%9C%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "肉饼炖蛋",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/肉饼炖蛋.md",
+      "canonicalPath": "dishes/meat_dish/肉饼炖蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/肉饼炖蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%82%89%E9%A5%BC%E7%82%96%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "杀猪菜",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/杀猪菜.md",
+      "canonicalPath": "dishes/meat_dish/杀猪菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/杀猪菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%9D%80%E7%8C%AA%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "山西过油肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/山西过油肉.md",
+      "canonicalPath": "dishes/meat_dish/山西过油肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/山西过油肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B1%B1%E8%A5%BF%E8%BF%87%E6%B2%B9%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "商芝肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/商芝肉.md",
+      "canonicalPath": "dishes/meat_dish/商芝肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/商芝肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%95%86%E8%8A%9D%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "瘦肉土豆片",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md",
+      "canonicalPath": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87.md",
+      "pathAlias": false
+    },
+    {
+      "name": "水煮牛肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/水煮牛肉/水煮牛肉.md",
+      "canonicalPath": "dishes/meat_dish/水煮牛肉/水煮牛肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/水煮牛肉/水煮牛肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "水煮肉片",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/水煮肉片.md",
+      "canonicalPath": "dishes/meat_dish/水煮肉片.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/水煮肉片.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%B0%B4%E7%85%AE%E8%82%89%E7%89%87.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒜苔炒肉末",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/蒜苔炒肉末.md",
+      "canonicalPath": "dishes/meat_dish/蒜苔炒肉末.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/蒜苔炒肉末.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%92%9C%E8%8B%94%E7%82%92%E8%82%89%E6%9C%AB.md",
+      "pathAlias": false
+    },
+    {
+      "name": "台式卤肉饭",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/台式卤肉饭/台式卤肉饭.md",
+      "canonicalPath": "dishes/meat_dish/台式卤肉饭/台式卤肉饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/台式卤肉饭/台式卤肉饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%8F%B0%E5%BC%8F%E5%8D%A4%E8%82%89%E9%A5%AD/%E5%8F%B0%E5%BC%8F%E5%8D%A4%E8%82%89%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "糖醋里脊",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/糖醋里脊.md",
+      "canonicalPath": "dishes/meat_dish/糖醋里脊.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/糖醋里脊.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%B3%96%E9%86%8B%E9%87%8C%E8%84%8A.md",
+      "pathAlias": false
+    },
+    {
+      "name": "糖醋排骨",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/糖醋排骨/糖醋排骨.md",
+      "canonicalPath": "dishes/meat_dish/糖醋排骨/糖醋排骨.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/糖醋排骨/糖醋排骨.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8.md",
+      "pathAlias": false
+    },
+    {
+      "name": "田螺酿",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/田螺酿/田螺酿.md",
+      "canonicalPath": "dishes/meat_dish/田螺酿/田螺酿.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/田螺酿/田螺酿.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%94%B0%E8%9E%BA%E9%85%BF/%E7%94%B0%E8%9E%BA%E9%85%BF.md",
+      "pathAlias": false
+    },
+    {
+      "name": "甜辣烤全翅",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/甜辣烤全翅.md",
+      "canonicalPath": "dishes/meat_dish/甜辣烤全翅.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/甜辣烤全翅.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%94%9C%E8%BE%A3%E7%83%A4%E5%85%A8%E7%BF%85.md",
+      "pathAlias": false
+    },
+    {
+      "name": "土豆炖排骨",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md",
+      "canonicalPath": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/土豆炖排骨/土豆炖排骨.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.md",
+      "pathAlias": false
+    },
+    {
+      "name": "无骨鸡爪",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/无骨鸡爪/无骨鸡爪.md",
+      "canonicalPath": "dishes/meat_dish/无骨鸡爪/无骨鸡爪.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/无骨鸡爪/无骨鸡爪.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%97%A0%E9%AA%A8%E9%B8%A1%E7%88%AA/%E6%97%A0%E9%AA%A8%E9%B8%A1%E7%88%AA.md",
+      "pathAlias": false
+    },
+    {
+      "name": "西红柿牛腩",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/西红柿牛腩/西红柿牛腩.md",
+      "canonicalPath": "dishes/meat_dish/西红柿牛腩/西红柿牛腩.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/西红柿牛腩/西红柿牛腩.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%89%9B%E8%85%A9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%89%9B%E8%85%A9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "西红柿土豆炖牛肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md",
+      "canonicalPath": "dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/西红柿土豆炖牛肉/西红柿土豆炖牛肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "乡村啤酒鸭",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/乡村啤酒鸭.md",
+      "canonicalPath": "dishes/meat_dish/乡村啤酒鸭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/乡村啤酒鸭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E4%B9%A1%E6%9D%91%E5%95%A4%E9%85%92%E9%B8%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "香干芹菜炒肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md",
+      "canonicalPath": "dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/香干芹菜炒肉/香干芹菜炒肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89/%E9%A6%99%E5%B9%B2%E8%8A%B9%E8%8F%9C%E7%82%92%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "香干肉丝",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/香干肉丝.md",
+      "canonicalPath": "dishes/meat_dish/香干肉丝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/香干肉丝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%82%89%E4%B8%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "香菇滑鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+      "canonicalPath": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "香煎五花肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/香煎五花肉/香煎五花肉.md",
+      "canonicalPath": "dishes/meat_dish/香煎五花肉/香煎五花肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/香煎五花肉/香煎五花肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "香辣鸡爪煲",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md",
+      "canonicalPath": "dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/香辣鸡爪煲/香辣鸡爪煲.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2/%E9%A6%99%E8%BE%A3%E9%B8%A1%E7%88%AA%E7%85%B2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "湘祁米夫鸭",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/湘祁米夫鸭/湘祁米夫鸭.md",
+      "canonicalPath": "dishes/meat_dish/湘祁米夫鸭/湘祁米夫鸭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/湘祁米夫鸭/湘祁米夫鸭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%B9%98%E7%A5%81%E7%B1%B3%E5%A4%AB%E9%B8%AD/%E6%B9%98%E7%A5%81%E7%B1%B3%E5%A4%AB%E9%B8%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小炒黄牛肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.md",
+      "canonicalPath": "dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小炒鸡肝",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/小炒鸡肝/小炒鸡肝.md",
+      "canonicalPath": "dishes/meat_dish/小炒鸡肝/小炒鸡肝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/小炒鸡肝/小炒鸡肝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B0%8F%E7%82%92%E9%B8%A1%E8%82%9D/%E5%B0%8F%E7%82%92%E9%B8%A1%E8%82%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小炒肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/小炒肉.md",
+      "canonicalPath": "dishes/meat_dish/小炒肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/小炒肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B0%8F%E7%82%92%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小米辣炒肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/小米辣炒肉.md",
+      "canonicalPath": "dishes/meat_dish/小米辣炒肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/小米辣炒肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B0%8F%E7%B1%B3%E8%BE%A3%E7%82%92%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小酥肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/小酥肉.md",
+      "canonicalPath": "dishes/meat_dish/小酥肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/小酥肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%B0%8F%E9%85%A5%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "新疆大盘鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md",
+      "canonicalPath": "dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/新疆大盘鸡/新疆大盘鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "血浆鸭",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/血浆鸭/血浆鸭.md",
+      "canonicalPath": "dishes/meat_dish/血浆鸭/血浆鸭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/血浆鸭/血浆鸭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E8%A1%80%E6%B5%86%E9%B8%AD/%E8%A1%80%E6%B5%86%E9%B8%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "羊排焖面",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/羊排焖面/羊排焖面.md",
+      "canonicalPath": "dishes/meat_dish/羊排焖面/羊排焖面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/羊排焖面/羊排焖面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%BE%8A%E6%8E%92%E7%84%96%E9%9D%A2/%E7%BE%8A%E6%8E%92%E7%84%96%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "洋葱炒猪肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/洋葱炒猪肉.md",
+      "canonicalPath": "dishes/meat_dish/洋葱炒猪肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/洋葱炒猪肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%B4%8B%E8%91%B1%E7%82%92%E7%8C%AA%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "意式烤鸡",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/意式烤鸡.md",
+      "canonicalPath": "dishes/meat_dish/意式烤鸡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/意式烤鸡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%84%8F%E5%BC%8F%E7%83%A4%E9%B8%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鱼香茄子",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/鱼香茄子/鱼香茄子.md",
+      "canonicalPath": "dishes/meat_dish/鱼香茄子/鱼香茄子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/鱼香茄子/鱼香茄子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%B1%BC%E9%A6%99%E8%8C%84%E5%AD%90/%E9%B1%BC%E9%A6%99%E8%8C%84%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鱼香肉丝",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/鱼香肉丝.md",
+      "canonicalPath": "dishes/meat_dish/鱼香肉丝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/鱼香肉丝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "枝竹羊腩煲",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/枝竹羊腩煲/枝竹羊腩煲.md",
+      "canonicalPath": "dishes/meat_dish/枝竹羊腩煲/枝竹羊腩煲.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/枝竹羊腩煲/枝竹羊腩煲.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%9E%9D%E7%AB%B9%E7%BE%8A%E8%85%A9%E7%85%B2/%E6%9E%9D%E7%AB%B9%E7%BE%8A%E8%85%A9%E7%85%B2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "猪皮冻",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/猪皮冻/猪皮冻.md",
+      "canonicalPath": "dishes/meat_dish/猪皮冻/猪皮冻.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/猪皮冻/猪皮冻.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%8C%AA%E7%9A%AE%E5%86%BB/%E7%8C%AA%E7%9A%AE%E5%86%BB.md",
+      "pathAlias": false
+    },
+    {
+      "name": "猪肉烩酸菜",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/猪肉烩酸菜.md",
+      "canonicalPath": "dishes/meat_dish/猪肉烩酸菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/猪肉烩酸菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E7%8C%AA%E8%82%89%E7%83%A9%E9%85%B8%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "柱候牛腩",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/柱候牛腩/柱候牛腩.md",
+      "canonicalPath": "dishes/meat_dish/柱候牛腩/柱候牛腩.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/柱候牛腩/柱候牛腩.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%9F%B1%E5%80%99%E7%89%9B%E8%85%A9/%E6%9F%B1%E5%80%99%E7%89%9B%E8%85%A9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "孜然牛肉",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/孜然牛肉.md",
+      "canonicalPath": "dishes/meat_dish/孜然牛肉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/孜然牛肉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E5%AD%9C%E7%84%B6%E7%89%9B%E8%82%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "淄博烧烤",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/淄博烧烤/淄博烧烤.md",
+      "canonicalPath": "dishes/meat_dish/淄博烧烤/淄博烧烤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/淄博烧烤/淄博烧烤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "醉排骨",
+      "indexCategory": "荤菜",
+      "indexPath": "dishes/meat_dish/醉排骨/醉排骨.md",
+      "canonicalPath": "dishes/meat_dish/醉排骨/醉排骨.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/meat_dish/醉排骨/醉排骨.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/meat_dish/%E9%86%89%E6%8E%92%E9%AA%A8/%E9%86%89%E6%8E%92%E9%AA%A8.md",
+      "pathAlias": false
+    },
+    {
+      "name": "白灼虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/白灼虾/白灼虾.md",
+      "canonicalPath": "dishes/aquatic/白灼虾/白灼虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/白灼虾/白灼虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鳊鱼炖豆腐",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md",
+      "canonicalPath": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蛏抱蛋",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/蛏抱蛋/蛏抱蛋.md",
+      "canonicalPath": "dishes/aquatic/蛏抱蛋/蛏抱蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/蛏抱蛋/蛏抱蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E8%9B%8F%E6%8A%B1%E8%9B%8B/%E8%9B%8F%E6%8A%B1%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "葱烧海参",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/葱烧海参/葱烧海参.md",
+      "canonicalPath": "dishes/aquatic/葱烧海参/葱烧海参.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/葱烧海参/葱烧海参.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E8%91%B1%E7%83%A7%E6%B5%B7%E5%8F%82/%E8%91%B1%E7%83%A7%E6%B5%B7%E5%8F%82.md",
+      "pathAlias": false
+    },
+    {
+      "name": "葱油桂鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/葱油桂鱼/葱油桂鱼.md",
+      "canonicalPath": "dishes/aquatic/葱油桂鱼/葱油桂鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/葱油桂鱼/葱油桂鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E8%91%B1%E6%B2%B9%E6%A1%82%E9%B1%BC/%E8%91%B1%E6%B2%B9%E6%A1%82%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "干煎阿根廷红虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md",
+      "canonicalPath": "dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红烧鲤鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/红烧鲤鱼.md",
+      "canonicalPath": "dishes/aquatic/红烧鲤鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/红烧鲤鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E7%BA%A2%E7%83%A7%E9%B2%A4%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红烧鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/红烧鱼.md",
+      "canonicalPath": "dishes/aquatic/红烧鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/红烧鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E7%BA%A2%E7%83%A7%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红烧鱼头",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/红烧鱼头.md",
+      "canonicalPath": "dishes/aquatic/红烧鱼头.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/红烧鱼头.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E7%BA%A2%E7%83%A7%E9%B1%BC%E5%A4%B4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "黄油煎虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/黄油煎虾/黄油煎虾.md",
+      "canonicalPath": "dishes/aquatic/黄油煎虾/黄油煎虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/黄油煎虾/黄油煎虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "烤鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/混合烤鱼/烤鱼.md",
+      "canonicalPath": "dishes/aquatic/混合烤鱼/烤鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/混合烤鱼/烤鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E6%B7%B7%E5%90%88%E7%83%A4%E9%B1%BC/%E7%83%A4%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酱炖蟹",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/酱炖蟹.md",
+      "canonicalPath": "dishes/aquatic/酱炖蟹.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/酱炖蟹.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E9%85%B1%E7%82%96%E8%9F%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "芥末黄油罗氏虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾.md",
+      "canonicalPath": "dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E8%8A%A5%E6%9C%AB%E9%BB%84%E6%B2%B9%E7%BD%97%E6%B0%8F%E8%99%BE/%E8%8A%A5%E6%9C%AB%E9%BB%84%E6%B2%B9%E7%BD%97%E6%B0%8F%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "咖喱炒蟹",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/咖喱炒蟹.md",
+      "canonicalPath": "dishes/aquatic/咖喱炒蟹.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/咖喱炒蟹.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E5%92%96%E5%96%B1%E7%82%92%E8%9F%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鲤鱼炖白菜",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md",
+      "canonicalPath": "dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C.md",
+      "pathAlias": false
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md",
+      "canonicalPath": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "清蒸生蚝",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/清蒸生蚝.md",
+      "canonicalPath": "dishes/aquatic/清蒸生蚝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/清蒸生蚝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E6%B8%85%E8%92%B8%E7%94%9F%E8%9A%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "肉蟹煲",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/肉蟹煲.md",
+      "canonicalPath": "dishes/aquatic/肉蟹煲.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/肉蟹煲.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E8%82%89%E8%9F%B9%E7%85%B2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "水煮鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/水煮鱼.md",
+      "canonicalPath": "dishes/aquatic/水煮鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/水煮鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E6%B0%B4%E7%85%AE%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒜蓉虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/蒜蓉虾/蒜蓉虾.md",
+      "canonicalPath": "dishes/aquatic/蒜蓉虾/蒜蓉虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/蒜蓉虾/蒜蓉虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E8%92%9C%E8%93%89%E8%99%BE/%E8%92%9C%E8%93%89%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒜香黄油虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/蒜香黄油虾/蒜香黄油虾.md",
+      "canonicalPath": "dishes/aquatic/蒜香黄油虾/蒜香黄油虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/蒜香黄油虾/蒜香黄油虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E8%92%9C%E9%A6%99%E9%BB%84%E6%B2%B9%E8%99%BE/%E8%92%9C%E9%A6%99%E9%BB%84%E6%B2%B9%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "糖醋鲤鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/糖醋鲤鱼/糖醋鲤鱼.md",
+      "canonicalPath": "dishes/aquatic/糖醋鲤鱼/糖醋鲤鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/糖醋鲤鱼/糖醋鲤鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "微波葱姜黑鳕鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/微波葱姜黑鳕鱼.md",
+      "canonicalPath": "dishes/aquatic/微波葱姜黑鳕鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/微波葱姜黑鳕鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E5%BE%AE%E6%B3%A2%E8%91%B1%E5%A7%9C%E9%BB%91%E9%B3%95%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "香煎翘嘴鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/香煎翘嘴鱼/香煎翘嘴鱼.md",
+      "canonicalPath": "dishes/aquatic/香煎翘嘴鱼/香煎翘嘴鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/香煎翘嘴鱼/香煎翘嘴鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E9%A6%99%E7%85%8E%E7%BF%98%E5%98%B4%E9%B1%BC/%E9%A6%99%E7%85%8E%E7%BF%98%E5%98%B4%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "响油鳝丝",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/响油鳝丝.md",
+      "canonicalPath": "dishes/aquatic/响油鳝丝.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/响油鳝丝.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E5%93%8D%E6%B2%B9%E9%B3%9D%E4%B8%9D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小龙虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/小龙虾/小龙虾.md",
+      "canonicalPath": "dishes/aquatic/小龙虾/小龙虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/小龙虾/小龙虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E5%B0%8F%E9%BE%99%E8%99%BE/%E5%B0%8F%E9%BE%99%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "阳朔啤酒鱼",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼.md",
+      "canonicalPath": "dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E9%98%B3%E6%9C%94%E5%95%A4%E9%85%92%E9%B1%BC/%E9%98%B3%E6%9C%94%E5%95%A4%E9%85%92%E9%B1%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "油焖大虾",
+      "indexCategory": "水产",
+      "indexPath": "dishes/aquatic/油焖大虾/油焖大虾.md",
+      "canonicalPath": "dishes/aquatic/油焖大虾/油焖大虾.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/aquatic/油焖大虾/油焖大虾.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "茶叶蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/茶叶蛋.md",
+      "canonicalPath": "dishes/breakfast/茶叶蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/茶叶蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E8%8C%B6%E5%8F%B6%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蛋煎糍粑",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/蛋煎糍粑.md",
+      "canonicalPath": "dishes/breakfast/蛋煎糍粑.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/蛋煎糍粑.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E8%9B%8B%E7%85%8E%E7%B3%8D%E7%B2%91.md",
+      "pathAlias": false
+    },
+    {
+      "name": "桂圆红枣粥",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/桂圆红枣粥.md",
+      "canonicalPath": "dishes/breakfast/桂圆红枣粥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/桂圆红枣粥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E6%A1%82%E5%9C%86%E7%BA%A2%E6%9E%A3%E7%B2%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "韩国麻药鸡蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/韩国麻药鸡蛋.md",
+      "canonicalPath": "dishes/breakfast/韩国麻药鸡蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/韩国麻药鸡蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E9%9F%A9%E5%9B%BD%E9%BA%BB%E8%8D%AF%E9%B8%A1%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鸡蛋三明治",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/鸡蛋三明治.md",
+      "canonicalPath": "dishes/breakfast/鸡蛋三明治.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/鸡蛋三明治.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E9%B8%A1%E8%9B%8B%E4%B8%89%E6%98%8E%E6%B2%BB.md",
+      "pathAlias": false
+    },
+    {
+      "name": "煎饺",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/煎饺.md",
+      "canonicalPath": "dishes/breakfast/煎饺.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/煎饺.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E7%85%8E%E9%A5%BA.md",
+      "pathAlias": false
+    },
+    {
+      "name": "金枪鱼酱三明治",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/金枪鱼酱三明治.md",
+      "canonicalPath": "dishes/breakfast/金枪鱼酱三明治.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/金枪鱼酱三明治.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E9%87%91%E6%9E%AA%E9%B1%BC%E9%85%B1%E4%B8%89%E6%98%8E%E6%B2%BB.md",
+      "pathAlias": false
+    },
+    {
+      "name": "空气炸锅面包片",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/空气炸锅面包片.md",
+      "canonicalPath": "dishes/breakfast/空气炸锅面包片.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/空气炸锅面包片.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E9%9D%A2%E5%8C%85%E7%89%87.md",
+      "pathAlias": false
+    },
+    {
+      "name": "美式炒蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/美式炒蛋.md",
+      "canonicalPath": "dishes/breakfast/美式炒蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/美式炒蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E7%BE%8E%E5%BC%8F%E7%82%92%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "牛奶燕麦",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/牛奶燕麦.md",
+      "canonicalPath": "dishes/breakfast/牛奶燕麦.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/牛奶燕麦.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E7%89%9B%E5%A5%B6%E7%87%95%E9%BA%A6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "手抓饼",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/手抓饼.md",
+      "canonicalPath": "dishes/breakfast/手抓饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/手抓饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E6%89%8B%E6%8A%93%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "水煮玉米",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/水煮玉米.md",
+      "canonicalPath": "dishes/breakfast/水煮玉米.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/水煮玉米.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E6%B0%B4%E7%85%AE%E7%8E%89%E7%B1%B3.md",
+      "pathAlias": false
+    },
+    {
+      "name": "苏格兰蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/苏格兰蛋/苏格兰蛋.md",
+      "canonicalPath": "dishes/breakfast/苏格兰蛋/苏格兰蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/苏格兰蛋/苏格兰蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%9B%8B/%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "太阳蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/太阳蛋.md",
+      "canonicalPath": "dishes/breakfast/太阳蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/太阳蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E5%A4%AA%E9%98%B3%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "溏心蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/溏心蛋.md",
+      "canonicalPath": "dishes/breakfast/溏心蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/溏心蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E6%BA%8F%E5%BF%83%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "吐司果酱",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/吐司果酱.md",
+      "canonicalPath": "dishes/breakfast/吐司果酱.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/吐司果酱.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E5%90%90%E5%8F%B8%E6%9E%9C%E9%85%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "完美水煮蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/完美水煮蛋.md",
+      "canonicalPath": "dishes/breakfast/完美水煮蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/完美水煮蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E5%AE%8C%E7%BE%8E%E6%B0%B4%E7%85%AE%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "微波炉蛋糕",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/微波炉蛋糕.md",
+      "canonicalPath": "dishes/breakfast/微波炉蛋糕.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/微波炉蛋糕.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E5%BE%AE%E6%B3%A2%E7%82%89%E8%9B%8B%E7%B3%95.md",
+      "pathAlias": false
+    },
+    {
+      "name": "微波炉荷包蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/微波炉荷包蛋.md",
+      "canonicalPath": "dishes/breakfast/微波炉荷包蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/微波炉荷包蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E5%BE%AE%E6%B3%A2%E7%82%89%E8%8D%B7%E5%8C%85%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "微波炉蒸蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/微波炉蒸蛋.md",
+      "canonicalPath": "dishes/breakfast/微波炉蒸蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/微波炉蒸蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E5%BE%AE%E6%B3%A2%E7%82%89%E8%92%B8%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "温泉蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/温泉蛋/温泉蛋.md",
+      "canonicalPath": "dishes/breakfast/温泉蛋/温泉蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/温泉蛋/温泉蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E6%B8%A9%E6%B3%89%E8%9B%8B/%E6%B8%A9%E6%B3%89%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "燕麦鸡蛋饼",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/燕麦鸡蛋饼.md",
+      "canonicalPath": "dishes/breakfast/燕麦鸡蛋饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/燕麦鸡蛋饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E7%87%95%E9%BA%A6%E9%B8%A1%E8%9B%8B%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "意式香肠北非蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/意式香肠北非蛋.md",
+      "canonicalPath": "dishes/breakfast/意式香肠北非蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/意式香肠北非蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E6%84%8F%E5%BC%8F%E9%A6%99%E8%82%A0%E5%8C%97%E9%9D%9E%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒸花卷",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/蒸花卷.md",
+      "canonicalPath": "dishes/breakfast/蒸花卷.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/蒸花卷.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E8%92%B8%E8%8A%B1%E5%8D%B7.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒸水蛋",
+      "indexCategory": "早餐",
+      "indexPath": "dishes/breakfast/蒸水蛋.md",
+      "canonicalPath": "dishes/breakfast/蒸水蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/breakfast/蒸水蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/breakfast/%E8%92%B8%E6%B0%B4%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒方便面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/炒方便面/炒方便面.md",
+      "canonicalPath": "dishes/staple/炒方便面/炒方便面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/炒方便面/炒方便面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%82%92%E6%96%B9%E4%BE%BF%E9%9D%A2/%E7%82%92%E6%96%B9%E4%BE%BF%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒河粉",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/炒河粉.md",
+      "canonicalPath": "dishes/staple/炒河粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/炒河粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%82%92%E6%B2%B3%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒凉粉",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/炒凉粉/炒凉粉.md",
+      "canonicalPath": "dishes/staple/炒凉粉/炒凉粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/炒凉粉/炒凉粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%82%92%E5%87%89%E7%B2%89/%E7%82%92%E5%87%89%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒馍",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/炒馍.md",
+      "canonicalPath": "dishes/staple/炒馍.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/炒馍.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%82%92%E9%A6%8D.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒年糕",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/炒年糕.md",
+      "canonicalPath": "dishes/staple/炒年糕.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/炒年糕.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%82%92%E5%B9%B4%E7%B3%95.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炒意大利面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/炒意大利面/炒意大利面.md",
+      "canonicalPath": "dishes/staple/炒意大利面/炒意大利面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/炒意大利面/炒意大利面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%82%92%E6%84%8F%E5%A4%A7%E5%88%A9%E9%9D%A2/%E7%82%92%E6%84%8F%E5%A4%A7%E5%88%A9%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "葱油拌面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/葱油拌面.md",
+      "canonicalPath": "dishes/staple/葱油拌面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/葱油拌面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%91%B1%E6%B2%B9%E6%8B%8C%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蛋包饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/蛋包饭.md",
+      "canonicalPath": "dishes/staple/蛋包饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/蛋包饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%9B%8B%E5%8C%85%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蛋炒饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/蛋炒饭.md",
+      "canonicalPath": "dishes/staple/蛋炒饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/蛋炒饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%9B%8B%E7%82%92%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "电饭煲三文鱼炊饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/电饭煲三文鱼炊饭/电饭煲三文鱼炊饭.md",
+      "canonicalPath": "dishes/staple/电饭煲三文鱼炊饭/电饭煲三文鱼炊饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/电饭煲三文鱼炊饭/电饭煲三文鱼炊饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "豆角焖面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/豆角焖面/豆角焖面.md",
+      "canonicalPath": "dishes/staple/豆角焖面/豆角焖面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/豆角焖面/豆角焖面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%B1%86%E8%A7%92%E7%84%96%E9%9D%A2/%E8%B1%86%E8%A7%92%E7%84%96%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "韩式拌饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/韩式拌饭/韩式拌饭.md",
+      "canonicalPath": "dishes/staple/韩式拌饭/韩式拌饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/韩式拌饭/韩式拌饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%9F%A9%E5%BC%8F%E6%8B%8C%E9%A5%AD/%E9%9F%A9%E5%BC%8F%E6%8B%8C%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "河南蒸面条",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/河南蒸面条/河南蒸面条.md",
+      "canonicalPath": "dishes/staple/河南蒸面条/河南蒸面条.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/河南蒸面条/河南蒸面条.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%B2%B3%E5%8D%97%E8%92%B8%E9%9D%A2%E6%9D%A1/%E6%B2%B3%E5%8D%97%E8%92%B8%E9%9D%A2%E6%9D%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红芸豆拌饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/红芸豆拌饭.md",
+      "canonicalPath": "dishes/staple/红芸豆拌饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/红芸豆拌饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%BA%A2%E8%8A%B8%E8%B1%86%E6%8B%8C%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "火腿饭团",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/火腿饭团/火腿饭团.md",
+      "canonicalPath": "dishes/staple/火腿饭团/火腿饭团.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/火腿饭团/火腿饭团.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%81%AB%E8%85%BF%E9%A5%AD%E5%9B%A2/%E7%81%AB%E8%85%BF%E9%A5%AD%E5%9B%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "基础牛奶面包",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/基础牛奶面包/基础牛奶面包.md",
+      "canonicalPath": "dishes/staple/基础牛奶面包/基础牛奶面包.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/基础牛奶面包/基础牛奶面包.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%9F%BA%E7%A1%80%E7%89%9B%E5%A5%B6%E9%9D%A2%E5%8C%85/%E5%9F%BA%E7%A1%80%E7%89%9B%E5%A5%B6%E9%9D%A2%E5%8C%85.md",
+      "pathAlias": false
+    },
+    {
+      "name": "茄子肉煎饼",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/茄子肉煎饼/茄子肉煎饼.md",
+      "canonicalPath": "dishes/staple/茄子肉煎饼/茄子肉煎饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/茄子肉煎饼/茄子肉煎饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%8C%84%E5%AD%90%E8%82%89%E7%85%8E%E9%A5%BC/%E8%8C%84%E5%AD%90%E8%82%89%E7%85%8E%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鲣鱼海苔玉米饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/鲣鱼海苔玉米饭/鲣鱼海苔玉米饭.md",
+      "canonicalPath": "dishes/staple/鲣鱼海苔玉米饭/鲣鱼海苔玉米饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/鲣鱼海苔玉米饭/鲣鱼海苔玉米饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%B2%A3%E9%B1%BC%E6%B5%B7%E8%8B%94%E7%8E%89%E7%B1%B3%E9%A5%AD/%E9%B2%A3%E9%B1%BC%E6%B5%B7%E8%8B%94%E7%8E%89%E7%B1%B3%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酱拌荞麦面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/酱拌荞麦面/酱拌荞麦面.md",
+      "canonicalPath": "dishes/staple/酱拌荞麦面/酱拌荞麦面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/酱拌荞麦面/酱拌荞麦面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%85%B1%E6%8B%8C%E8%8D%9E%E9%BA%A6%E9%9D%A2/%E9%85%B1%E6%8B%8C%E8%8D%9E%E9%BA%A6%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "韭菜盒子",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/韭菜盒子.md",
+      "canonicalPath": "dishes/staple/韭菜盒子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/韭菜盒子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%9F%AD%E8%8F%9C%E7%9B%92%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "可乐炒饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/可乐炒饭.md",
+      "canonicalPath": "dishes/staple/可乐炒饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/可乐炒饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%8F%AF%E4%B9%90%E7%82%92%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "空气炸锅照烧鸡饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/空气炸锅照烧鸡饭/空气炸锅照烧鸡饭.md",
+      "canonicalPath": "dishes/staple/空气炸锅照烧鸡饭/空气炸锅照烧鸡饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/空气炸锅照烧鸡饭/空气炸锅照烧鸡饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E7%85%A7%E7%83%A7%E9%B8%A1%E9%A5%AD/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E7%85%A7%E7%83%A7%E9%B8%A1%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "醪糟小汤圆",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/醪糟小汤圆.md",
+      "canonicalPath": "dishes/staple/醪糟小汤圆.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/醪糟小汤圆.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%86%AA%E7%B3%9F%E5%B0%8F%E6%B1%A4%E5%9C%86.md",
+      "pathAlias": false
+    },
+    {
+      "name": "老干妈拌面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/老干妈拌面.md",
+      "canonicalPath": "dishes/staple/老干妈拌面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/老干妈拌面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%80%81%E5%B9%B2%E5%A6%88%E6%8B%8C%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "老友猪肉粉",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/老友猪肉粉/老友猪肉粉.md",
+      "canonicalPath": "dishes/staple/老友猪肉粉/老友猪肉粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/老友猪肉粉/老友猪肉粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%80%81%E5%8F%8B%E7%8C%AA%E8%82%89%E7%B2%89/%E8%80%81%E5%8F%8B%E7%8C%AA%E8%82%89%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "烙饼",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/烙饼/烙饼.md",
+      "canonicalPath": "dishes/staple/烙饼/烙饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/烙饼/烙饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%83%99%E9%A5%BC/%E7%83%99%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "利提巧卡",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/利提巧卡.md",
+      "canonicalPath": "dishes/staple/利提巧卡.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/利提巧卡.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%88%A9%E6%8F%90%E5%B7%A7%E5%8D%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉粉",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/凉粉/凉粉.md",
+      "canonicalPath": "dishes/staple/凉粉/凉粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/凉粉/凉粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%87%89%E7%B2%89/%E5%87%89%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "螺蛳粉",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/螺蛳粉.md",
+      "canonicalPath": "dishes/staple/螺蛳粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/螺蛳粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%9E%BA%E8%9B%B3%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "麻辣减脂荞麦面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/麻辣减脂荞麦面.md",
+      "canonicalPath": "dishes/staple/麻辣减脂荞麦面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/麻辣减脂荞麦面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%BA%BB%E8%BE%A3%E5%87%8F%E8%84%82%E8%8D%9E%E9%BA%A6%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "麻油拌面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/麻油拌面.md",
+      "canonicalPath": "dishes/staple/麻油拌面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/麻油拌面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%BA%BB%E6%B2%B9%E6%8B%8C%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "电饭煲蒸米饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/米饭/电饭煲蒸米饭.md",
+      "canonicalPath": "dishes/staple/米饭/电饭煲蒸米饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/米饭/电饭煲蒸米饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%B1%B3%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E8%92%B8%E7%B1%B3%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "煮锅蒸米饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/米饭/煮锅蒸米饭.md",
+      "canonicalPath": "dishes/staple/米饭/煮锅蒸米饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/米饭/煮锅蒸米饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%B1%B3%E9%A5%AD/%E7%85%AE%E9%94%85%E8%92%B8%E7%B1%B3%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "披萨饼皮",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/披萨饼皮/披萨饼皮.md",
+      "canonicalPath": "dishes/staple/披萨饼皮/披萨饼皮.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/披萨饼皮/披萨饼皮.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%8A%AB%E8%90%A8%E9%A5%BC%E7%9A%AE/%E6%8A%AB%E8%90%A8%E9%A5%BC%E7%9A%AE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "热干面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/热干面.md",
+      "canonicalPath": "dishes/staple/热干面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/热干面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%83%AD%E5%B9%B2%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "日式肥牛丼饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/日式肥牛丼饭/日式肥牛丼饭.md",
+      "canonicalPath": "dishes/staple/日式肥牛丼饭/日式肥牛丼饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/日式肥牛丼饭/日式肥牛丼饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%97%A5%E5%BC%8F%E8%82%A5%E7%89%9B%E4%B8%BC%E9%A5%AD/%E6%97%A5%E5%BC%8F%E8%82%A5%E7%89%9B%E4%B8%BC%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "日式咖喱饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/日式咖喱饭/日式咖喱饭.md",
+      "canonicalPath": "dishes/staple/日式咖喱饭/日式咖喱饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/日式咖喱饭/日式咖喱饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%97%A5%E5%BC%8F%E5%92%96%E5%96%B1%E9%A5%AD/%E6%97%A5%E5%BC%8F%E5%92%96%E5%96%B1%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "肉蛋盖饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/肉蛋盖饭.md",
+      "canonicalPath": "dishes/staple/肉蛋盖饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/肉蛋盖饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%82%89%E8%9B%8B%E7%9B%96%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "陕西油泼面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/陕西油泼面/陕西油泼面.md",
+      "canonicalPath": "dishes/staple/陕西油泼面/陕西油泼面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/陕西油泼面/陕西油泼面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2/%E9%99%95%E8%A5%BF%E6%B2%B9%E6%B3%BC%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "芝麻烧饼",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/烧饼/芝麻烧饼.md",
+      "canonicalPath": "dishes/staple/烧饼/芝麻烧饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/烧饼/芝麻烧饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%83%A7%E9%A5%BC/%E8%8A%9D%E9%BA%BB%E7%83%A7%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "手工水饺",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/手工水饺.md",
+      "canonicalPath": "dishes/staple/手工水饺.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/手工水饺.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%89%8B%E5%B7%A5%E6%B0%B4%E9%A5%BA.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酸辣蕨根粉",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/酸辣蕨根粉.md",
+      "canonicalPath": "dishes/staple/酸辣蕨根粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/酸辣蕨根粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%85%B8%E8%BE%A3%E8%95%A8%E6%A0%B9%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "汤面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/汤面.md",
+      "canonicalPath": "dishes/staple/汤面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/汤面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%B1%A4%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "滕州菜煎饼",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/滕州菜煎饼.md",
+      "canonicalPath": "dishes/staple/滕州菜煎饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/滕州菜煎饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%BB%95%E5%B7%9E%E8%8F%9C%E7%85%8E%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "微波炉腊肠煲仔饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/微波炉腊肠煲仔饭/微波炉腊肠煲仔饭.md",
+      "canonicalPath": "dishes/staple/微波炉腊肠煲仔饭/微波炉腊肠煲仔饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/微波炉腊肠煲仔饭/微波炉腊肠煲仔饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%BE%AE%E6%B3%A2%E7%82%89%E8%85%8A%E8%82%A0%E7%85%B2%E4%BB%94%E9%A5%AD/%E5%BE%AE%E6%B3%A2%E7%82%89%E8%85%8A%E8%82%A0%E7%85%B2%E4%BB%94%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "西红柿鸡蛋挂面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面.md",
+      "canonicalPath": "dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%8C%82%E9%9D%A2/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%8C%82%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鲜肉烧卖",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/鲜肉烧卖.md",
+      "canonicalPath": "dishes/staple/鲜肉烧卖.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/鲜肉烧卖.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%B2%9C%E8%82%89%E7%83%A7%E5%8D%96.md",
+      "pathAlias": false
+    },
+    {
+      "name": "咸肉菜饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/咸肉菜饭.md",
+      "canonicalPath": "dishes/staple/咸肉菜饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/咸肉菜饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%92%B8%E8%82%89%E8%8F%9C%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "扬州炒饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/扬州炒饭/扬州炒饭.md",
+      "canonicalPath": "dishes/staple/扬州炒饭/扬州炒饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/扬州炒饭/扬州炒饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%89%AC%E5%B7%9E%E7%82%92%E9%A5%AD/%E6%89%AC%E5%B7%9E%E7%82%92%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "意式肉酱面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/意式肉酱面/意式肉酱面.md",
+      "canonicalPath": "dishes/staple/意式肉酱面/意式肉酱面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/意式肉酱面/意式肉酱面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E6%84%8F%E5%BC%8F%E8%82%89%E9%85%B1%E9%9D%A2/%E6%84%8F%E5%BC%8F%E8%82%89%E9%85%B1%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "印度烤饼",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/印度烤饼.md",
+      "canonicalPath": "dishes/staple/印度烤饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/印度烤饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%8D%B0%E5%BA%A6%E7%83%A4%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "印度焖饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/印度焖饭.md",
+      "canonicalPath": "dishes/staple/印度焖饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/印度焖饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E5%8D%B0%E5%BA%A6%E7%84%96%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "鹰嘴豆炸饼",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/鹰嘴豆炸饼.md",
+      "canonicalPath": "dishes/staple/鹰嘴豆炸饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/鹰嘴豆炸饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E9%B9%B0%E5%98%B4%E8%B1%86%E7%82%B8%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炸酱面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/炸酱面.md",
+      "canonicalPath": "dishes/staple/炸酱面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/炸酱面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%82%B8%E9%85%B1%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "照烧鸡腿饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/照烧鸡腿饭.md",
+      "canonicalPath": "dishes/staple/照烧鸡腿饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/照烧鸡腿饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%85%A7%E7%83%A7%E9%B8%A1%E8%85%BF%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒸卤面",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/蒸卤面.md",
+      "canonicalPath": "dishes/staple/蒸卤面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/蒸卤面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E8%92%B8%E5%8D%A4%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "中式馅饼",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/中式馅饼/中式馅饼.md",
+      "canonicalPath": "dishes/staple/中式馅饼/中式馅饼.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/中式馅饼/中式馅饼.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E4%B8%AD%E5%BC%8F%E9%A6%85%E9%A5%BC/%E4%B8%AD%E5%BC%8F%E9%A6%85%E9%A5%BC.md",
+      "pathAlias": false
+    },
+    {
+      "name": "猪油拌饭",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/猪油拌饭.md",
+      "canonicalPath": "dishes/staple/猪油拌饭.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/猪油拌饭.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%8C%AA%E6%B2%B9%E6%8B%8C%E9%A5%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "煮泡面加蛋",
+      "indexCategory": "主食",
+      "indexPath": "dishes/staple/煮泡面加蛋.md",
+      "canonicalPath": "dishes/staple/煮泡面加蛋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/staple/煮泡面加蛋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/staple/%E7%85%AE%E6%B3%A1%E9%9D%A2%E5%8A%A0%E8%9B%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "半成品意面",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/半成品意面.md",
+      "canonicalPath": "dishes/semi-finished/半成品意面.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/半成品意面.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E5%8D%8A%E6%88%90%E5%93%81%E6%84%8F%E9%9D%A2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "空气炸锅鸡翅中",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/空气炸锅鸡翅中/空气炸锅鸡翅中.md",
+      "canonicalPath": "dishes/semi-finished/空气炸锅鸡翅中/空气炸锅鸡翅中.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/空气炸锅鸡翅中/空气炸锅鸡翅中.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E9%B8%A1%E7%BF%85%E4%B8%AD/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E9%B8%A1%E7%BF%85%E4%B8%AD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "空气炸锅羊排",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/空气炸锅羊排/空气炸锅羊排.md",
+      "canonicalPath": "dishes/semi-finished/空气炸锅羊排/空气炸锅羊排.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/空气炸锅羊排/空气炸锅羊排.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E7%BE%8A%E6%8E%92/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E7%BE%8A%E6%8E%92.md",
+      "pathAlias": false
+    },
+    {
+      "name": "懒人蛋挞",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/懒人蛋挞/懒人蛋挞.md",
+      "canonicalPath": "dishes/semi-finished/懒人蛋挞/懒人蛋挞.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/懒人蛋挞/懒人蛋挞.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E6%87%92%E4%BA%BA%E8%9B%8B%E6%8C%9E/%E6%87%92%E4%BA%BA%E8%9B%8B%E6%8C%9E.md",
+      "pathAlias": false
+    },
+    {
+      "name": "凉皮",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/凉皮.md",
+      "canonicalPath": "dishes/semi-finished/凉皮.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/凉皮.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E5%87%89%E7%9A%AE.md",
+      "pathAlias": false
+    },
+    {
+      "name": "牛油火锅底料",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/牛油火锅底料.md",
+      "canonicalPath": "dishes/semi-finished/牛油火锅底料.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/牛油火锅底料.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E7%89%9B%E6%B2%B9%E7%81%AB%E9%94%85%E5%BA%95%E6%96%99.md",
+      "pathAlias": false
+    },
+    {
+      "name": "速冻馄饨",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/速冻馄饨.md",
+      "canonicalPath": "dishes/semi-finished/速冻馄饨.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/速冻馄饨.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E9%80%9F%E5%86%BB%E9%A6%84%E9%A5%A8.md",
+      "pathAlias": false
+    },
+    {
+      "name": "速冻水饺",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/速冻水饺.md",
+      "canonicalPath": "dishes/semi-finished/速冻水饺.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/速冻水饺.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E9%80%9F%E5%86%BB%E6%B0%B4%E9%A5%BA.md",
+      "pathAlias": false
+    },
+    {
+      "name": "速冻汤圆",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/速冻汤圆/速冻汤圆.md",
+      "canonicalPath": "dishes/semi-finished/速冻汤圆/速冻汤圆.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/速冻汤圆/速冻汤圆.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E9%80%9F%E5%86%BB%E6%B1%A4%E5%9C%86/%E9%80%9F%E5%86%BB%E6%B1%A4%E5%9C%86.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炸薯条",
+      "indexCategory": "半成品加工",
+      "indexPath": "dishes/semi-finished/炸薯条/炸薯条.md",
+      "canonicalPath": "dishes/semi-finished/炸薯条/炸薯条.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/semi-finished/炸薯条/炸薯条.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/semi-finished/%E7%82%B8%E8%96%AF%E6%9D%A1/%E7%82%B8%E8%96%AF%E6%9D%A1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "昂刺鱼豆腐汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md",
+      "canonicalPath": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A4/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "陈皮排骨汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/陈皮排骨汤/陈皮排骨汤.md",
+      "canonicalPath": "dishes/soup/陈皮排骨汤/陈皮排骨汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/陈皮排骨汤/陈皮排骨汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "陈皮排骨汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/陈皮排骨汤.md",
+      "canonicalPath": "dishes/soup/陈皮排骨汤/陈皮排骨汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/陈皮排骨汤/陈皮排骨汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+      "pathAlias": true
+    },
+    {
+      "name": "番茄牛肉蛋花汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/番茄牛肉蛋花汤.md",
+      "canonicalPath": "dishes/soup/番茄牛肉蛋花汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/番茄牛肉蛋花汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%95%AA%E8%8C%84%E7%89%9B%E8%82%89%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "勾芡香菇汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/勾芡香菇汤/勾芡香菇汤.md",
+      "canonicalPath": "dishes/soup/勾芡香菇汤/勾芡香菇汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/勾芡香菇汤/勾芡香菇汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "黄瓜皮蛋汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/黄瓜皮蛋汤.md",
+      "canonicalPath": "dishes/soup/黄瓜皮蛋汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/黄瓜皮蛋汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E9%BB%84%E7%93%9C%E7%9A%AE%E8%9B%8B%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "金针菇汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/金针菇汤.md",
+      "canonicalPath": "dishes/soup/金针菇汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/金针菇汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E9%87%91%E9%92%88%E8%8F%87%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "菌菇炖乳鸽",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/菌菇炖乳鸽/菌菇炖乳鸽.md",
+      "canonicalPath": "dishes/soup/菌菇炖乳鸽/菌菇炖乳鸽.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/菌菇炖乳鸽/菌菇炖乳鸽.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E8%8F%8C%E8%8F%87%E7%82%96%E4%B9%B3%E9%B8%BD/%E8%8F%8C%E8%8F%87%E7%82%96%E4%B9%B3%E9%B8%BD.md",
+      "pathAlias": false
+    },
+    {
+      "name": "腊八粥",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/腊八粥.md",
+      "canonicalPath": "dishes/soup/腊八粥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/腊八粥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E8%85%8A%E5%85%AB%E7%B2%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "罗宋汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/罗宋汤.md",
+      "canonicalPath": "dishes/soup/罗宋汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/罗宋汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%BD%97%E5%AE%8B%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "米粥",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/米粥.md",
+      "canonicalPath": "dishes/soup/米粥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/米粥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%B1%B3%E7%B2%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "奶油蘑菇汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/奶油蘑菇汤.md",
+      "canonicalPath": "dishes/soup/奶油蘑菇汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/奶油蘑菇汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E5%A5%B6%E6%B2%B9%E8%98%91%E8%8F%87%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "排骨苦瓜汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/排骨苦瓜汤/排骨苦瓜汤.md",
+      "canonicalPath": "dishes/soup/排骨苦瓜汤/排骨苦瓜汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/排骨苦瓜汤/排骨苦瓜汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E6%8E%92%E9%AA%A8%E8%8B%A6%E7%93%9C%E6%B1%A4/%E6%8E%92%E9%AA%A8%E8%8B%A6%E7%93%9C%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "排骨山药玉米汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/排骨山药玉米汤/排骨山药玉米汤.md",
+      "canonicalPath": "dishes/soup/排骨山药玉米汤/排骨山药玉米汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/排骨山药玉米汤/排骨山药玉米汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E6%8E%92%E9%AA%A8%E5%B1%B1%E8%8D%AF%E7%8E%89%E7%B1%B3%E6%B1%A4/%E6%8E%92%E9%AA%A8%E5%B1%B1%E8%8D%AF%E7%8E%89%E7%B1%B3%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "皮蛋瘦肉粥",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/皮蛋瘦肉粥.md",
+      "canonicalPath": "dishes/soup/皮蛋瘦肉粥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/皮蛋瘦肉粥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%9A%AE%E8%9B%8B%E7%98%A6%E8%82%89%E7%B2%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "山药南瓜炖鸡汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/山药南瓜炖鸡汤.md",
+      "canonicalPath": "dishes/soup/山药南瓜炖鸡汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/山药南瓜炖鸡汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E5%B1%B1%E8%8D%AF%E5%8D%97%E7%93%9C%E7%82%96%E9%B8%A1%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "生汆丸子汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/生汆丸子汤.md",
+      "canonicalPath": "dishes/soup/生汆丸子汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/生汆丸子汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%94%9F%E6%B1%86%E4%B8%B8%E5%AD%90%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "西红柿鸡蛋汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/西红柿鸡蛋汤.md",
+      "canonicalPath": "dishes/soup/西红柿鸡蛋汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/西红柿鸡蛋汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E9%B8%A1%E8%9B%8B%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "小米粥",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/小米粥.md",
+      "canonicalPath": "dishes/soup/小米粥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/小米粥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E5%B0%8F%E7%B1%B3%E7%B2%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "羊肉汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/羊肉汤/羊肉汤.md",
+      "canonicalPath": "dishes/soup/羊肉汤/羊肉汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/羊肉汤/羊肉汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%BE%8A%E8%82%89%E6%B1%A4/%E7%BE%8A%E8%82%89%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "银耳莲子粥",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/银耳莲子粥/银耳莲子粥.md",
+      "canonicalPath": "dishes/soup/银耳莲子粥/银耳莲子粥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/银耳莲子粥/银耳莲子粥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "玉米排骨汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/玉米排骨汤/玉米排骨汤.md",
+      "canonicalPath": "dishes/soup/玉米排骨汤/玉米排骨汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/玉米排骨汤/玉米排骨汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "朱雀汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/朱雀汤/朱雀汤.md",
+      "canonicalPath": "dishes/soup/朱雀汤/朱雀汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/朱雀汤/朱雀汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E6%9C%B1%E9%9B%80%E6%B1%A4/%E6%9C%B1%E9%9B%80%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "indexCategory": "汤与粥",
+      "indexPath": "dishes/soup/紫菜蛋花汤.md",
+      "canonicalPath": "dishes/soup/紫菜蛋花汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/soup/紫菜蛋花汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/soup/%E7%B4%AB%E8%8F%9C%E8%9B%8B%E8%8A%B1%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "耙耙柑茶",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/耙耙柑茶/耙耙柑茶.md",
+      "canonicalPath": "dishes/drink/耙耙柑茶/耙耙柑茶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/耙耙柑茶/耙耙柑茶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E8%80%99%E8%80%99%E6%9F%91%E8%8C%B6/%E8%80%99%E8%80%99%E6%9F%91%E8%8C%B6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "百香果橙子特调",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/百香果橙子特调/百香果橙子特调.md",
+      "canonicalPath": "dishes/drink/百香果橙子特调/百香果橙子特调.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/百香果橙子特调/百香果橙子特调.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E7%99%BE%E9%A6%99%E6%9E%9C%E6%A9%99%E5%AD%90%E7%89%B9%E8%B0%83/%E7%99%BE%E9%A6%99%E6%9E%9C%E6%A9%99%E5%AD%90%E7%89%B9%E8%B0%83.md",
+      "pathAlias": false
+    },
+    {
+      "name": "冰粉",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/冰粉/冰粉.md",
+      "canonicalPath": "dishes/drink/冰粉/冰粉.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/冰粉/冰粉.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E5%86%B0%E7%B2%89/%E5%86%B0%E7%B2%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "菠萝咖啡特调",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/菠萝咖啡特调/菠萝咖啡特调.md",
+      "canonicalPath": "dishes/drink/菠萝咖啡特调/菠萝咖啡特调.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/菠萝咖啡特调/菠萝咖啡特调.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E8%8F%A0%E8%90%9D%E5%92%96%E5%95%A1%E7%89%B9%E8%B0%83/%E8%8F%A0%E8%90%9D%E5%92%96%E5%95%A1%E7%89%B9%E8%B0%83.md",
+      "pathAlias": false
+    },
+    {
+      "name": "冬瓜茶",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/冬瓜茶.md",
+      "canonicalPath": "dishes/drink/冬瓜茶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/冬瓜茶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E5%86%AC%E7%93%9C%E8%8C%B6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "海边落日",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/海边落日/海边落日.md",
+      "canonicalPath": "dishes/drink/海边落日/海边落日.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/海边落日/海边落日.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E6%B5%B7%E8%BE%B9%E8%90%BD%E6%97%A5/%E6%B5%B7%E8%BE%B9%E8%90%BD%E6%97%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "金菲士",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/金菲士/金菲士.md",
+      "canonicalPath": "dishes/drink/金菲士/金菲士.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/金菲士/金菲士.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E9%87%91%E8%8F%B2%E5%A3%AB/%E9%87%91%E8%8F%B2%E5%A3%AB.md",
+      "pathAlias": false
+    },
+    {
+      "name": "金汤力",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/金汤力/金汤力.md",
+      "canonicalPath": "dishes/drink/金汤力/金汤力.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/金汤力/金汤力.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E9%87%91%E6%B1%A4%E5%8A%9B/%E9%87%91%E6%B1%A4%E5%8A%9B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酒酿醪糟",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/酒酿醪糟/酒酿醪糟.md",
+      "canonicalPath": "dishes/drink/酒酿醪糟/酒酿醪糟.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/酒酿醪糟/酒酿醪糟.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E9%85%92%E9%85%BF%E9%86%AA%E7%B3%9F/%E9%85%92%E9%85%BF%E9%86%AA%E7%B3%9F.md",
+      "pathAlias": false
+    },
+    {
+      "name": "可乐桶",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/可乐桶.md",
+      "canonicalPath": "dishes/drink/可乐桶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/可乐桶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E5%8F%AF%E4%B9%90%E6%A1%B6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "奶茶",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/奶茶.md",
+      "canonicalPath": "dishes/drink/奶茶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/奶茶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E5%A5%B6%E8%8C%B6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "柠檬水",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/柠檬水/柠檬水.md",
+      "canonicalPath": "dishes/drink/柠檬水/柠檬水.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/柠檬水/柠檬水.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E6%9F%A0%E6%AA%AC%E6%B0%B4/%E6%9F%A0%E6%AA%AC%E6%B0%B4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "牛油果拉西",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/牛油果拉西.md",
+      "canonicalPath": "dishes/drink/牛油果拉西.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/牛油果拉西.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E7%89%9B%E6%B2%B9%E6%9E%9C%E6%8B%89%E8%A5%BF.md",
+      "pathAlias": false
+    },
+    {
+      "name": "奇异果菠菜特调",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/奇异果菠菜特调/奇异果菠菜特调.md",
+      "canonicalPath": "dishes/drink/奇异果菠菜特调/奇异果菠菜特调.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/奇异果菠菜特调/奇异果菠菜特调.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E5%A5%87%E5%BC%82%E6%9E%9C%E8%8F%A0%E8%8F%9C%E7%89%B9%E8%B0%83/%E5%A5%87%E5%BC%82%E6%9E%9C%E8%8F%A0%E8%8F%9C%E7%89%B9%E8%B0%83.md",
+      "pathAlias": false
+    },
+    {
+      "name": "砂糖椰子冰沙",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/砂糖椰子冰沙/砂糖椰子冰沙.md",
+      "canonicalPath": "dishes/drink/砂糖椰子冰沙/砂糖椰子冰沙.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/砂糖椰子冰沙/砂糖椰子冰沙.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E7%A0%82%E7%B3%96%E6%A4%B0%E5%AD%90%E5%86%B0%E6%B2%99/%E7%A0%82%E7%B3%96%E6%A4%B0%E5%AD%90%E5%86%B0%E6%B2%99.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酸梅汤",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/酸梅汤/酸梅汤.md",
+      "canonicalPath": "dishes/drink/酸梅汤/酸梅汤.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/酸梅汤/酸梅汤.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E9%85%B8%E6%A2%85%E6%B1%A4/%E9%85%B8%E6%A2%85%E6%B1%A4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酸梅汤（半成品加工）",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/酸梅汤（半成品加工）.md",
+      "canonicalPath": "dishes/drink/酸梅汤（半成品加工）.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/酸梅汤（半成品加工）.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E9%85%B8%E6%A2%85%E6%B1%A4%EF%BC%88%E5%8D%8A%E6%88%90%E5%93%81%E5%8A%A0%E5%B7%A5%EF%BC%89.md",
+      "pathAlias": false
+    },
+    {
+      "name": "泰国手标红茶",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/泰国手标红茶/泰国手标红茶.md",
+      "canonicalPath": "dishes/drink/泰国手标红茶/泰国手标红茶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/泰国手标红茶/泰国手标红茶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E6%B3%B0%E5%9B%BD%E6%89%8B%E6%A0%87%E7%BA%A2%E8%8C%B6/%E6%B3%B0%E5%9B%BD%E6%89%8B%E6%A0%87%E7%BA%A2%E8%8C%B6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "杨枝甘露",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/杨枝甘露.md",
+      "canonicalPath": "dishes/drink/杨枝甘露.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/杨枝甘露.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E6%9D%A8%E6%9E%9D%E7%94%98%E9%9C%B2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "印度奶茶",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/印度奶茶.md",
+      "canonicalPath": "dishes/drink/印度奶茶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/印度奶茶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E5%8D%B0%E5%BA%A6%E5%A5%B6%E8%8C%B6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "长岛冰茶",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/长岛冰茶.md",
+      "canonicalPath": "dishes/drink/长岛冰茶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/长岛冰茶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/%E9%95%BF%E5%B2%9B%E5%86%B0%E8%8C%B6.md",
+      "pathAlias": false
+    },
+    {
+      "name": "B52轰炸机",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/B52轰炸机.md",
+      "canonicalPath": "dishes/drink/B52轰炸机.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/B52轰炸机.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/B52%E8%BD%B0%E7%82%B8%E6%9C%BA.md",
+      "pathAlias": false
+    },
+    {
+      "name": "Mojito莫吉托",
+      "indexCategory": "饮料",
+      "indexPath": "dishes/drink/Mojito莫吉托.md",
+      "canonicalPath": "dishes/drink/Mojito莫吉托.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/drink/Mojito莫吉托.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/drink/Mojito%E8%8E%AB%E5%90%89%E6%89%98.md",
+      "pathAlias": false
+    },
+    {
+      "name": "草莓酱",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/草莓酱/草莓酱.md",
+      "canonicalPath": "dishes/condiment/草莓酱/草莓酱.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/草莓酱/草莓酱.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E8%8D%89%E8%8E%93%E9%85%B1/%E8%8D%89%E8%8E%93%E9%85%B1.md",
+      "pathAlias": false
+    },
+    {
+      "name": "葱油",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/葱油.md",
+      "canonicalPath": "dishes/condiment/葱油.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/葱油.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E8%91%B1%E6%B2%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "简易版炒糖色",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/简易版炒糖色.md",
+      "canonicalPath": "dishes/condiment/简易版炒糖色.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/简易版炒糖色.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E7%AE%80%E6%98%93%E7%89%88%E7%82%92%E7%B3%96%E8%89%B2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蒜香酱油",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/蒜香酱油.md",
+      "canonicalPath": "dishes/condiment/蒜香酱油.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/蒜香酱油.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E8%92%9C%E9%A6%99%E9%85%B1%E6%B2%B9.md",
+      "pathAlias": false
+    },
+    {
+      "name": "糖醋汁",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/糖醋汁.md",
+      "canonicalPath": "dishes/condiment/糖醋汁.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/糖醋汁.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E7%B3%96%E9%86%8B%E6%B1%81.md",
+      "pathAlias": false
+    },
+    {
+      "name": "油泼辣子",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/油泼辣子/油泼辣子.md",
+      "canonicalPath": "dishes/condiment/油泼辣子/油泼辣子.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/油泼辣子/油泼辣子.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E6%B2%B9%E6%B3%BC%E8%BE%A3%E5%AD%90/%E6%B2%B9%E6%B3%BC%E8%BE%A3%E5%AD%90.md",
+      "pathAlias": false
+    },
+    {
+      "name": "油酥",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/油酥.md",
+      "canonicalPath": "dishes/condiment/油酥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/油酥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E6%B2%B9%E9%85%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炸串酱料",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/炸串酱料.md",
+      "canonicalPath": "dishes/condiment/炸串酱料.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/炸串酱料.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E7%82%B8%E4%B8%B2%E9%85%B1%E6%96%99.md",
+      "pathAlias": false
+    },
+    {
+      "name": "蔗糖糖浆",
+      "indexCategory": "酱料和其它材料",
+      "indexPath": "dishes/condiment/蔗糖糖浆/蔗糖糖浆.md",
+      "canonicalPath": "dishes/condiment/蔗糖糖浆/蔗糖糖浆.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/condiment/蔗糖糖浆/蔗糖糖浆.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/condiment/%E8%94%97%E7%B3%96%E7%B3%96%E6%B5%86/%E8%94%97%E7%B3%96%E7%B3%96%E6%B5%86.md",
+      "pathAlias": false
+    },
+    {
+      "name": "奥利奥冰淇淋",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/奥利奥冰淇淋/奥利奥冰淇淋.md",
+      "canonicalPath": "dishes/dessert/奥利奥冰淇淋/奥利奥冰淇淋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/奥利奥冰淇淋/奥利奥冰淇淋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E5%A5%A5%E5%88%A9%E5%A5%A5%E5%86%B0%E6%B7%87%E6%B7%8B/%E5%A5%A5%E5%88%A9%E5%A5%A5%E5%86%B0%E6%B7%87%E6%B7%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "草莓冰淇淋",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/草莓冰淇淋/草莓冰淇淋.md",
+      "canonicalPath": "dishes/dessert/草莓冰淇淋/草莓冰淇淋.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/草莓冰淇淋/草莓冰淇淋.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E8%8D%89%E8%8E%93%E5%86%B0%E6%B7%87%E6%B7%8B/%E8%8D%89%E8%8E%93%E5%86%B0%E6%B7%87%E6%B7%8B.md",
+      "pathAlias": false
+    },
+    {
+      "name": "反沙芋头",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/反沙芋头/反沙芋头.md",
+      "canonicalPath": "dishes/dessert/反沙芋头/反沙芋头.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/反沙芋头/反沙芋头.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4.md",
+      "pathAlias": false
+    },
+    {
+      "name": "龟苓膏",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/龟苓膏/龟苓膏.md",
+      "canonicalPath": "dishes/dessert/龟苓膏/龟苓膏.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/龟苓膏/龟苓膏.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E9%BE%9F%E8%8B%93%E8%86%8F/%E9%BE%9F%E8%8B%93%E8%86%8F.md",
+      "pathAlias": false
+    },
+    {
+      "name": "红柚蛋糕",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/红柚蛋糕/红柚蛋糕.md",
+      "canonicalPath": "dishes/dessert/红柚蛋糕/红柚蛋糕.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/红柚蛋糕/红柚蛋糕.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E7%BA%A2%E6%9F%9A%E8%9B%8B%E7%B3%95/%E7%BA%A2%E6%9F%9A%E8%9B%8B%E7%B3%95.md",
+      "pathAlias": false
+    },
+    {
+      "name": "胡萝卜甜糕",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/胡萝卜甜糕.md",
+      "canonicalPath": "dishes/dessert/胡萝卜甜糕.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/胡萝卜甜糕.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E8%83%A1%E8%90%9D%E5%8D%9C%E7%94%9C%E7%B3%95.md",
+      "pathAlias": false
+    },
+    {
+      "name": "咖啡椰奶冻",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/咖啡椰奶冻/咖啡椰奶冻.md",
+      "canonicalPath": "dishes/dessert/咖啡椰奶冻/咖啡椰奶冻.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/咖啡椰奶冻/咖啡椰奶冻.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E5%92%96%E5%95%A1%E6%A4%B0%E5%A5%B6%E5%86%BB/%E5%92%96%E5%95%A1%E6%A4%B0%E5%A5%B6%E5%86%BB.md",
+      "pathAlias": false
+    },
+    {
+      "name": "烤蛋挞",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/烤蛋挞/烤蛋挞.md",
+      "canonicalPath": "dishes/dessert/烤蛋挞/烤蛋挞.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/烤蛋挞/烤蛋挞.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E7%83%A4%E8%9B%8B%E6%8C%9E/%E7%83%A4%E8%9B%8B%E6%8C%9E.md",
+      "pathAlias": false
+    },
+    {
+      "name": "烤箱版巴斯克芝士蛋糕",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/烤箱版巴斯克芝士蛋糕/烤箱版巴斯克芝士蛋糕.md",
+      "canonicalPath": "dishes/dessert/烤箱版巴斯克芝士蛋糕/烤箱版巴斯克芝士蛋糕.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/烤箱版巴斯克芝士蛋糕/烤箱版巴斯克芝士蛋糕.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E7%83%A4%E7%AE%B1%E7%89%88%E5%B7%B4%E6%96%AF%E5%85%8B%E8%8A%9D%E5%A3%AB%E8%9B%8B%E7%B3%95/%E7%83%A4%E7%AE%B1%E7%89%88%E5%B7%B4%E6%96%AF%E5%85%8B%E8%8A%9D%E5%A3%AB%E8%9B%8B%E7%B3%95.md",
+      "pathAlias": false
+    },
+    {
+      "name": "玛格丽特饼干",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/玛格丽特饼干/玛格丽特饼干.md",
+      "canonicalPath": "dishes/dessert/玛格丽特饼干/玛格丽特饼干.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/玛格丽特饼干/玛格丽特饼干.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E7%8E%9B%E6%A0%BC%E4%B8%BD%E7%89%B9%E9%A5%BC%E5%B9%B2/%E7%8E%9B%E6%A0%BC%E4%B8%BD%E7%89%B9%E9%A5%BC%E5%B9%B2.md",
+      "pathAlias": false
+    },
+    {
+      "name": "魔芋蛋糕",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/魔芋蛋糕/魔芋蛋糕.md",
+      "canonicalPath": "dishes/dessert/魔芋蛋糕/魔芋蛋糕.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/魔芋蛋糕/魔芋蛋糕.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E9%AD%94%E8%8A%8B%E8%9B%8B%E7%B3%95/%E9%AD%94%E8%8A%8B%E8%9B%8B%E7%B3%95.md",
+      "pathAlias": false
+    },
+    {
+      "name": "戚风蛋糕",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/戚风蛋糕/戚风蛋糕.md",
+      "canonicalPath": "dishes/dessert/戚风蛋糕/戚风蛋糕.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/戚风蛋糕/戚风蛋糕.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E6%88%9A%E9%A3%8E%E8%9B%8B%E7%B3%95/%E6%88%9A%E9%A3%8E%E8%9B%8B%E7%B3%95.md",
+      "pathAlias": false
+    },
+    {
+      "name": "酸奶意式奶冻",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/酸奶意式奶冻/酸奶意式奶冻.md",
+      "canonicalPath": "dishes/dessert/酸奶意式奶冻/酸奶意式奶冻.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/酸奶意式奶冻/酸奶意式奶冻.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E9%85%B8%E5%A5%B6%E6%84%8F%E5%BC%8F%E5%A5%B6%E5%86%BB/%E9%85%B8%E5%A5%B6%E6%84%8F%E5%BC%8F%E5%A5%B6%E5%86%BB.md",
+      "pathAlias": false
+    },
+    {
+      "name": "提拉米苏",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/提拉米苏/提拉米苏.md",
+      "canonicalPath": "dishes/dessert/提拉米苏/提拉米苏.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/提拉米苏/提拉米苏.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E6%8F%90%E6%8B%89%E7%B1%B3%E8%8B%8F/%E6%8F%90%E6%8B%89%E7%B1%B3%E8%8B%8F.md",
+      "pathAlias": false
+    },
+    {
+      "name": "无厨师机蜂蜜面包",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/无厨师机蜂蜜面包/无厨师机蜂蜜面包.md",
+      "canonicalPath": "dishes/dessert/无厨师机蜂蜜面包/无厨师机蜂蜜面包.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/无厨师机蜂蜜面包/无厨师机蜂蜜面包.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E6%97%A0%E5%8E%A8%E5%B8%88%E6%9C%BA%E8%9C%82%E8%9C%9C%E9%9D%A2%E5%8C%85/%E6%97%A0%E5%8E%A8%E5%B8%88%E6%9C%BA%E8%9C%82%E8%9C%9C%E9%9D%A2%E5%8C%85.md",
+      "pathAlias": false
+    },
+    {
+      "name": "雪花酥",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/雪花酥/雪花酥.md",
+      "canonicalPath": "dishes/dessert/雪花酥/雪花酥.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/雪花酥/雪花酥.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E9%9B%AA%E8%8A%B1%E9%85%A5/%E9%9B%AA%E8%8A%B1%E9%85%A5.md",
+      "pathAlias": false
+    },
+    {
+      "name": "英式司康",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/英式司康/英式司康.md",
+      "canonicalPath": "dishes/dessert/英式司康/英式司康.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/英式司康/英式司康.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E8%8B%B1%E5%BC%8F%E5%8F%B8%E5%BA%B7/%E8%8B%B1%E5%BC%8F%E5%8F%B8%E5%BA%B7.md",
+      "pathAlias": false
+    },
+    {
+      "name": "芋泥雪媚娘",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/芋泥雪媚娘/芋泥雪媚娘.md",
+      "canonicalPath": "dishes/dessert/芋泥雪媚娘/芋泥雪媚娘.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/芋泥雪媚娘/芋泥雪媚娘.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E8%8A%8B%E6%B3%A5%E9%9B%AA%E5%AA%9A%E5%A8%98/%E8%8A%8B%E6%B3%A5%E9%9B%AA%E5%AA%9A%E5%A8%98.md",
+      "pathAlias": false
+    },
+    {
+      "name": "炸鲜奶",
+      "indexCategory": "甜品",
+      "indexPath": "dishes/dessert/炸鲜奶/炸鲜奶.md",
+      "canonicalPath": "dishes/dessert/炸鲜奶/炸鲜奶.md",
+      "upstreamSnapshotMatch": true,
+      "sourceIdentity": "HowToCook:dishes/dessert/炸鲜奶/炸鲜奶.md",
+      "sourceUrl": "https://github.com/Anduin2017/HowToCook/blob/743d7f46b7644c43673e0b2e255c745f6fa8ca5e/dishes/dessert/%E7%82%B8%E9%B2%9C%E5%A5%B6/%E7%82%B8%E9%B2%9C%E5%A5%B6.md",
+      "pathAlias": false
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "catalog": "厨房计划独立文字菜谱增补",
+  "repository": "https://github.com/chenranj/proj.kitchen",
+  "revision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+  "license": "MIT",
+  "recipeLicenseEvidenceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/src/pages/Guidelines.tsx#L40-L42",
+  "items": [
+    {
+      "name": "番茄炒蛋",
+      "cuisine": "家常菜",
+      "description": "厨房计划提供的番茄炒蛋文字配方。炒蛋时油温要够高，蛋才会蓬松；番茄要炒出汁水味道才好。",
+      "emoji": "🍅",
+      "spicyLevel": 0,
+      "dietType": "蛋奶素",
+      "cookingTime": 20,
+      "servings": 2,
+      "difficulty": "简单",
+      "ingredients": [
+        "鸡蛋 3个",
+        "番茄 2个",
+        "白糖 1茶匙",
+        "盐 适量",
+        "葱花 适量",
+        "食用油 适量"
+      ],
+      "steps": [
+        "番茄顶部划十字，开水烫30秒后去皮，切成小块。",
+        "鸡蛋打入碗中，加少许盐搅散。",
+        "锅中多放些油烧热，倒入蛋液，待底部凝固后用铲子划散成大块，盛出备用。",
+        "锅中留底油，放入番茄块，中火翻炒至出汁变软。",
+        "加入白糖和盐调味，倒回炒好的鸡蛋翻炒均匀。",
+        "撒上葱花出锅。"
+      ],
+      "tags": [
+        "ProjKitchen",
+        "中华菜谱",
+        "家常菜"
+      ],
+      "allergens": [
+        "鸡蛋"
+      ],
+      "source": "厨房计划 / Open Kitchen Contributors（MIT；已保留版权及许可声明）",
+      "cuisineGroup": "中华菜谱",
+      "notes": [
+        "炒蛋时油温要够高，蛋才会蓬松；番茄要炒出汁水味道才好。",
+        "原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。",
+        "过敏原、荤素和辣度按文字整理，复合调味料配方可能不同，需核对实际包装；未补算营养资料。",
+        "Copyright (c) 2026 Open Kitchen Contributors；MIT 许可，版权和许可全文保留于来源目录 LICENSE.txt。",
+        "菜谱文字许可（MIT）：\nMIT License\n\nCopyright (c) 2026 Open Kitchen Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+      ],
+      "preparations": [
+        "工具：炒锅"
+      ],
+      "sourceText": "{\n  \"id\": \"fanqiechaodan\",\n  \"name\": \"番茄炒蛋\",\n  \"category\": \"家常菜\",\n  \"difficulty\": \"简单\",\n  \"tools\": [\"炒锅\"],\n  \"ingredients\": [\n    { \"name\": \"鸡蛋\", \"amount\": \"3个\" },\n    { \"name\": \"番茄\", \"amount\": \"2个\" },\n    { \"name\": \"白糖\", \"amount\": \"1茶匙\" },\n    { \"name\": \"盐\", \"amount\": \"适量\" },\n    { \"name\": \"葱花\", \"amount\": \"适量\" },\n    { \"name\": \"食用油\", \"amount\": \"适量\" }\n  ],\n  \"steps\": [\n    \"番茄顶部划十字，开水烫30秒后去皮，切成小块。\",\n    \"鸡蛋打入碗中，加少许盐搅散。\",\n    \"锅中多放些油烧热，倒入蛋液，待底部凝固后用铲子划散成大块，盛出备用。\",\n    \"锅中留底油，放入番茄块，中火翻炒至出汁变软。\",\n    \"加入白糖和盐调味，倒回炒好的鸡蛋翻炒均匀。\",\n    \"撒上葱花出锅。\"\n  ],\n  \"tips\": \"炒蛋时油温要够高，蛋才会蓬松；番茄要炒出汁水味道才好。\"\n}\n",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/fanqiechaodan.json",
+      "sourcePath": "recipes/fanqiechaodan.json",
+      "sourceIdentity": "ProjKitchen:fanqiechaodan",
+      "sourceRevision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+      "sourceLicense": "MIT",
+      "sourceLicenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "sourceHistoryUrl": "https://github.com/chenranj/proj.kitchen/commits/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/fanqiechaodan.json",
+      "sourceChanges": "原始 JSON 原封保存在 sourceText 和固定版本快照；展示时将食材对象合为文字、工具移到备料，菜名和步骤不改。原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。荤素/辣度/过敏原按原文整理；复合调料大豆/小麦按保守过敏提示；熟透提示为项目补充。未补造营养资料。",
+      "sourceCategory": "家常菜",
+      "cuisineEvidence": "固定版本原始 JSON category=家常菜；保留来源分类，不新增地域推断。",
+      "mealRole": "菜肴",
+      "tastes": [],
+      "ingredientNames": [
+        "鸡蛋",
+        "番茄",
+        "白糖",
+        "盐",
+        "葱花",
+        "食用油"
+      ],
+      "metadataFlags": {
+        "servingsUnknown": true,
+        "cookingTimeUnknown": true,
+        "servingsEstimated": true,
+        "cookingTimeEstimated": true,
+        "nutritionUnavailable": true,
+        "sourceContentUnverified": true,
+        "allergensInferred": true,
+        "dietTypeInferred": true,
+        "spicyLevelInferred": true,
+        "recipeLicenseExplicit": true,
+        "sourceIngredientsSupplemented": false,
+        "cuisineReviewStatus": "source-explicit"
+      },
+      "portion": null,
+      "nutrition": null
+    },
+    {
+      "name": "宫保鸡丁（鸡胸肉版）",
+      "cuisine": "川菜",
+      "description": "厨房计划提供的宫保鸡丁（鸡胸肉版）文字配方。花生米关火后再加，保持酥脆口感；碗汁提前调好可以快速完成出锅。",
+      "emoji": "🍖",
+      "spicyLevel": 2,
+      "dietType": "荤食",
+      "cookingTime": 20,
+      "servings": 2,
+      "difficulty": "中等",
+      "ingredients": [
+        "鸡胸肉 300g",
+        "花生米 50g",
+        "干辣椒 8个",
+        "花椒 1茶匙",
+        "葱白 2根",
+        "蒜 3瓣",
+        "姜 3片",
+        "生抽 1汤匙",
+        "香醋 1汤匙",
+        "白糖 1汤匙",
+        "水淀粉 1汤匙",
+        "料酒 1汤匙",
+        "食用油（原文步骤提及，用量未注明）"
+      ],
+      "steps": [
+        "鸡胸肉切1.5厘米丁，加料酒、生抽、水淀粉抓匀腌制15分钟。",
+        "调碗汁：生抽、香醋、白糖、水淀粉混合均匀。",
+        "花生米小火炒至金黄酥脆，盛出备用。",
+        "锅中油烧至七成热，放入花椒和干辣椒段小火炒香。",
+        "放入鸡丁大火快炒至变色。",
+        "加入姜片、蒜片、葱白段翻炒出香味。",
+        "倒入碗汁快速翻炒均匀，收汁。",
+        "关火后加入花生米翻拌均匀。"
+      ],
+      "tags": [
+        "ProjKitchen",
+        "中华菜谱",
+        "川菜"
+      ],
+      "allergens": [
+        "花生",
+        "大豆",
+        "小麦"
+      ],
+      "source": "厨房计划 / Open Kitchen Contributors（MIT；已保留版权及许可声明）",
+      "cuisineGroup": "中华菜谱",
+      "notes": [
+        "花生米关火后再加，保持酥脆口感；碗汁提前调好可以快速完成出锅。",
+        "原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。",
+        "过敏原、荤素和辣度按文字整理，复合调味料配方可能不同，需核对实际包装；未补算营养资料。",
+        "以下漏列食材仅依据原文步骤补录，未编造用量：食用油（原文步骤提及，用量未注明）",
+        "项目补充提示：肉类应充分熟透后食用；原文未提供中心温度核验。",
+        "Copyright (c) 2026 Open Kitchen Contributors；MIT 许可，版权和许可全文保留于来源目录 LICENSE.txt。",
+        "菜谱文字许可（MIT）：\nMIT License\n\nCopyright (c) 2026 Open Kitchen Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+      ],
+      "preparations": [
+        "工具：炒锅"
+      ],
+      "sourceText": "{\n  \"id\": \"gongbaojiding\",\n  \"name\": \"宫保鸡丁（鸡胸肉版）\",\n  \"category\": \"川菜\",\n  \"difficulty\": \"中等\",\n  \"tools\": [\"炒锅\"],\n  \"ingredients\": [\n    { \"name\": \"鸡胸肉\", \"amount\": \"300g\" },\n    { \"name\": \"花生米\", \"amount\": \"50g\" },\n    { \"name\": \"干辣椒\", \"amount\": \"8个\" },\n    { \"name\": \"花椒\", \"amount\": \"1茶匙\" },\n    { \"name\": \"葱白\", \"amount\": \"2根\" },\n    { \"name\": \"蒜\", \"amount\": \"3瓣\" },\n    { \"name\": \"姜\", \"amount\": \"3片\" },\n    { \"name\": \"生抽\", \"amount\": \"1汤匙\" },\n    { \"name\": \"香醋\", \"amount\": \"1汤匙\" },\n    { \"name\": \"白糖\", \"amount\": \"1汤匙\" },\n    { \"name\": \"水淀粉\", \"amount\": \"1汤匙\" },\n    { \"name\": \"料酒\", \"amount\": \"1汤匙\" }\n  ],\n  \"steps\": [\n    \"鸡胸肉切1.5厘米丁，加料酒、生抽、水淀粉抓匀腌制15分钟。\",\n    \"调碗汁：生抽、香醋、白糖、水淀粉混合均匀。\",\n    \"花生米小火炒至金黄酥脆，盛出备用。\",\n    \"锅中油烧至七成热，放入花椒和干辣椒段小火炒香。\",\n    \"放入鸡丁大火快炒至变色。\",\n    \"加入姜片、蒜片、葱白段翻炒出香味。\",\n    \"倒入碗汁快速翻炒均匀，收汁。\",\n    \"关火后加入花生米翻拌均匀。\"\n  ],\n  \"tips\": \"花生米关火后再加，保持酥脆口感；碗汁提前调好可以快速完成出锅。\"\n}\n",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/gongbaojiding.json",
+      "sourcePath": "recipes/gongbaojiding.json",
+      "sourceIdentity": "ProjKitchen:gongbaojiding",
+      "sourceRevision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+      "sourceLicense": "MIT",
+      "sourceLicenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "sourceHistoryUrl": "https://github.com/chenranj/proj.kitchen/commits/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/gongbaojiding.json",
+      "sourceChanges": "原始 JSON 原封保存在 sourceText 和固定版本快照；展示时将食材对象合为文字、工具移到备料，菜名和步骤不改。按原步骤补列食材：食用油（原文步骤提及，用量未注明）。原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。荤素/辣度/过敏原按原文整理；复合调料大豆/小麦按保守过敏提示；熟透提示为项目补充。未补造营养资料。",
+      "sourceCategory": "川菜",
+      "cuisineEvidence": "固定版本原始 JSON category=川菜；保留来源分类，不新增地域推断。",
+      "mealRole": "菜肴",
+      "tastes": [],
+      "ingredientNames": [
+        "鸡胸肉",
+        "花生米",
+        "干辣椒",
+        "花椒",
+        "葱白",
+        "蒜",
+        "姜",
+        "生抽",
+        "香醋",
+        "白糖",
+        "水淀粉",
+        "料酒",
+        "食用油"
+      ],
+      "metadataFlags": {
+        "servingsUnknown": true,
+        "cookingTimeUnknown": true,
+        "servingsEstimated": true,
+        "cookingTimeEstimated": true,
+        "nutritionUnavailable": true,
+        "sourceContentUnverified": true,
+        "allergensInferred": true,
+        "dietTypeInferred": true,
+        "spicyLevelInferred": true,
+        "recipeLicenseExplicit": true,
+        "sourceIngredientsSupplemented": true,
+        "cuisineReviewStatus": "source-explicit"
+      },
+      "portion": null,
+      "nutrition": null
+    },
+    {
+      "name": "红烧肉",
+      "cuisine": "家常菜",
+      "description": "厨房计划提供的红烧肉文字配方。焯水时冷水下锅可以更好地去除血沫；炒糖色时全程小火，避免炒糊发苦。",
+      "emoji": "🍖",
+      "spicyLevel": 0,
+      "dietType": "荤食",
+      "cookingTime": 20,
+      "servings": 2,
+      "difficulty": "中等",
+      "ingredients": [
+        "五花肉 500g",
+        "冰糖 30g",
+        "生抽 2汤匙",
+        "老抽 1汤匙",
+        "料酒 2汤匙",
+        "八角 2个",
+        "桂皮 1小块",
+        "姜 3片",
+        "葱 2根",
+        "食用油（原文步骤：少许）",
+        "热水（原文步骤：没过肉）"
+      ],
+      "steps": [
+        "五花肉切成3厘米见方的块，冷水下锅，加料酒焯水3分钟，捞出洗净浮沫。",
+        "锅中放少许油，小火加入冰糖，不断搅拌至糖融化变为枣红色。",
+        "放入五花肉块翻炒均匀，使每块肉都裹上糖色。",
+        "加入姜片、葱段、八角、桂皮炒出香味。",
+        "倒入料酒、生抽、老抽翻炒上色。",
+        "加入没过肉的热水，大火烧开后转小火炖40分钟。",
+        "开盖大火收汁至汤汁浓稠即可。"
+      ],
+      "tags": [
+        "ProjKitchen",
+        "中华菜谱",
+        "家常菜"
+      ],
+      "allergens": [
+        "大豆",
+        "小麦"
+      ],
+      "source": "厨房计划 / Open Kitchen Contributors（MIT；已保留版权及许可声明）",
+      "cuisineGroup": "中华菜谱",
+      "notes": [
+        "焯水时冷水下锅可以更好地去除血沫；炒糖色时全程小火，避免炒糊发苦。",
+        "原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。",
+        "过敏原、荤素和辣度按文字整理，复合调味料配方可能不同，需核对实际包装；未补算营养资料。",
+        "以下漏列食材仅依据原文步骤补录，未编造用量：食用油（原文步骤：少许）、热水（原文步骤：没过肉）",
+        "项目补充提示：肉类应充分熟透后食用；原文未提供中心温度核验。",
+        "Copyright (c) 2026 Open Kitchen Contributors；MIT 许可，版权和许可全文保留于来源目录 LICENSE.txt。",
+        "菜谱文字许可（MIT）：\nMIT License\n\nCopyright (c) 2026 Open Kitchen Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+      ],
+      "preparations": [
+        "工具：炒锅",
+        "工具：砂锅"
+      ],
+      "sourceText": "{\n  \"id\": \"hongshaorou\",\n  \"name\": \"红烧肉\",\n  \"category\": \"家常菜\",\n  \"difficulty\": \"中等\",\n  \"tools\": [\"炒锅\", \"砂锅\"],\n  \"ingredients\": [\n    { \"name\": \"五花肉\", \"amount\": \"500g\" },\n    { \"name\": \"冰糖\", \"amount\": \"30g\" },\n    { \"name\": \"生抽\", \"amount\": \"2汤匙\" },\n    { \"name\": \"老抽\", \"amount\": \"1汤匙\" },\n    { \"name\": \"料酒\", \"amount\": \"2汤匙\" },\n    { \"name\": \"八角\", \"amount\": \"2个\" },\n    { \"name\": \"桂皮\", \"amount\": \"1小块\" },\n    { \"name\": \"姜\", \"amount\": \"3片\" },\n    { \"name\": \"葱\", \"amount\": \"2根\" }\n  ],\n  \"steps\": [\n    \"五花肉切成3厘米见方的块，冷水下锅，加料酒焯水3分钟，捞出洗净浮沫。\",\n    \"锅中放少许油，小火加入冰糖，不断搅拌至糖融化变为枣红色。\",\n    \"放入五花肉块翻炒均匀，使每块肉都裹上糖色。\",\n    \"加入姜片、葱段、八角、桂皮炒出香味。\",\n    \"倒入料酒、生抽、老抽翻炒上色。\",\n    \"加入没过肉的热水，大火烧开后转小火炖40分钟。\",\n    \"开盖大火收汁至汤汁浓稠即可。\"\n  ],\n  \"tips\": \"焯水时冷水下锅可以更好地去除血沫；炒糖色时全程小火，避免炒糊发苦。\"\n}\n",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/hongshaorou.json",
+      "sourcePath": "recipes/hongshaorou.json",
+      "sourceIdentity": "ProjKitchen:hongshaorou",
+      "sourceRevision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+      "sourceLicense": "MIT",
+      "sourceLicenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "sourceHistoryUrl": "https://github.com/chenranj/proj.kitchen/commits/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/hongshaorou.json",
+      "sourceChanges": "原始 JSON 原封保存在 sourceText 和固定版本快照；展示时将食材对象合为文字、工具移到备料，菜名和步骤不改。按原步骤补列食材：食用油（原文步骤：少许）、热水（原文步骤：没过肉）。原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。荤素/辣度/过敏原按原文整理；复合调料大豆/小麦按保守过敏提示；熟透提示为项目补充。未补造营养资料。",
+      "sourceCategory": "家常菜",
+      "cuisineEvidence": "固定版本原始 JSON category=家常菜；保留来源分类，不新增地域推断。",
+      "mealRole": "菜肴",
+      "tastes": [],
+      "ingredientNames": [
+        "五花肉",
+        "冰糖",
+        "生抽",
+        "老抽",
+        "料酒",
+        "八角",
+        "桂皮",
+        "姜",
+        "葱",
+        "食用油",
+        "热水"
+      ],
+      "metadataFlags": {
+        "servingsUnknown": true,
+        "cookingTimeUnknown": true,
+        "servingsEstimated": true,
+        "cookingTimeEstimated": true,
+        "nutritionUnavailable": true,
+        "sourceContentUnverified": true,
+        "allergensInferred": true,
+        "dietTypeInferred": true,
+        "spicyLevelInferred": true,
+        "recipeLicenseExplicit": true,
+        "sourceIngredientsSupplemented": true,
+        "cuisineReviewStatus": "source-explicit"
+      },
+      "portion": null,
+      "nutrition": null
+    },
+    {
+      "name": "麻婆豆腐（豆瓣酱版）",
+      "cuisine": "川菜",
+      "description": "厨房计划提供的麻婆豆腐（豆瓣酱版）文字配方。豆腐提前焯水可以去豆腥味，也不容易碎；勾芡后不要大力翻炒。",
+      "emoji": "🥘",
+      "spicyLevel": 2,
+      "dietType": "荤食",
+      "cookingTime": 20,
+      "servings": 2,
+      "difficulty": "中等",
+      "ingredients": [
+        "嫩豆腐 1盒（约400g）",
+        "猪肉末 100g",
+        "郫县豆瓣酱 1.5汤匙",
+        "花椒粉 1茶匙",
+        "干辣椒 5个",
+        "蒜末 3瓣",
+        "姜末 1茶匙",
+        "生抽 1汤匙",
+        "水淀粉 2汤匙",
+        "葱花 适量",
+        "盐（原文步骤提及，用量未注明）",
+        "食用油（原文步骤提及，用量未注明）",
+        "水（原文步骤：半碗）"
+      ],
+      "steps": [
+        "豆腐切成2厘米见方的块，放入加了盐的开水中焯2分钟，捞出沥干。",
+        "锅中放油烧热，放入肉末炒至变色发干。",
+        "加入郫县豆瓣酱、姜末、蒜末、干辣椒炒出红油。",
+        "加入半碗水烧开，放入豆腐块，轻轻推动避免弄碎。",
+        "加生抽调味，小火煮3分钟让豆腐入味。",
+        "倒入水淀粉勾芡，轻轻翻动至汤汁浓稠。",
+        "出锅撒花椒粉和葱花。"
+      ],
+      "tags": [
+        "ProjKitchen",
+        "中华菜谱",
+        "川菜"
+      ],
+      "allergens": [
+        "大豆",
+        "小麦"
+      ],
+      "source": "厨房计划 / Open Kitchen Contributors（MIT；已保留版权及许可声明）",
+      "cuisineGroup": "中华菜谱",
+      "notes": [
+        "豆腐提前焯水可以去豆腥味，也不容易碎；勾芡后不要大力翻炒。",
+        "原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。",
+        "过敏原、荤素和辣度按文字整理，复合调味料配方可能不同，需核对实际包装；未补算营养资料。",
+        "以下漏列食材仅依据原文步骤补录，未编造用量：盐（原文步骤提及，用量未注明）、食用油（原文步骤提及，用量未注明）、水（原文步骤：半碗）",
+        "项目补充提示：肉类应充分熟透后食用；原文未提供中心温度核验。",
+        "Copyright (c) 2026 Open Kitchen Contributors；MIT 许可，版权和许可全文保留于来源目录 LICENSE.txt。",
+        "菜谱文字许可（MIT）：\nMIT License\n\nCopyright (c) 2026 Open Kitchen Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+      ],
+      "preparations": [
+        "工具：炒锅"
+      ],
+      "sourceText": "{\n  \"id\": \"mapodoufu\",\n  \"name\": \"麻婆豆腐（豆瓣酱版）\",\n  \"category\": \"川菜\",\n  \"difficulty\": \"中等\",\n  \"tools\": [\"炒锅\"],\n  \"ingredients\": [\n    { \"name\": \"嫩豆腐\", \"amount\": \"1盒（约400g）\" },\n    { \"name\": \"猪肉末\", \"amount\": \"100g\" },\n    { \"name\": \"郫县豆瓣酱\", \"amount\": \"1.5汤匙\" },\n    { \"name\": \"花椒粉\", \"amount\": \"1茶匙\" },\n    { \"name\": \"干辣椒\", \"amount\": \"5个\" },\n    { \"name\": \"蒜末\", \"amount\": \"3瓣\" },\n    { \"name\": \"姜末\", \"amount\": \"1茶匙\" },\n    { \"name\": \"生抽\", \"amount\": \"1汤匙\" },\n    { \"name\": \"水淀粉\", \"amount\": \"2汤匙\" },\n    { \"name\": \"葱花\", \"amount\": \"适量\" }\n  ],\n  \"steps\": [\n    \"豆腐切成2厘米见方的块，放入加了盐的开水中焯2分钟，捞出沥干。\",\n    \"锅中放油烧热，放入肉末炒至变色发干。\",\n    \"加入郫县豆瓣酱、姜末、蒜末、干辣椒炒出红油。\",\n    \"加入半碗水烧开，放入豆腐块，轻轻推动避免弄碎。\",\n    \"加生抽调味，小火煮3分钟让豆腐入味。\",\n    \"倒入水淀粉勾芡，轻轻翻动至汤汁浓稠。\",\n    \"出锅撒花椒粉和葱花。\"\n  ],\n  \"tips\": \"豆腐提前焯水可以去豆腥味，也不容易碎；勾芡后不要大力翻炒。\"\n}\n",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/mapodoufu.json",
+      "sourcePath": "recipes/mapodoufu.json",
+      "sourceIdentity": "ProjKitchen:mapodoufu",
+      "sourceRevision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+      "sourceLicense": "MIT",
+      "sourceLicenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "sourceHistoryUrl": "https://github.com/chenranj/proj.kitchen/commits/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/mapodoufu.json",
+      "sourceChanges": "原始 JSON 原封保存在 sourceText 和固定版本快照；展示时将食材对象合为文字、工具移到备料，菜名和步骤不改。按原步骤补列食材：盐（原文步骤提及，用量未注明）、食用油（原文步骤提及，用量未注明）、水（原文步骤：半碗）。原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。荤素/辣度/过敏原按原文整理；复合调料大豆/小麦按保守过敏提示；熟透提示为项目补充。未补造营养资料。",
+      "sourceCategory": "川菜",
+      "cuisineEvidence": "固定版本原始 JSON category=川菜；保留来源分类，不新增地域推断。",
+      "mealRole": "菜肴",
+      "tastes": [],
+      "ingredientNames": [
+        "嫩豆腐",
+        "猪肉末",
+        "郫县豆瓣酱",
+        "花椒粉",
+        "干辣椒",
+        "蒜末",
+        "姜末",
+        "生抽",
+        "水淀粉",
+        "葱花",
+        "盐",
+        "食用油",
+        "水"
+      ],
+      "metadataFlags": {
+        "servingsUnknown": true,
+        "cookingTimeUnknown": true,
+        "servingsEstimated": true,
+        "cookingTimeEstimated": true,
+        "nutritionUnavailable": true,
+        "sourceContentUnverified": true,
+        "allergensInferred": true,
+        "dietTypeInferred": true,
+        "spicyLevelInferred": true,
+        "recipeLicenseExplicit": true,
+        "sourceIngredientsSupplemented": true,
+        "cuisineReviewStatus": "source-explicit"
+      },
+      "portion": null,
+      "nutrition": null
+    },
+    {
+      "name": "糖醋排骨（炖煮版）",
+      "cuisine": "家常菜",
+      "description": "厨房计划提供的糖醋排骨（炖煮版）文字配方。醋要最后加，太早加会挥发掉酸味；收汁时要不停翻动防止粘锅。",
+      "emoji": "🍖",
+      "spicyLevel": 0,
+      "dietType": "荤食",
+      "cookingTime": 20,
+      "servings": 2,
+      "difficulty": "中等",
+      "ingredients": [
+        "小排 500g",
+        "白糖 3汤匙",
+        "香醋 2汤匙",
+        "生抽 2汤匙",
+        "料酒 1汤匙",
+        "番茄酱 1汤匙",
+        "姜 3片",
+        "白芝麻 适量",
+        "食用油（原文步骤：少许）",
+        "热水（原文步骤：没过排骨）"
+      ],
+      "steps": [
+        "小排冷水下锅加料酒和姜片焯水，捞出洗净。",
+        "锅中放少许油，加白糖小火炒至焦糖色。",
+        "放入排骨翻炒上色。",
+        "加入生抽、料酒、番茄酱翻炒均匀。",
+        "加入没过排骨的热水，大火烧开后转小火炖30分钟。",
+        "开盖加入香醋，大火收汁至浓稠。",
+        "撒白芝麻装盘。"
+      ],
+      "tags": [
+        "ProjKitchen",
+        "中华菜谱",
+        "家常菜"
+      ],
+      "allergens": [
+        "大豆",
+        "小麦",
+        "芝麻"
+      ],
+      "source": "厨房计划 / Open Kitchen Contributors（MIT；已保留版权及许可声明）",
+      "cuisineGroup": "中华菜谱",
+      "notes": [
+        "醋要最后加，太早加会挥发掉酸味；收汁时要不停翻动防止粘锅。",
+        "原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。",
+        "过敏原、荤素和辣度按文字整理，复合调味料配方可能不同，需核对实际包装；未补算营养资料。",
+        "以下漏列食材仅依据原文步骤补录，未编造用量：食用油（原文步骤：少许）、热水（原文步骤：没过排骨）",
+        "项目补充提示：肉类应充分熟透后食用；原文未提供中心温度核验。",
+        "Copyright (c) 2026 Open Kitchen Contributors；MIT 许可，版权和许可全文保留于来源目录 LICENSE.txt。",
+        "菜谱文字许可（MIT）：\nMIT License\n\nCopyright (c) 2026 Open Kitchen Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+      ],
+      "preparations": [
+        "工具：炒锅"
+      ],
+      "sourceText": "{\n  \"id\": \"tangcupaigu\",\n  \"name\": \"糖醋排骨（炖煮版）\",\n  \"category\": \"家常菜\",\n  \"difficulty\": \"中等\",\n  \"tools\": [\"炒锅\"],\n  \"ingredients\": [\n    { \"name\": \"小排\", \"amount\": \"500g\" },\n    { \"name\": \"白糖\", \"amount\": \"3汤匙\" },\n    { \"name\": \"香醋\", \"amount\": \"2汤匙\" },\n    { \"name\": \"生抽\", \"amount\": \"2汤匙\" },\n    { \"name\": \"料酒\", \"amount\": \"1汤匙\" },\n    { \"name\": \"番茄酱\", \"amount\": \"1汤匙\" },\n    { \"name\": \"姜\", \"amount\": \"3片\" },\n    { \"name\": \"白芝麻\", \"amount\": \"适量\" }\n  ],\n  \"steps\": [\n    \"小排冷水下锅加料酒和姜片焯水，捞出洗净。\",\n    \"锅中放少许油，加白糖小火炒至焦糖色。\",\n    \"放入排骨翻炒上色。\",\n    \"加入生抽、料酒、番茄酱翻炒均匀。\",\n    \"加入没过排骨的热水，大火烧开后转小火炖30分钟。\",\n    \"开盖加入香醋，大火收汁至浓稠。\",\n    \"撒白芝麻装盘。\"\n  ],\n  \"tips\": \"醋要最后加，太早加会挥发掉酸味；收汁时要不停翻动防止粘锅。\"\n}\n",
+      "sourceUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/tangcupaigu.json",
+      "sourcePath": "recipes/tangcupaigu.json",
+      "sourceIdentity": "ProjKitchen:tangcupaigu",
+      "sourceRevision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+      "sourceLicense": "MIT",
+      "sourceLicenseUrl": "https://github.com/chenranj/proj.kitchen/blob/faa89fa8008a87b45c264078a3c960deb5470f05/LICENSE",
+      "sourceHistoryUrl": "https://github.com/chenranj/proj.kitchen/commits/faa89fa8008a87b45c264078a3c960deb5470f05/recipes/tangcupaigu.json",
+      "sourceChanges": "原始 JSON 原封保存在 sourceText 和固定版本快照；展示时将食材对象合为文字、工具移到备料，菜名和步骤不改。按原步骤补列食材：食用油（原文步骤：少许）、热水（原文步骤：没过排骨）。原文未注明人数与总制作时间；servings=2、cookingTime=20 仅为现有数据结构兼容占位，实际人数/用时待核对，不代表食用份量、营养份量或真实制作时间。荤素/辣度/过敏原按原文整理；复合调料大豆/小麦按保守过敏提示；熟透提示为项目补充。未补造营养资料。",
+      "sourceCategory": "家常菜",
+      "cuisineEvidence": "固定版本原始 JSON category=家常菜；保留来源分类，不新增地域推断。",
+      "mealRole": "菜肴",
+      "tastes": [],
+      "ingredientNames": [
+        "小排",
+        "白糖",
+        "香醋",
+        "生抽",
+        "料酒",
+        "番茄酱",
+        "姜",
+        "白芝麻",
+        "食用油",
+        "热水"
+      ],
+      "metadataFlags": {
+        "servingsUnknown": true,
+        "cookingTimeUnknown": true,
+        "servingsEstimated": true,
+        "cookingTimeEstimated": true,
+        "nutritionUnavailable": true,
+        "sourceContentUnverified": true,
+        "allergensInferred": true,
+        "dietTypeInferred": true,
+        "spicyLevelInferred": true,
+        "recipeLicenseExplicit": true,
+        "sourceIngredientsSupplemented": true,
+        "cuisineReviewStatus": "source-explicit"
+      },
+      "portion": null,
+      "nutrition": null
+    }
+  ],
+  "files": [
+    {
+      "path": "recipes/fanqiechaodan.json",
+      "sha256": "e0a7a2456b878c8d3cf8713e4af7a92f46460a94f8b273803ef75cbb0aa0f995",
+      "recipeName": "番茄炒蛋",
+      "sourceIdentity": "ProjKitchen:fanqiechaodan",
+      "supplements": []
+    },
+    {
+      "path": "recipes/gongbaojiding.json",
+      "sha256": "636e62de2ab26e35352a865a37bdeb1447627f5b412e9262e0a3f523a38b5139",
+      "recipeName": "宫保鸡丁（鸡胸肉版）",
+      "sourceIdentity": "ProjKitchen:gongbaojiding",
+      "supplements": [
+        "食用油（原文步骤提及，用量未注明）"
+      ]
+    },
+    {
+      "path": "recipes/hongshaorou.json",
+      "sha256": "8a33d7c1d3740164398f60a324696edb5d73b1a7c737c59361082c0c7415dd18",
+      "recipeName": "红烧肉",
+      "sourceIdentity": "ProjKitchen:hongshaorou",
+      "supplements": [
+        "食用油（原文步骤：少许）",
+        "热水（原文步骤：没过肉）"
+      ]
+    },
+    {
+      "path": "recipes/mapodoufu.json",
+      "sha256": "676842ed49fae2526ad39858e3e95491ffdb3f077dba498d61cec04b4e1e021c",
+      "recipeName": "麻婆豆腐（豆瓣酱版）",
+      "sourceIdentity": "ProjKitchen:mapodoufu",
+      "supplements": [
+        "盐（原文步骤提及，用量未注明）",
+        "食用油（原文步骤提及，用量未注明）",
+        "水（原文步骤：半碗）"
+      ]
+    },
+    {
+      "path": "recipes/tangcupaigu.json",
+      "sha256": "8f8dde520962dd1a53ac99cfedae82efb2af069100fd7db8cb7f2760dacdd7f9",
+      "recipeName": "糖醋排骨（炖煮版）",
+      "sourceIdentity": "ProjKitchen:tangcupaigu",
+      "supplements": [
+        "食用油（原文步骤：少许）",
+        "热水（原文步骤：没过排骨）"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+<view class="page-shell journal-page">
+  <view class="page-heading history-heading flex-between">
+    <view>
+      <text class="section-eyebrow">MY FOOD JOURNAL / 本机手账</text>
+      <text class="page-title">一餐一记，都是日常。</text>
+      <text class="page-subtitle">保存本机确认用餐与在线“做过了”的记录。</text>
+    </view>
+    <view class="clear-link" wx:if="{{history.length}}" bindtap="onClearHistory">清空</view>
+  </view>
+
+  <view class="stats-grid">
+    <view class="surface stat-card stat-card-wide">
+      <view class="journal-card-heading"><text class="stat-label">这一周，好好吃饭</text><text>本机记录</text></view>
+      <text class="spend-context">已填写金额的实际消费</text>
+      <text class="stat-value amount-value">¥{{stats.actualSpendText}}</text>
+      <text class="stat-caption">{{stats.weekCount}} 次用餐 · {{stats.pendingAmountCount}} 笔待补金额</text>
+    </view>
+    <view class="surface stat-card spend-card">
+      <text class="stat-label">本月消费</text>
+      <text class="stat-value spend-value">¥{{stats.monthSpendText}}</text>
+      <text class="stat-caption">{{stats.monthCount}} 次 · {{stats.monthPendingAmountCount}} 笔待补</text>
+    </view>
+    <view class="surface stat-card spend-card">
+      <text class="stat-label">本年消费</text>
+      <text class="stat-value spend-value">¥{{stats.yearSpendText}}</text>
+      <text class="stat-caption">{{stats.yearCount}} 次 · {{stats.yearPendingAmountCount}} 笔待补</text>
+    </view>
+    <view class="surface stat-card">
+      <text class="stat-label">最常吃</text>
+      <text class="stat-value">{{stats.topCategory}}</text>
+      <text class="stat-caption">本周分类</text>
+    </view>
+    <view class="surface stat-card">
+      <text class="stat-label">连续打卡</text>
+      <text class="stat-value">{{stats.streak}} 天</text>
+      <text class="stat-caption">保持记录</text>
+    </view>
+  </view>
+
+  <view class="surface query-card">
+    <view class="query-heading flex-between">
+      <text class="section-title">消费查询</text>
+      <text class="section-caption">{{queryRecords.length}} 条</text>
+    </view>
+    <view class="date-query-row">
+      <picker class="date-picker" mode="date" value="{{queryStartDate}}" end="{{queryEndDate}}" bindchange="onQueryStartChange">
+        <text class="date-label-title">开始</text>
+        <text class="date-value">{{queryStartDate}}</text>
+      </picker>
+      <picker class="date-picker" mode="date" value="{{queryEndDate}}" start="{{queryStartDate}}" bindchange="onQueryEndChange">
+        <text class="date-label-title">结束</text>
+        <text class="date-value">{{queryEndDate}}</text>
+      </picker>
+    </view>
+    <view class="query-shortcuts">
+      <view class="query-chip" bindtap="onQueryThisMonth">本月</view>
+      <view class="query-chip" bindtap="onQueryThisYear">本年</view>
+    </view>
+    <view class="query-result">
+      <text class="query-range">{{querySummary}}</text>
+      <text class="query-amount">¥{{queryStats.spendText}}</text>
+      <text class="query-caption">{{queryStats.count}} 次用餐 · {{queryStats.pendingAmountCount}} 笔待补金额 · 最常吃 {{queryStats.topCategory}}</text>
+    </view>
+    <view class="query-records" wx:if="{{queryRecords.length}}">
+      <view class="query-record" wx:for="{{queryRecords}}" wx:key="id">
+        <text class="query-record-name">{{item.dateLabel}} {{item.name}}</text>
+        <text class="query-record-amount {{item.hasAmount ? '' : 'pending'}}">{{item.hasAmount ? '¥' + item.amountText : '待补'}}</text>
+      </view>
+    </view>
+    <view class="query-empty" wx:else>当前日期范围暂无记录</view>
+  </view>
+
+  <view class="records-heading flex-between">
+    <text class="section-title">全部记录</text>
+    <text class="section-caption">{{history.length}} 条</text>
+  </view>
+
+  <view wx:if="{{history.length}}" class="record-list">
+    <view class="surface record-item" wx:for="{{history}}" wx:key="id">
+      <view class="record-main flex-between">
+        <view class="record-date">
+          <text class="date-label">{{item.dateLabel}}</text>
+          <text class="time-label">{{item.timeLabel}}</text>
+        </view>
+        <view class="record-content">
+          <view class="record-name-row">
+            <text class="record-name">{{item.name}}</text>
+            <text class="record-category">{{item.category}}</text>
+          </view>
+          <text class="record-detail">{{item.people}} 人用餐</text>
+        </view>
+        <text class="record-total {{item.hasAmount ? '' : 'pending'}}">{{item.hasAmount ? '¥' + item.amountText : '待补金额'}}</text>
+      </view>
+      <view class="amount-editor" wx:if="{{editingAmountId === item.id}}">
+        <view class="amount-input-wrap">
+          <text class="currency-mark">¥</text>
+          <input class="amount-input" type="digit" maxlength="10" focus="{{true}}" placeholder="输入本次实际总金额" value="{{amountInput}}" bindinput="onAmountInput" />
+        </view>
+        <view class="amount-editor-actions">
+          <view class="amount-action cancel" bindtap="onCancelAmount">取消</view>
+          <view class="amount-action save" bindtap="onSaveAmount">保存金额</view>
+        </view>
+      </view>
+      <view class="record-actions" wx:else>
+        <view class="record-action amount" data-id="{{item.id}}" bindtap="onEditAmount">{{item.hasAmount ? '修改金额' : '吃完补金额'}}</view>
+        <view class="record-action delete" data-id="{{item.id}}" bindtap="onDeleteRecord">删除记录</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="surface empty-state" wx:else>
+    <text class="empty-title">还没有饮食记录</text>
+    <text class="empty-desc">确认推荐后会先生成用餐记录，吃完再填写实际总金额。</text>
+    <view class="button-primary empty-button" bindtap="onGoRecommend">去做今天的决定</view>
+  </view>
+</view>

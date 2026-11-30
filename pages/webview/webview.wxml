@@ -1,0 +1,8 @@
+<view wx:if="{{url}}" class="webview-page">
+  <web-view src="{{url}}"></web-view>
+</view>
+<view wx:else class="webview-empty">
+  <view class="webview-symbol">🎬</view>
+  <text>视频链接不可用，可返回菜谱页复制链接后在对应平台打开。</text>
+  <button bindtap="onCopyLink" disabled="{{!url}}">复制链接</button>
+</view>

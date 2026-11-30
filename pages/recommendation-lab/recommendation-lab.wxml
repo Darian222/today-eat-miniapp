@@ -1,0 +1,30 @@
+<view class="page-shell lab-page">
+  <view class="ui-topline"><text class="ui-kicker">今天吃食 / 推荐实验室</text><button class="ui-round-button lab-refresh" aria-label="刷新算法对比" bindtap="onRefresh" disabled="{{busy}}">↻</button></view>
+  <view class="cloud-hero lab-hero"><text class="cloud-title">为什么，推荐这一道？</text><text class="cloud-copy">同一份候选，四种答案。让推荐过程看得见。</text></view>
+  <view class="surface cloud-card lab-controls">
+    <view class="ui-segmented"><button class="{{source === 'sandbox' ? 'active' : ''}}" data-source="sandbox" bindtap="onSource" disabled="{{busy}}">教学沙盒</button><button class="{{source === 'real' ? 'active' : ''}}" data-source="real" bindtap="onSource" disabled="{{busy}}">我的真实反馈</button></view>
+    <view wx:if="{{source === 'sandbox'}}" class="cloud-chips"><view class="cloud-chip {{scenario === 'warm' ? 'active' : ''}}" data-scenario="warm" bindtap="onScenario">已有共同反馈</view><view class="cloud-chip {{scenario === 'cold' ? 'active' : ''}}" data-scenario="cold" bindtap="onScenario">新用户冷启动</view></view>
+    <view class="lab-control-row"><text>{{cuisines[cuisineIndex]}} · {{times[timeIndex]}}</text><button bindtap="onToggleFilters" disabled="{{busy}}">筛选 {{showFilters ? '↑' : '↓'}}</button><button wx:if="{{source === 'sandbox'}}" bindtap="onReset" disabled="{{busy}}">重置 ↻</button></view>
+    <view wx:if="{{showFilters}}" class="cloud-row lab-filter-options"><picker range="{{cuisines}}" value="{{cuisineIndex}}" bindchange="onCuisine" disabled="{{busy}}"><view class="cloud-chip">{{cuisines[cuisineIndex]}} ▾</view></picker><picker range="{{times}}" value="{{timeIndex}}" bindchange="onTime" disabled="{{busy}}"><view class="cloud-chip">{{times[timeIndex]}} ▾</view></picker></view>
+    <view class="lab-source-note">{{source === 'sandbox' ? '独立教学数据 · 模拟操作不写入真实账号' : '仅比较自己的反馈 · 不展示其他用户身份'}}</view>
+  </view>
+  <view wx:if="{{error}}" class="cloud-error">{{error}}<view class="cloud-link" bindtap="onProfile">查看我的口味偏好 ›</view></view><view wx:if="{{busy}}" class="cloud-empty">正在比较相同候选中的四种排序…</view>
+  <block wx:if="{{report && !busy}}">
+    <view class="lab-warning">{{report.dataLabel}}<text>{{report.warning}}</text></view>
+    <view class="lab-metrics"><view><text>{{current.totalCandidates}}</text><text>合格候选</text></view><view><text>{{current.neighborCount}}</text><text>正相似用户</text></view><view><text>{{current.behaviorRecipeCount}}</text><text>已反馈菜谱</text></view></view>
+    <view class="lab-overview"><view wx:for="{{columns}}" wx:key="key" class="surface lab-overview-card {{selected === index ? 'selected' : ''}}" data-index="{{index}}" bindtap="onAlgorithm"><view><text class="overview-order">0{{index + 1}}</text><text>{{item.label}}</text></view><text>{{item.items.length ? item.items[0].name : '没有合格候选'}}</text><text>{{item.algorithmText}}</text></view></view>
+    <view class="cloud-chips"><view wx:for="{{columns}}" wx:key="key" class="cloud-chip {{selected === index ? 'active' : ''}}" data-index="{{index}}" bindtap="onAlgorithm">{{item.label}}</view></view>
+    <view class="cloud-hint">实际采用：{{current.algorithmText}}。{{current.notice}}<text class="lab-small">固定随机种子：{{report.seed}}；分数是排序依据，不是喜欢概率。</text></view>
+    <view wx:if="{{feedbackNote}}" class="lab-warning">{{feedbackNote}}</view>
+    <view wx:if="{{differences.length}}" class="surface cloud-card"><text class="section-title">这次反馈，改变了什么？</text><view wx:for="{{differences}}" wx:key="id" class="lab-change"><text>{{item.name}}</text><text>{{item.before}} → {{item.after}}</text><text>{{item.change}}</text></view><text class="cloud-hint">仅比较前5名变化，不代表算法效果提升。</text></view>
+    <view wx:if="{{!current.items.length}}" class="cloud-empty">所有菜谱都被当前条件排除了。不会为了有结果放宽忌口。</view>
+    <view wx:if="{{current.items.length}}" class="ui-section"><view><text class="ui-section-title">{{current.label}} · 前5名</text><text class="ui-section-copy">展开分数，核对每一项贡献。</text></view><text class="ui-count">{{current.items.length}} 道</text></view>
+    <view wx:for="{{current.items}}" wx:key="id" class="surface cloud-card">
+      <view class="lab-result-heading"><text class="lab-rank">{{item.rank}}</text><view><text class="cloud-name">{{item.emoji}} {{item.name}}</text><text class="cloud-meta">{{item.cuisine}} · {{item.cookingTime}}分钟</text></view><text class="lab-score">{{item.scoreText}}</text></view>
+      <text class="cloud-reason">{{item.reason}}</text><view class="cloud-link" data-id="{{item.id}}" bindtap="onExplain">{{item.expanded ? '收起计算过程 ↑' : '展开分数组成 ↓'}}</view>
+      <view wx:if="{{item.expanded}}"><view wx:for="{{item.scoreRows}}" wx:for-item="component" wx:key="key" class="lab-component"><view><text>{{component.label}}</text><text>{{component.raw}} × {{component.weight}} = {{component.contribution}}</text></view><view class="lab-bar"><view style="width:{{component.width}}%"></view></view></view><text class="cloud-hint">色条表示各项对当前总分的贡献比例。所有算法遵守同一组过滤条件。</text></view>
+      <view class="lab-feedback"><button size="mini" data-id="{{item.id}}" data-type="favorite" bindtap="onFeedback" disabled="{{busy}}">{{source === 'sandbox' ? '模拟收藏' : '收藏'}}</button><button size="mini" data-id="{{item.id}}" data-type="rate" bindtap="onFeedback" disabled="{{busy}}">{{source === 'sandbox' ? '模拟5星' : '评5星'}}</button><button size="mini" data-id="{{item.id}}" data-type="dislike" bindtap="onFeedback" disabled="{{busy}}">{{source === 'sandbox' ? '模拟不喜欢' : '不喜欢'}}</button></view>
+    </view>
+    <view class="cloud-hint">过滤排除 {{current.diagnostics.excludedCount}} / {{current.diagnostics.catalogCount}} 道。各项按首次不满足的原因计数，不重复统计：忌口 {{current.diagnostics.exclusions.allergy}}，辣度 {{current.diagnostics.exclusions.spicy}}，用时 {{current.diagnostics.exclusions.time}}，不喜欢 {{current.diagnostics.exclusions.disliked}}，其他条件继续在服务器执行。</view>
+  </block>
+</view>

@@ -1,0 +1,241 @@
+<view class="page-shell family-page">
+  <view wx:if="{{loading}}" class="status-card">正在读取家庭数据…</view>
+  <view wx:elif="{{error}}" class="status-card error">
+    <text>{{error}}</text>
+    <button class="outline-button" bindtap="load">重新加载</button>
+  </view>
+
+  <block wx:elif="{{loginRequired}}">
+    <view class="welcome-heading">
+      <text class="welcome-kicker">家庭健康膳食</text>
+      <text class="welcome-title">一家人的健康餐桌</text>
+      <text class="welcome-copy">登录后，与家人共享食材库存、每周菜单和采购清单。</text>
+    </view>
+    <view class="welcome-card primary-welcome">
+      <text class="section-title">开启家庭空间</text>
+      <text class="form-help">使用微信登录，创建家庭或通过邀请码加入家人的厨房。</text>
+      <button class="hero-button full-button" bindtap="onLoginEntry">微信登录</button>
+    </view>
+    <button class="text-button" bindtap="onBrowseRecipes">先逛逛菜谱推荐</button>
+  </block>
+
+  <block wx:elif="{{!dashboard.household}}">
+    <view class="welcome-heading">
+      <text class="welcome-kicker">家庭健康膳食</text>
+      <text class="welcome-title">一起吃好每一餐</text>
+      <text class="welcome-copy">共享家庭成员健康档案、食材库存、菜单计划和采购进度。</text>
+    </view>
+    <view class="welcome-card primary-welcome">
+      <text class="section-title">创建家庭空间</text>
+      <text class="form-help">创建后会生成邀请码，邀请家人一起管理。</text>
+      <input class="form-input" placeholder="例如：林家小厨房" value="{{createName}}" bindinput="onCreateName" />
+      <button class="hero-button full-button" loading="{{saving}}" bindtap="onCreateFamily">创建家庭</button>
+    </view>
+    <view class="welcome-card">
+      <text class="section-title">已有家庭邀请码</text>
+      <input class="form-input" placeholder="输入 6 位邀请码" value="{{inviteCode}}" bindinput="onInviteCode" />
+      <button class="outline-button full-button" loading="{{saving}}" bindtap="onJoinFamily">加入家庭</button>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="household-header">
+      <view class="household-copy">
+        <text class="household-name">{{dashboard.household.name}}</text>
+        <text class="household-members">{{dashboardView.memberCount}}位家人</text>
+      </view>
+      <button class="invite-button" bindtap="onCopyInvite">邀请码</button>
+    </view>
+
+    <view class="today-heading">
+      <text class="today-date">{{dashboardView.dateLabel}}</text>
+      <text class="today-title">今日餐桌</text>
+      <image class="title-underline" src="/assets/family/title-underline.png" mode="aspectFit" />
+    </view>
+
+    <view class="meal-hero {{dashboardView.todayPlan && dashboardView.todayPlan.status === 'completed' ? 'completed' : ''}}">
+      <view class="meal-copy" wx:if="{{dashboardView.todayPlan}}">
+        <text class="meal-label">今日{{dashboardView.todayPlan.mealType}}</text>
+        <text class="meal-name">{{dashboardView.todayPlan.recipe ? dashboardView.todayPlan.recipe.name : '菜谱已失效'}}</text>
+        <text class="serving-pill">{{dashboardView.todayPlan.status === 'completed' ? '已完成' : dashboardView.todayPlan.servings + '人'}}</text>
+      </view>
+      <view class="meal-copy" wx:else>
+        <text class="meal-label">今天的家庭菜单</text>
+        <text class="meal-name empty-meal-name">还没安排</text>
+        <text class="serving-pill">现在计划</text>
+      </view>
+      <button class="hero-button meal-action" data-id="{{dashboardView.todayPlan ? dashboardView.todayPlan.id : ''}}" bindtap="onHeroAction">
+        {{dashboardView.todayPlan && dashboardView.todayPlan.status === 'planned' ? '完成本餐' : dashboardView.todayPlan ? '查看菜单' : '安排一餐'}}
+      </button>
+    </view>
+
+    <view wx:if="{{dashboardView.topAlert}}" class="alert-strip" data-tab="{{dashboardView.topAlert.tab}}" bindtap="onAlertAction">
+      <text class="alert-count">{{dashboard.summary.alertCount}}项提醒</text>
+      <text class="alert-title">{{dashboardView.topAlert.title}}</text>
+      <text class="alert-link">查看</text>
+    </view>
+    <view wx:else class="alert-strip calm-strip">
+      <text class="alert-count">今日安心</text>
+      <text class="alert-title">没有需要马上处理的事项</text>
+    </view>
+
+    <view class="family-tabs">
+      <button wx:for="{{tabs}}" wx:key="key" class="{{activeTab === item.key ? 'active' : ''}}" data-key="{{item.key}}" bindtap="onTab">{{item.label}}</button>
+    </view>
+
+    <block wx:if="{{activeTab === 'overview'}}">
+      <view class="content-section first-section">
+        <view class="section-heading-row">
+          <text class="content-title">今日要处理</text>
+          <text class="section-meta">{{dashboardView.actions.length}}项</text>
+        </view>
+        <view class="action-list" wx:if="{{dashboardView.actions.length}}">
+          <view class="action-row" wx:for="{{dashboardView.actions}}" wx:key="id" data-tab="{{item.tab}}" bindtap="onAlertAction">
+            <text class="action-tag action-{{item.type}} {{item.level === 'critical' ? 'critical' : ''}}">{{item.label}}</text>
+            <view class="action-copy">
+              <text class="item-title">{{item.title}}</text>
+              <text class="item-meta">{{item.detail}}</text>
+            </view>
+            <text class="row-link">处理</text>
+          </view>
+        </view>
+        <view class="empty-line" wx:else>今天没有待处理事项，可以安心准备下一餐。</view>
+      </view>
+
+      <view class="content-section week-section">
+        <view class="section-heading-row week-heading">
+          <view>
+            <text class="content-title">本周餐桌</text>
+            <text class="week-copy">已完成{{dashboardView.week.completed}}餐 / 共{{dashboardView.week.total}}餐</text>
+          </view>
+          <view class="week-progress">
+            <view wx:for="{{dashboardView.week.days}}" wx:key="date" class="week-dot {{item.state}}"></view>
+          </view>
+        </view>
+      </view>
+
+      <view class="content-section member-section">
+        <view class="section-heading-row">
+          <view>
+            <text class="content-title">家庭成员</text>
+            <text class="section-copy">健康档案会用于菜单推荐与过敏提醒</text>
+          </view>
+          <button wx:if="{{dashboard.household.role === 'owner'}}" class="section-action" data-panel="memberPanelOpen" bindtap="onTogglePanel">{{memberPanelOpen ? '收起' : '管理'}}</button>
+        </view>
+
+        <view class="form-panel" wx:if="{{memberPanelOpen && dashboard.household.role === 'owner'}}">
+          <view class="form-grid"><input class="form-input" placeholder="成员称呼" value="{{memberForm.name}}" data-group="memberForm" data-field="name" bindinput="onFormInput" /><input class="form-input" placeholder="与家庭关系" value="{{memberForm.relation}}" data-group="memberForm" data-field="relation" bindinput="onFormInput" /></view>
+          <picker range="{{ageGroups}}" value="{{ageIndex}}" bindchange="onAgeChange"><view class="form-input picker-value">年龄分组：{{ageGroups[ageIndex]}}</view></picker>
+          <input class="form-input" placeholder="健康标签，如控盐、减脂" value="{{memberForm.healthTags}}" data-group="memberForm" data-field="healthTags" bindinput="onFormInput" />
+          <input class="form-input" placeholder="过敏原，用逗号分隔" value="{{memberForm.allergies}}" data-group="memberForm" data-field="allergies" bindinput="onFormInput" />
+          <button class="hero-button full-button" loading="{{saving}}" bindtap="onAddMember">{{editingMemberId ? '保存成员档案' : '添加成员档案'}}</button>
+          <button class="text-button" wx:if="{{editingMemberId}}" bindtap="onCancelMemberEdit">取消编辑</button>
+        </view>
+
+        <view class="simple-list" wx:if="{{dashboard.members.length}}">
+          <view class="simple-row" wx:for="{{dashboard.members}}" wx:key="id">
+            <view class="member-avatar">{{item.initial}}</view>
+            <view class="simple-copy">
+              <text class="item-title">{{item.name}} · {{item.relation}}</text>
+              <text class="item-meta">{{item.ageGroup}} · 健康标签{{item.healthTags.length}}项 · 过敏原{{item.allergies.length}}项</text>
+            </view>
+            <view class="row-actions" wx:if="{{dashboard.household.role === 'owner'}}"><button class="text-action" data-id="{{item.id}}" bindtap="onEditMember">编辑</button><button class="text-action danger" data-id="{{item.id}}" bindtap="onDeleteMember">移除</button></view>
+          </view>
+        </view>
+        <view class="empty-line" wx:else>还没有家庭成员档案</view>
+        <button class="leave-family-button" bindtap="onLeaveFamily">退出当前家庭</button>
+      </view>
+    </block>
+
+    <block wx:if="{{activeTab === 'pantry'}}">
+      <view class="content-section first-section">
+        <view class="section-heading-row">
+          <view><text class="content-title">家庭食材</text><text class="section-copy">{{dashboard.summary.activePantry || 0}}个批次在库 · {{dashboard.summary.expiringSoon || 0}}个临期</text></view>
+          <button class="section-action filled" data-panel="pantryFormOpen" bindtap="onTogglePanel">{{pantryFormOpen ? '收起' : '食材入库'}}</button>
+        </view>
+        <view class="form-panel" wx:if="{{pantryFormOpen}}">
+          <view class="form-grid"><input class="form-input" placeholder="食材名称" value="{{pantryForm.name}}" data-group="pantryForm" data-field="name" bindinput="onFormInput" /><input class="form-input" placeholder="分类" value="{{pantryForm.category}}" data-group="pantryForm" data-field="category" bindinput="onFormInput" /></view>
+          <view class="form-grid"><input class="form-input" type="digit" placeholder="数量" value="{{pantryForm.quantity}}" data-group="pantryForm" data-field="quantity" bindinput="onFormInput" /><input class="form-input" placeholder="单位" value="{{pantryForm.unit}}" data-group="pantryForm" data-field="unit" bindinput="onFormInput" /></view>
+          <view class="form-grid"><picker mode="date" value="{{pantryForm.producedOn}}" data-group="pantryForm" data-field="producedOn" bindchange="onFormInput"><view class="form-input picker-value">生产 {{pantryForm.producedOn || '可不填'}}</view></picker><picker mode="date" value="{{pantryForm.purchasedOn}}" data-group="pantryForm" data-field="purchasedOn" bindchange="onFormInput"><view class="form-input picker-value">采购 {{pantryForm.purchasedOn || '选择日期'}}</view></picker></view>
+          <view class="form-grid"><picker mode="date" value="{{pantryForm.expiresOn}}" data-group="pantryForm" data-field="expiresOn" bindchange="onFormInput"><view class="form-input picker-value">到期 {{pantryForm.expiresOn || '可不填'}}</view></picker><input class="form-input" placeholder="储存位置" value="{{pantryForm.storageLocation}}" data-group="pantryForm" data-field="storageLocation" bindinput="onFormInput" /></view>
+          <view class="form-grid"><input class="form-input" type="digit" placeholder="采购金额，可不填" value="{{pantryForm.cost}}" data-group="pantryForm" data-field="cost" bindinput="onFormInput" /><input class="form-input" type="digit" placeholder="库存预警线" value="{{pantryForm.minimumQuantity}}" data-group="pantryForm" data-field="minimumQuantity" bindinput="onFormInput" /></view>
+          <button class="hero-button full-button" loading="{{saving}}" bindtap="onAddPantry">确认入库</button>
+        </view>
+        <view class="collection-list" wx:if="{{dashboard.pantry.length}}">
+          <view class="collection-row pantry-{{item.status}}" wx:for="{{dashboard.pantry}}" wx:key="id">
+            <text class="state-chip {{item.status}}">{{item.status === 'active' ? (item.lowStock ? '不足' : '在库') : item.status === 'expired' ? '过期' : item.status === 'wasted' ? '浪费' : '用完'}}</text>
+            <view class="simple-copy"><text class="item-title">{{item.name}} · {{item.quantity}}{{item.unit}}</text><text class="item-meta">{{item.category}} · {{item.storageLocation}} · {{item.expiresOn ? '到期 ' + item.expiresOn : '未设置保质期'}}</text></view>
+            <view class="row-actions" wx:if="{{item.status === 'active' || item.status === 'expired'}}"><button wx:if="{{item.status === 'active'}}" class="text-action" data-id="{{item.id}}" data-quantity="{{item.quantity}}" data-unit="{{item.unit}}" bindtap="onPantryAdjust">盘点</button><button wx:if="{{item.status === 'active'}}" class="text-action" data-id="{{item.id}}" data-type="consumed" data-quantity="{{item.quantity}}" data-unit="{{item.unit}}" bindtap="onPantryUse">使用</button><button class="text-action danger" data-id="{{item.id}}" data-type="wasted" data-quantity="{{item.quantity}}" data-unit="{{item.unit}}" bindtap="onPantryUse">废弃</button></view>
+          </view>
+        </view>
+        <view class="empty-line" wx:else>冰箱还没有食材，先完成一次入库。</view>
+      </view>
+    </block>
+
+    <block wx:if="{{activeTab === 'plans'}}">
+      <view class="content-section first-section">
+        <view class="section-heading-row">
+          <view><text class="content-title">家庭菜单</text><text class="section-copy">按日期、餐次和人数安排本周餐桌</text></view>
+          <button class="section-action filled" data-panel="planFormOpen" bindtap="onTogglePanel">{{planFormOpen ? '收起' : '安排一餐'}}</button>
+        </view>
+        <view class="recommend-panel week-plan-panel">
+          <view class="recommend-top"><view><text class="recommend-title">一周菜单</text><text class="section-copy">按家庭忌口、库存和临期食材自动排餐</text></view><button class="section-action" loading="{{weekPlanLoading}}" bindtap="onPreviewWeekPlan">{{weekPlan ? '换一份' : '生成预览'}}</button></view>
+          <view class="form-grid week-plan-controls"><picker mode="date" value="{{weekPlanForm.from}}" data-group="weekPlanForm" data-field="from" bindchange="onFormInput"><view class="form-input picker-value">{{weekPlanForm.from}}</view></picker><input class="form-input" type="number" placeholder="每餐人数" value="{{weekPlanForm.servings}}" data-group="weekPlanForm" data-field="servings" bindinput="onFormInput" /></view>
+          <block wx:if="{{weekPlan}}">
+            <text class="recommend-notice">{{weekPlan.summary.planCount}}餐 · {{weekPlan.summary.uniqueRecipes}}道不重复 · 库存匹配{{weekPlan.summary.pantryMatchedMeals}}餐 · 临期优先{{weekPlan.summary.expiringMeals}}餐 · 缺货食材{{weekPlan.summary.missingIngredients}}种</text>
+            <view class="week-days">
+              <view class="week-day" wx:for="{{weekPlan.days}}" wx:key="date">
+                <view class="week-day-head"><text class="week-date">{{item.weekday}} {{item.date}}</text><text class="week-meta">{{item.meals.length}}餐</text></view>
+                <view class="week-meals"><view class="week-meal" wx:for="{{item.meals}}" wx:for-item="meal" wx:key="mealType" data-id="{{meal.recipe.id}}" bindtap="onOpenRecipe"><text class="week-meal-type">{{meal.mealType}}</text><text class="week-meal-name">{{meal.recipe.emoji}} {{meal.recipe.name}}</text></view></view>
+              </view>
+            </view>
+            <button class="hero-button full-button" loading="{{saving}}" bindtap="onApplyWeekPlan">采用这份菜单并生成采购清单</button>
+            <button class="text-action week-plan-clear" bindtap="onClearWeekPlan">清空预览</button>
+          </block>
+        </view>
+        <view class="recommend-panel">
+          <view class="recommend-top"><view><text class="recommend-title">家庭健康推荐</text><text class="section-copy">结合健康标签、过敏原与现有库存</text></view><button class="section-action" loading="{{recommendationLoading}}" bindtap="onFamilyRecommend">生成推荐</button></view>
+          <text class="recommend-notice" wx:if="{{recommendations}}">{{recommendations.notice}}</text>
+          <view class="recommend-list" wx:if="{{recommendations && recommendations.items.length}}"><view class="recommend-item" wx:for="{{recommendations.items}}" wx:key="id" data-id="{{item.id}}" bindtap="onOpenRecipe"><text class="recommend-rank">{{index + 1}}</text><view><text class="item-title">{{item.name}}</text><text class="item-meta">{{item.reasons[0]}} · 匹配分{{item.score}}</text></view><text class="row-link">查看</text></view></view>
+        </view>
+        <view class="form-panel" wx:if="{{planFormOpen}}">
+          <view class="form-grid"><picker mode="date" value="{{planForm.date}}" data-group="planForm" data-field="date" bindchange="onFormInput"><view class="form-input picker-value">{{planForm.date}}</view></picker><picker range="{{mealTypes}}" value="{{mealTypeIndex}}" bindchange="onMealTypeChange"><view class="form-input picker-value">{{mealTypes[mealTypeIndex]}}</view></picker></view>
+          <picker range="{{recipeNames}}" value="{{recipeIndex}}" bindchange="onRecipeChange"><view class="form-input picker-value">{{recipeNames.length ? recipeNames[recipeIndex] : '暂无菜谱'}}</view></picker>
+          <input class="form-input" type="number" placeholder="用餐人数" value="{{planForm.servings}}" data-group="planForm" data-field="servings" bindinput="onFormInput" />
+          <button class="hero-button full-button" disabled="{{!recipeNames.length}}" loading="{{saving}}" bindtap="onAddPlan">加入家庭菜单</button>
+        </view>
+        <view class="collection-list" wx:if="{{dashboard.mealPlans.length}}"><view class="collection-row {{item.status === 'completed' ? 'plan-completed' : ''}}" wx:for="{{dashboard.mealPlans}}" wx:key="id"><text class="state-chip {{item.status}}">{{item.status === 'completed' ? '完成' : item.mealType}}</text><view class="simple-copy"><text class="item-title">{{item.recipe ? item.recipe.name : '菜谱已失效'}}</text><text class="item-meta">{{item.date}} · {{item.status === 'completed' ? '已完成 ' + item.actualServings + ' 人' : item.servings + ' 人待执行'}}</text></view><view class="row-actions" wx:if="{{item.status === 'planned'}}"><button class="text-action" data-id="{{item.id}}" bindtap="onCompletePlan">完成</button><button class="text-action danger" data-id="{{item.id}}" bindtap="onDeletePlan">移除</button></view></view></view>
+        <view class="empty-line" wx:else>还没有安排家庭菜单。</view>
+      </view>
+    </block>
+
+    <block wx:if="{{activeTab === 'shopping'}}">
+      <view class="content-section first-section">
+        <view class="section-heading-row">
+          <view><text class="content-title">采购清单</text><text class="section-copy">{{dashboard.summary.pendingShopping || 0}}项待采购，可直接转入库存</text></view>
+          <button class="section-action filled" bindtap="onGenerateShopping">从菜单生成</button>
+        </view>
+        <button class="manual-add" data-panel="shoppingFormOpen" bindtap="onTogglePanel">{{shoppingFormOpen ? '收起手动添加' : '手动添加采购项'}}</button>
+        <view class="form-panel" wx:if="{{shoppingFormOpen}}"><view class="form-grid"><input class="form-input" placeholder="采购项" value="{{shoppingForm.name}}" data-group="shoppingForm" data-field="name" bindinput="onFormInput" /><input class="form-input" placeholder="数量说明" value="{{shoppingForm.quantityText}}" data-group="shoppingForm" data-field="quantityText" bindinput="onFormInput" /></view><view class="form-grid"><input class="form-input" placeholder="分类" value="{{shoppingForm.category}}" data-group="shoppingForm" data-field="category" bindinput="onFormInput" /><input class="form-input" type="digit" placeholder="预计金额" value="{{shoppingForm.estimatedCost}}" data-group="shoppingForm" data-field="estimatedCost" bindinput="onFormInput" /></view><button class="hero-button full-button" loading="{{saving}}" bindtap="onAddShopping">添加到清单</button></view>
+        <view class="collection-list" wx:if="{{dashboard.shopping.length}}"><view class="collection-row {{item.purchased ? 'purchased' : ''}}" wx:for="{{dashboard.shopping}}" wx:key="id"><switch color="#31583B" checked="{{item.purchased}}" disabled="{{item.stocked}}" data-id="{{item.id}}" bindchange="onShoppingToggle" /><view class="simple-copy"><text class="item-title">{{item.name}}</text><text class="item-meta">{{item.quantityText || item.category}} · {{item.estimatedCost !== null ? '¥' + item.estimatedCost : '金额待补'}} · {{item.stocked ? '已入库' : item.purchased ? '已采购待入库' : '待采购'}}</text></view><view class="row-actions"><button wx:if="{{!item.stocked}}" class="text-action" data-id="{{item.id}}" bindtap="onShoppingStock">入库</button><button wx:if="{{!item.stocked}}" class="text-action danger" data-id="{{item.id}}" bindtap="onDeleteShopping">删除</button></view></view></view>
+        <view class="empty-line" wx:else>采购清单为空，可从家庭菜单自动生成。</view>
+      </view>
+    </block>
+
+    <block wx:if="{{activeTab === 'stats'}}">
+      <view class="content-section first-section">
+        <view class="section-heading-row"><view><text class="content-title">家庭统计</text><text class="section-copy">从采购到餐桌，了解食材的每一次流转</text></view></view>
+        <view class="stats-grid">
+          <view class="stat-cell"><text>¥{{dashboard.stats.totalSpend || 0}}</text><text>累计采购</text></view>
+          <view class="stat-cell"><text>¥{{dashboard.stats.inventoryValue || 0}}</text><text>库存估值</text></view>
+          <view class="stat-cell"><text>{{dashboard.stats.wasteRate || 0}}%</text><text>金额浪费率</text></view>
+          <view class="stat-cell"><text>{{dashboard.stats.completedMeals || 0}}</text><text>完成用餐</text></view>
+        </view>
+        <text class="subsection-title">全部提醒</text>
+        <view class="collection-list" wx:if="{{dashboard.alerts.length}}"><view class="collection-row alert-{{item.level}}" wx:for="{{dashboard.alerts}}" wx:key="id"><text class="state-chip {{item.level}}">{{item.level === 'critical' ? '紧急' : item.level === 'warning' ? '注意' : '提醒'}}</text><view class="simple-copy"><text class="item-title">{{item.title}}</text><text class="item-meta">{{item.detail}}</text></view></view></view>
+        <view class="empty-line" wx:else>当前没有需要处理的家庭提醒。</view>
+        <view class="nutrition-panel" wx:if="{{dashboard.stats.nutritionRecordedMeals}}"><text class="recommend-title">膳食营养记录</text><text class="section-copy">{{dashboard.stats.nutritionRecordedMeals}}餐具有完整营养资料，累计能量{{dashboard.stats.nutritionTotals.energyKcal}} kcal，蛋白质{{dashboard.stats.nutritionTotals.proteinG}} g。缺失营养的菜谱不会补零。</text></view>
+      </view>
+    </block>
+  </block>
+</view>

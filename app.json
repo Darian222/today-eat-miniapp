@@ -1,0 +1,64 @@
+{
+  "entryPagePath": "pages/login/login",
+  "pages": [
+    "pages/family/family",
+    "pages/index/index",
+    "pages/recipes/recipes",
+    "pages/recommendation-lab/recommendation-lab",
+    "pages/recipe-detail/recipe-detail",
+    "pages/webview/webview",
+    "pages/assistant/assistant",
+    "pages/cloud-profile/cloud-profile",
+    "pages/menu/menu",
+    "pages/history/history",
+    "pages/settings/settings",
+    "pages/login/login"
+  ],
+  "lazyCodeLoading": "requiredComponents",
+  "window": {
+    "navigationBarTitleText": "家庭健康膳食",
+    "navigationBarBackgroundColor": "#F6F4EF",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F6F4EF",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8D817B",
+    "selectedColor": "#BB5433",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/family/family",
+        "text": "家庭",
+        "iconPath": "assets/tabbar/family.png",
+        "selectedIconPath": "assets/tabbar/family-selected.png"
+      },
+      {
+        "pagePath": "pages/index/index",
+        "text": "推荐",
+        "iconPath": "assets/tabbar/recommend.png",
+        "selectedIconPath": "assets/tabbar/recommend-selected.png"
+      },
+      {
+        "pagePath": "pages/menu/menu",
+        "text": "菜单",
+        "iconPath": "assets/tabbar/menu.png",
+        "selectedIconPath": "assets/tabbar/menu-selected.png"
+      },
+      {
+        "pagePath": "pages/history/history",
+        "text": "记录",
+        "iconPath": "assets/tabbar/history.png",
+        "selectedIconPath": "assets/tabbar/history-selected.png"
+      },
+      {
+        "pagePath": "pages/settings/settings",
+        "text": "我的",
+        "iconPath": "assets/tabbar/settings.png",
+        "selectedIconPath": "assets/tabbar/settings-selected.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

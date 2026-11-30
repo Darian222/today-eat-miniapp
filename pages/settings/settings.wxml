@@ -1,0 +1,147 @@
+<view class="page-shell everyday-page">
+  <view class="page-heading">
+    <text class="section-eyebrow">MY EVERYDAY TABLE / 每日食事</text>
+    <text class="page-title">好好吃饭，也爱自己。</text>
+    <text class="page-subtitle">统一菜谱库，记住你的口味与每日食事。</text>
+  </view>
+
+  <view class="surface profile-entry" bindtap="onLoginEntry">
+    <view class="profile-mark">{{loginUser ? '食' : '人'}}</view>
+    <view class="profile-entry-copy">
+      <text class="setting-name">{{loginUser ? (loginUser.nickname || '用户 ' + loginUser.id) : '点击登录'}}</text>
+      <text wx:if="{{loginUser}}" class="setting-desc">账号 ID：{{loginUser.id}} · {{loginMethod}}</text>
+      <text wx:if="{{loginUser}}" class="setting-desc">{{loginStatus}} · 查看个人资料与收藏</text>
+      <text wx:else class="setting-desc">登录后享受个性化推荐、收藏与制作记录</text>
+    </view><text class="profile-arrow">›</text>
+  </view>
+  <view class="personal-shortcuts"><button bindtap="onFamily"><text>家</text><view><text>家庭膳食</text><text>成员、库存、菜单与采购</text></view><text>↗</text></button><button bindtap="onRecipes"><text>食</text><view><text>菜谱菜单</text><text>浏览与搜索全部菜谱</text></view><text>↗</text></button><button bindtap="onLab"><text>≋</text><view><text>推荐实验室</text><text>看看算法怎样推荐</text></view><text>↗</text></button></view>
+  <text class="settings-group-title">本机生活手账</text>
+  <view class="summary-grid">
+    <view class="summary-cell" data-type="recipes" bindtap="onSummaryTap"><text class="summary-value">{{summary.recipes}}</text><text class="summary-label">已同步菜谱</text></view>
+    <view class="summary-cell" data-type="favorites" bindtap="onSummaryTap"><text class="summary-value">{{summary.favorites}}</text><text class="summary-label">抽选收藏</text></view>
+    <view class="summary-cell" data-type="history" bindtap="onSummaryTap"><text class="summary-value">{{summary.history}}</text><text class="summary-label">记录</text></view>
+    <view class="summary-cell" data-type="feedback" bindtap="onSummaryTap"><text class="summary-value">{{summary.feedback}}</text><text class="summary-label">已降权</text></view>
+  </view>
+
+  <view class="detail-mask" wx:if="{{detailPanel.visible}}" bindtap="onCloseDetail">
+    <view class="surface detail-panel" catchtap="noop">
+      <view class="detail-heading flex-between">
+        <view>
+          <text class="detail-title">{{detailPanel.title}}</text>
+          <text class="detail-count">{{detailPanel.count}} 条</text>
+        </view>
+        <view class="detail-heading-actions">
+          <view class="detail-action-primary" bindtap="onDetailPrimaryAction">{{detailPanel.primaryActionText}}</view>
+          <view class="detail-close" bindtap="onCloseDetail">关闭</view>
+        </view>
+      </view>
+      <input class="detail-search" value="{{detailPanel.searchText}}" placeholder="搜索当前列表" bindinput="onDetailSearchInput" />
+      <scroll-view class="detail-list" scroll-y wx:if="{{detailPanel.visibleItems.length}}">
+        <view class="detail-item" wx:for="{{detailPanel.visibleItems}}" wx:key="id">
+          <view class="detail-item-main">
+            <text class="detail-item-title">{{item.title}}</text>
+            <text class="detail-item-meta">{{item.meta}}</text>
+          </view>
+          <view class="detail-item-actions">
+            <view wx:if="{{detailPanel.type === 'favorites' || detailPanel.type === 'recipes'}}" class="detail-item-action" data-id="{{item.id}}" bindtap="onDetailEdit">查看</view>
+            <view wx:if="{{detailPanel.type === 'history'}}" class="detail-item-action" data-id="{{item.id}}" bindtap="onDetailEdit">金额</view>
+            <view wx:if="{{detailPanel.type !== 'recipes'}}" class="detail-item-action danger" data-id="{{item.id}}" bindtap="onDetailDelete">
+              {{detailPanel.type === 'favorites' ? '取消' : detailPanel.type === 'feedback' ? '清除' : '删除'}}
+            </view>
+          </view>
+        </view>
+      </scroll-view>
+      <view class="detail-empty" wx:else>{{detailPanel.emptyText}}</view>
+    </view>
+  </view>
+
+  <view class="settings-section">
+    <text class="settings-group-title">推荐设置</text>
+    <view class="surface settings-card">
+      <picker class="setting-row" mode="selector" range="{{avoidOptions}}" range-key="label" value="{{avoidIndex}}" bindchange="onAvoidChange">
+        <view>
+          <text class="setting-name">近期不重复</text>
+          <text class="setting-desc">避开近期已确认吃过的食物</text>
+        </view>
+        <text class="setting-value">{{avoidOptions[avoidIndex].label}} ›</text>
+      </picker>
+      <view class="setting-row">
+        <view>
+          <text class="setting-name">随机推荐反馈权重</text>
+          <text class="setting-desc">收藏与“不想吃”影响本机抽选机会</text>
+        </view>
+        <switch color="#BB5433" checked="{{settings.weightedFeedback}}" bindchange="onWeightedChange" />
+      </view>
+    </view>
+  </view>
+
+  <view class="settings-section">
+    <text class="settings-group-title">默认条件</text>
+    <view class="surface settings-card">
+      <view class="setting-row">
+        <view>
+          <text class="setting-name">默认人数</text>
+          <text class="setting-desc">重置筛选条件时使用</text>
+        </view>
+        <view class="compact-stepper">
+          <view class="compact-button" bindtap="onPeopleMinus">−</view>
+          <text class="compact-value">{{settings.defaultPeople}}</text>
+          <view class="compact-button" bindtap="onPeoplePlus">+</view>
+        </view>
+      </view>
+      <picker class="setting-row" mode="selector" range="{{mealTimeOptions}}" value="{{mealTimeIndex}}" bindchange="onMealTimeChange">
+        <view>
+          <text class="setting-name">默认时段</text>
+          <text class="setting-desc">根据你最常使用的场景设置</text>
+        </view>
+        <text class="setting-value">{{mealTimeOptions[mealTimeIndex]}} ›</text>
+      </picker>
+    </view>
+  </view>
+
+  <view class="settings-section">
+    <text class="settings-group-title">备份与迁移</text>
+    <view class="surface settings-card">
+      <view class="setting-row action-row" bindtap="onExportData">
+        <view>
+          <text class="setting-name">复制备份数据</text>
+          <text class="setting-desc">复制后可保存到备忘录或发送给自己</text>
+        </view>
+        <text class="setting-value">›</text>
+      </view>
+      <view class="setting-row action-row" bindtap="onImportData">
+        <view>
+          <text class="setting-name">从剪贴板导入</text>
+          <text class="setting-desc">恢复收藏、记录、设置和旧版数据备份</text>
+        </view>
+        <text class="setting-value">›</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="settings-section">
+    <text class="settings-group-title">数据管理</text>
+    <view class="surface settings-card">
+      <view class="setting-row action-row" bindtap="onResetPreferences">
+        <view>
+          <text class="setting-name">重置推荐偏好</text>
+          <text class="setting-desc">清空收藏、降权和筛选条件</text>
+        </view>
+        <text class="setting-value">›</text>
+      </view>
+      <view class="setting-row action-row" bindtap="onClearAllData">
+        <view>
+          <text class="setting-name danger-text">清空全部本地数据</text>
+          <text class="setting-desc">恢复到初次使用状态</text>
+        </view>
+        <text class="setting-value danger-text">›</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="privacy-note">
+    <text class="privacy-title">数据说明</text>
+    <text class="privacy-copy">菜谱由后台统一维护，本机保存同步副本供离线使用。身体原始资料与手账保存在本机；在线推荐会将本次口味、食材、忌口和本餐营养条件发送给当前后端，不自动覆盖账号长期偏好。联网时收藏与“不想吃”共用账号反馈，离线待发送状态仅向原服务与原账号补发；离线制作不自动上传。旧版菜单仅作备份，不参与推荐。使用饮食助手时，提问和候选菜谱会发送给已配置的模型服务。</text>
+    <text class="version-text">V3.1 · 统一菜谱库</text>
+  </view>
+</view>

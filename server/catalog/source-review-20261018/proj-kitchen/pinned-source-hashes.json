@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/chenranj/proj.kitchen",
+  "revision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+  "verification": "SHA256 of the original locally retained LICENSE and recipe-specific Guidelines.tsx that were reviewed on 2026-10-18. This is an audit material manifest, not a Git blob/tree verification.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "124b747b3b607ac9dba2fec6acb8ebf205719c1cb58ab8fc07a31dbb3e69ae04"
+    },
+    {
+      "path": "src/pages/Guidelines.tsx",
+      "sha256": "647c631b6b7309eb0331ca5000b9387710f0f2eeaf96c091f22e7cca9092d2e4"
+    }
+  ]
+}

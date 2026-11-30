@@ -1,0 +1,52 @@
+.cloud-hero { margin-bottom: 30rpx; padding: 12rpx 2rpx; }
+.cloud-eyebrow { color: #927256; font-size: 19rpx; font-weight: 600; letter-spacing: 3rpx; }
+.cloud-title { display: block; margin-top: 14rpx; font-size: 44rpx; font-weight: 750; }
+.cloud-copy { display: block; margin-top: 12rpx; color: #697168; font-size: 25rpx; line-height: 1.7; }
+.cloud-row { display: flex; flex-wrap: wrap; gap: 14rpx; align-items: center; }
+.cloud-card { margin-bottom: 22rpx; }
+.cloud-input { width: 100%; padding: 22rpx; min-height: 84rpx; border: 1rpx solid #e0e5d7; border-radius: 16rpx; background: #f5f6f0; font-size: 26rpx; }
+.cloud-chips { display: flex; flex-wrap: wrap; gap: 12rpx; margin: 22rpx 0; }
+.cloud-chip { padding: 12rpx 20rpx; border: 1rpx solid #e1e5d8; background: #f9faf6; border-radius: 14rpx; color: #5e6b52; font-size: 24rpx; }
+.cloud-chip.active { color: #fff; background: #344a3c; border-color: #344a3c; }
+.cloud-label { display: block; margin: 24rpx 0 14rpx; font-size: 28rpx; font-weight: 700; }
+.cloud-hint { margin: 18rpx 0; color: #697168; font-size: 23rpx; line-height: 1.7; }
+.cloud-button { margin: 20rpx 0 0; border: 0; border-radius: 18rpx; color: #fff; background: #bb5433; font-size: 28rpx; }
+.cloud-button::after { border: 0; }
+.cloud-button[disabled] { color: #a8978d; background: #eee5df; }
+.cloud-link { color: #b95432; font-size: 26rpx; padding: 10rpx 0; }
+.cloud-error { color: #9a4030; background: #fff0e8; padding: 26rpx; border-radius: 22rpx; line-height: 1.6; }
+.cloud-empty { text-align: center; padding: 48rpx 18rpx; color: #89776c; line-height: 1.7; }
+.cloud-recipe { display: flex; gap: 24rpx; align-items: center; padding: 24rpx; }
+.cloud-emoji { width: 112rpx; height: 124rpx; flex-shrink: 0; border-radius: 20rpx; background: #f0eddf; text-align: center; line-height: 124rpx; font-size: 64rpx; }
+.cloud-info { flex: 1; min-width: 0; }
+.cloud-name { display: block; font-size: 32rpx; font-weight: 700; }
+.cloud-meta { display: block; color: #717b66; font-size: 22rpx; margin-top: 10rpx; }
+.cloud-reason { display: block; color: #795e45; font-size: 22rpx; line-height: 1.65; margin-top: 14rpx; }
+.cloud-section { margin: 30rpx 0 18rpx; font-size: 32rpx; font-weight: 700; }
+.cloud-badge { display: inline-block; color: #556547; background: #edf1e3; border-radius: 10rpx; padding: 8rpx 14rpx; font-size: 22rpx; }
+.cloud-row button { margin-left: 0; margin-right: 0; color: #536249; background: #edf1e5; border-radius: 14rpx; }
+.cloud-row .cloud-link { margin-right: 20rpx; }
+.recipe-search-row { display: flex; align-items: center; gap: 12rpx; }
+.recipe-search-row input { flex: 1; min-width: 0; }
+.recipe-search-row button { flex-shrink: 0; margin: 0; padding: 0 22rpx; line-height: 80rpx; background: #344a3c; color: white; font-size: 24rpx; border-radius: 15rpx; }
+.recipe-section-heading { display: flex; justify-content: space-between; align-items: baseline; margin: 30rpx 4rpx 20rpx; }
+.recipe-section-heading text:first-child { font-size: 29rpx; font-weight: 700; }
+.recipe-section-heading text:last-child { color: #738067; font-size: 22rpx; }
+
+.cloud-hero { margin-bottom: 24rpx; padding: 10rpx 0; }
+.cloud-title { font-size: 46rpx; line-height: 1.3; letter-spacing: -1rpx; }
+.cloud-copy { font-size: 24rpx; }
+.cloud-card { padding: 26rpx; }
+.cloud-input { box-sizing: border-box; min-height: 88rpx; border-radius: 18rpx; background: #F3F5EE; border-color: #E2E7DA; color: #344A3C; }
+.cloud-chip { display: flex; align-items: center; justify-content: center; min-height: 64rpx; padding: 12rpx 20rpx; border-radius: 16rpx; font-size: 23rpx; }
+.cloud-button { width: 100%; min-height: 90rpx; padding: 18rpx 24rpx; display: flex; align-items: center; justify-content: center; line-height: 1.5; font-weight: 650; box-shadow: 0 8rpx 16rpx rgba(187,84,51,.08); }
+.cloud-link { min-height: 64rpx; display: flex; align-items: center; font-size: 24rpx; }
+.cloud-badge { border-radius: 12rpx; font-size: 20rpx; }
+.cloud-empty { padding: 44rpx 24rpx; font-size: 24rpx; }
+.cloud-error { font-size: 24rpx; }
+.cloud-recipe { border-radius: 24rpx; padding: 24rpx; }
+.cloud-name { font-size: 31rpx; line-height: 1.45; }
+.cloud-label { font-size: 26rpx; }
+.cloud-row button { min-height: 68rpx; padding: 12rpx 20rpx; line-height: 1.5; }
+.cloud-section { display: block; }
+.cloud-hint { display: block; }

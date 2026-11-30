@@ -1,0 +1,1526 @@
+{
+  "version": 1,
+  "source": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy April 2018 (FDC publication 2019-04-01). CC0 1.0.",
+  "retrievedAt": "2026-10-16T12:11:22.483Z",
+  "items": [
+    {
+      "id": "usda-fdc-170457",
+      "name": "红色成熟番茄（生，全年平均）",
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "state": "raw",
+      "identityNote": "不表示已去皮、去蒂后的番茄，须按实际预处理状态核对。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+      "sourceId": "170457",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-16T12:11:22.483Z",
+      "rawFile": "raw/foods-sr-legacy.json",
+      "rawFileSha256": "f7556ff253a86b0f91723d32cd8dc47164eadff358db58c214c0b76ee07dc6e7",
+      "nutrientsPer100g": {
+        "energyKcal": 18,
+        "proteinG": 0.88,
+        "fatG": 0.2,
+        "carbsG": 3.89,
+        "fiberG": 1.2,
+        "sodiumMg": 5
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "name": "Energy",
+          "amount": 18,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "name": "Protein",
+          "amount": 0.88,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13",
+          "dataPoints": 19
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "name": "Total lipid (fat)",
+          "amount": 0.2,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13",
+          "dataPoints": 26
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "name": "Carbohydrate, by difference",
+          "amount": 3.89,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "name": "Fiber, total dietary",
+          "amount": 1.2,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with only source codes 1 and 12 and/or 13",
+          "dataPoints": 5
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "name": "Sodium, Na",
+          "amount": 5,
+          "unit": "mg",
+          "derivation": "Aggregated data involving combinations of data with only source codes 1 and 12 and/or 13",
+          "dataPoints": 66
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-169655",
+      "name": "白砂糖（颗粒状）",
+      "description": "Sugars, granulated",
+      "state": "granulated",
+      "identityNote": "普通颗粒白砂糖；不代替红糖、绵白糖、糖浆或代糖。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+      "sourceId": "169655",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-16T12:11:22.483Z",
+      "rawFile": "raw/foods-sr-legacy.json",
+      "rawFileSha256": "f7556ff253a86b0f91723d32cd8dc47164eadff358db58c214c0b76ee07dc6e7",
+      "nutrientsPer100g": {
+        "energyKcal": 387,
+        "proteinG": 0,
+        "fatG": 0,
+        "carbsG": 99.98,
+        "fiberG": 0,
+        "sodiumMg": 1
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "name": "Energy",
+          "amount": 387,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "name": "Protein",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 8
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "name": "Total lipid (fat)",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 1
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "name": "Carbohydrate, by difference",
+          "amount": 99.98,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "name": "Fiber, total dietary",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "name": "Sodium, Na",
+          "amount": 1,
+          "unit": "mg",
+          "derivation": "Analytical",
+          "dataPoints": 8
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-174158",
+      "name": "瓶装饮用水（通用）",
+      "description": "Water, bottled, generic",
+      "state": "bottled drinking water",
+      "identityNote": "参考钠为2mg/100g，并非0；矿泉水、自来水、山泉水应核对实际水源。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/174158/nutrients",
+      "sourceId": "174158",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-16T12:11:22.483Z",
+      "rawFile": "raw/foods-sr-legacy.json",
+      "rawFileSha256": "f7556ff253a86b0f91723d32cd8dc47164eadff358db58c214c0b76ee07dc6e7",
+      "nutrientsPer100g": {
+        "energyKcal": 0,
+        "proteinG": 0,
+        "fatG": 0,
+        "carbsG": 0,
+        "fiberG": 0,
+        "sodiumMg": 2
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "name": "Energy",
+          "amount": 0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "name": "Protein",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "name": "Total lipid (fat)",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "name": "Carbohydrate, by difference",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "name": "Fiber, total dietary",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "name": "Sodium, Na",
+          "amount": 2,
+          "unit": "mg",
+          "derivation": "Aggregated data involving combinations of data with only source codes 1 and 12 and/or 13",
+          "dataPoints": 1
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-171077",
+      "name": "鸡胸肉（生，去皮去骨）",
+      "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "state": "raw skinless boneless meat",
+      "identityNote": "不适用于带骨带皮鸡、鸡腿、整鸡、熟鸡胸或注液腌制鸡肉。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+      "sourceId": "171077",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-16T12:11:22.483Z",
+      "rawFile": "raw/foods-sr-legacy.json",
+      "rawFileSha256": "f7556ff253a86b0f91723d32cd8dc47164eadff358db58c214c0b76ee07dc6e7",
+      "nutrientsPer100g": {
+        "energyKcal": 120,
+        "proteinG": 22.5,
+        "fatG": 2.62,
+        "carbsG": 0,
+        "fiberG": 0,
+        "sodiumMg": 45
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "name": "Energy",
+          "amount": 120,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "name": "Protein",
+          "amount": 22.5,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 6
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "name": "Total lipid (fat)",
+          "amount": 2.62,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 6
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "name": "Carbohydrate, by difference",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "name": "Fiber, total dietary",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "name": "Sodium, Na",
+          "amount": 45,
+          "unit": "mg",
+          "derivation": "Analytical",
+          "dataPoints": 6
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-172217",
+      "name": "全脂牛奶（3.25%乳脂，无额外添加维生素A/D）",
+      "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+      "state": "plain fluid whole milk",
+      "identityNote": "不适用于低脂奶、奶粉、含糖调味奶或植物饮料；按可食克重计算，不把毫升当克。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172217/nutrients",
+      "sourceId": "172217",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-16T12:11:22.483Z",
+      "rawFile": "raw/foods-sr-legacy.json",
+      "rawFileSha256": "f7556ff253a86b0f91723d32cd8dc47164eadff358db58c214c0b76ee07dc6e7",
+      "nutrientsPer100g": {
+        "energyKcal": 61,
+        "proteinG": 3.15,
+        "fatG": 3.27,
+        "carbsG": 4.78,
+        "fiberG": 0,
+        "sodiumMg": 43
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "name": "Energy",
+          "amount": 61,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "name": "Protein",
+          "amount": 3.15,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 27
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "name": "Total lipid (fat)",
+          "amount": 3.27,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 27
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "name": "Carbohydrate, by difference",
+          "amount": 4.78,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "name": "Fiber, total dietary",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "name": "Sodium, Na",
+          "amount": 43,
+          "unit": "mg",
+          "derivation": "Analytical",
+          "dataPoints": 42
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-173468",
+      "name": "食盐（普通餐桌盐）",
+      "description": "Salt, table",
+      "state": "table salt",
+      "identityNote": "不适用于低钠盐、调味盐及盐水；钠来自原始条目，不套用近似比例。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+      "sourceId": "173468",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-16T12:11:22.483Z",
+      "rawFile": "raw/foods-sr-legacy.json",
+      "rawFileSha256": "f7556ff253a86b0f91723d32cd8dc47164eadff358db58c214c0b76ee07dc6e7",
+      "nutrientsPer100g": {
+        "energyKcal": 0,
+        "proteinG": 0,
+        "fatG": 0,
+        "carbsG": 0,
+        "fiberG": 0,
+        "sodiumMg": 38758
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "name": "Energy",
+          "amount": 0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "name": "Protein",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 1
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "name": "Total lipid (fat)",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 1
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "name": "Carbohydrate, by difference",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "name": "Fiber, total dietary",
+          "amount": 0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "name": "Sodium, Na",
+          "amount": 38758,
+          "unit": "mg",
+          "derivation": "Not specified in source",
+          "dataPoints": 1
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-171287",
+      "name": "鸡蛋（全蛋，生，鲜）",
+      "description": "Egg, whole, raw, fresh",
+      "state": "raw fresh whole egg, edible contents without shell",
+      "identityNote": "仅为普通鲜鸡蛋的全蛋可食部分；称重不含蛋壳，不代替鸭蛋、鹅蛋、蛋清、蛋黄或熟蛋。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+      "sourceId": "171287",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 143.0,
+        "proteinG": 12.56,
+        "fatG": 9.51,
+        "carbsG": 0.72,
+        "fiberG": 0.0,
+        "sodiumMg": 142.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1597626,
+          "name": "Energy",
+          "amount": 143.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1597683,
+          "name": "Protein",
+          "amount": 12.56,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 12
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1597714,
+          "name": "Total lipid (fat)",
+          "amount": 9.51,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 12
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1597748,
+          "name": "Carbohydrate, by difference",
+          "amount": 0.72,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1597756,
+          "name": "Fiber, total dietary",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 1
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1597691,
+          "name": "Sodium, Na",
+          "amount": 142.0,
+          "unit": "mg",
+          "derivation": "Analytical",
+          "dataPoints": 6
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-169756",
+      "name": "长粒白米（干生米，未强化）",
+      "description": "Rice, white, long-grain, regular, raw, unenriched",
+      "state": "raw dry long-grain white rice, unenriched",
+      "identityNote": "长粒、普通、未强化白米；不是熟米饭、糯米、糙米、小米或所有中国大米的通用值。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169756/nutrients",
+      "sourceId": "169756",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 365.0,
+        "proteinG": 7.13,
+        "fatG": 0.66,
+        "carbsG": 79.95,
+        "fiberG": 1.3,
+        "sodiumMg": 5.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1467262,
+          "name": "Energy",
+          "amount": 365.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1467237,
+          "name": "Protein",
+          "amount": 7.13,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 70
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1467260,
+          "name": "Total lipid (fat)",
+          "amount": 0.66,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 23
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1467261,
+          "name": "Carbohydrate, by difference",
+          "amount": 79.95,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1467239,
+          "name": "Fiber, total dietary",
+          "amount": 1.3,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1467243,
+          "name": "Sodium, Na",
+          "amount": 5.0,
+          "unit": "mg",
+          "derivation": "Not specified in source",
+          "dataPoints": 10
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-170026",
+      "name": "土豆（生，肉与皮）",
+      "description": "Potatoes, flesh and skin, raw",
+      "state": "raw potato flesh and skin",
+      "identityNote": "参考包含薯肉与皮；去皮土豆、熟土豆、薯片及带有不可食损伤的整薯不能直接匹配。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+      "sourceId": "170026",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 77.0,
+        "proteinG": 2.05,
+        "fatG": 0.09,
+        "carbsG": 17.49,
+        "fiberG": 2.1,
+        "sodiumMg": 6.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1488814,
+          "name": "Energy",
+          "amount": 77.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1488836,
+          "name": "Protein",
+          "amount": 2.05,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 11
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1488784,
+          "name": "Total lipid (fat)",
+          "amount": 0.09,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 11
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1488857,
+          "name": "Carbohydrate, by difference",
+          "amount": 17.49,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1488841,
+          "name": "Fiber, total dietary",
+          "amount": 2.1,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 5
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1488820,
+          "name": "Sodium, Na",
+          "amount": 6.0,
+          "unit": "mg",
+          "derivation": "Not specified in source",
+          "dataPoints": 73
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-170393",
+      "name": "胡萝卜（生）",
+      "description": "Carrots, raw",
+      "state": "raw carrot",
+      "identityNote": "仅为来源中的生胡萝卜可食部分；来源未在名称中明确去皮状态，不据此宣称是去皮胡萝卜，不替代熟胡萝卜。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170393/nutrients",
+      "sourceId": "170393",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 41.0,
+        "proteinG": 0.93,
+        "fatG": 0.24,
+        "carbsG": 9.58,
+        "fiberG": 2.8,
+        "sodiumMg": 69.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1519996,
+          "name": "Energy",
+          "amount": 41.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1519940,
+          "name": "Protein",
+          "amount": 0.93,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13",
+          "dataPoints": 19
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1519947,
+          "name": "Total lipid (fat)",
+          "amount": 0.24,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13",
+          "dataPoints": 26
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1519995,
+          "name": "Carbohydrate, by difference",
+          "amount": 9.58,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1520031,
+          "name": "Fiber, total dietary",
+          "amount": 2.8,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 4
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1519930,
+          "name": "Sodium, Na",
+          "amount": 69.0,
+          "unit": "mg",
+          "derivation": "Aggregated data involving combinations of data with only source codes 1 and 12 and/or 13",
+          "dataPoints": 81
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-168409",
+      "name": "黄瓜（生，带皮）",
+      "description": "Cucumber, with peel, raw",
+      "state": "raw cucumber with peel",
+      "identityNote": "带皮生黄瓜；不直接用于去皮、腌制、脱水或熟黄瓜。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+      "sourceId": "168409",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 15.0,
+        "proteinG": 0.65,
+        "fatG": 0.11,
+        "carbsG": 3.63,
+        "fiberG": 0.5,
+        "sodiumMg": 2.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1358224,
+          "name": "Energy",
+          "amount": 15.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1358332,
+          "name": "Protein",
+          "amount": 0.65,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 4
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1358295,
+          "name": "Total lipid (fat)",
+          "amount": 0.11,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13",
+          "dataPoints": 9
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1358223,
+          "name": "Carbohydrate, by difference",
+          "amount": 3.63,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1358328,
+          "name": "Fiber, total dietary",
+          "amount": 0.5,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 1
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1358270,
+          "name": "Sodium, Na",
+          "amount": 2.0,
+          "unit": "mg",
+          "derivation": "Not specified in source",
+          "dataPoints": 54
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-170000",
+      "name": "洋葱（生）",
+      "description": "Onions, raw",
+      "state": "raw onion",
+      "identityNote": "来源未限定红、黄、白品种；仅作为其通用生洋葱可食部分参考，不代替小葱、青葱、熟洋葱或油炸洋葱。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+      "sourceId": "170000",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 40.0,
+        "proteinG": 1.1,
+        "fatG": 0.1,
+        "carbsG": 9.34,
+        "fiberG": 1.7,
+        "sodiumMg": 4.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1486615,
+          "name": "Energy",
+          "amount": 40.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1486656,
+          "name": "Protein",
+          "amount": 1.1,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13",
+          "dataPoints": 25
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1486613,
+          "name": "Total lipid (fat)",
+          "amount": 0.1,
+          "unit": "g",
+          "derivation": "Aggregated data involving combinations of data with different source codes when at least one code is not 1, 6, 12, or 13",
+          "dataPoints": 22
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1486614,
+          "name": "Carbohydrate, by difference",
+          "amount": 9.34,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1486664,
+          "name": "Fiber, total dietary",
+          "amount": 1.7,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 10
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1486668,
+          "name": "Sodium, Na",
+          "amount": 4.0,
+          "unit": "mg",
+          "derivation": "Aggregated data involving combinations of data with only source codes 1 and 12 and/or 13",
+          "dataPoints": 81
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-169979",
+      "name": "大白菜（生，pe-tsai）",
+      "description": "Cabbage, chinese (pe-tsai), raw",
+      "state": "raw Chinese cabbage, pe-tsai",
+      "identityNote": "严格对应pe-tsai生大白菜；不以卷心菜（cabbage）或小白菜/青江菜（pak-choi）替代，不用于泡菜或熟白菜。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+      "sourceId": "169979",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 16.0,
+        "proteinG": 1.2,
+        "fatG": 0.2,
+        "carbsG": 3.23,
+        "fiberG": 1.2,
+        "sodiumMg": 9.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1484929,
+          "name": "Energy",
+          "amount": 16.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1484881,
+          "name": "Protein",
+          "amount": 1.2,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 1
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1484898,
+          "name": "Total lipid (fat)",
+          "amount": 0.2,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 1
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1484872,
+          "name": "Carbohydrate, by difference",
+          "amount": 3.23,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1484919,
+          "name": "Fiber, total dietary",
+          "amount": 1.2,
+          "unit": "g",
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; Solids; Retention factors not used",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1484878,
+          "name": "Sodium, Na",
+          "amount": 9.0,
+          "unit": "mg",
+          "derivation": "Not specified in source",
+          "dataPoints": 15
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-172475",
+      "name": "硬豆腐（未烹调，硫酸钙凝固）",
+      "description": "Tofu, raw, firm, prepared with calcium sulfate",
+      "state": "raw firm tofu, calcium sulfate; source water 69.83 g/100g",
+      "identityNote": "仅对应硫酸钙凝固的firm豆腐，来源水分69.83g/100g；不是所有北豆腐、豆腐干、煎炸豆腐或卤水豆腐的通用值；未据名称假定额外压榨/沥水状态。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+      "sourceId": "172475",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 144.0,
+        "proteinG": 17.27,
+        "fatG": 8.72,
+        "carbsG": 2.78,
+        "fiberG": 2.3,
+        "sodiumMg": 14.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1698051,
+          "name": "Energy",
+          "amount": 144.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1698062,
+          "name": "Protein",
+          "amount": 17.27,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 6
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1698091,
+          "name": "Total lipid (fat)",
+          "amount": 8.72,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 6
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1698050,
+          "name": "Carbohydrate, by difference",
+          "amount": 2.78,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1698046,
+          "name": "Fiber, total dietary",
+          "amount": 2.3,
+          "unit": "g",
+          "derivation": "Based on another form of the food or similar food; Concentration adjustment; No adjustment; Retention factors not used",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1698086,
+          "name": "Sodium, Na",
+          "amount": 14.0,
+          "unit": "mg",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        }
+      },
+      "waterEvidence": {
+        "nutrientId": 1051,
+        "foodNutrientId": 1698089,
+        "name": "Water",
+        "amount": 69.83,
+        "unit": "g",
+        "derivation": "Not specified in source",
+        "dataPoints": 0
+      }
+    },
+    {
+      "id": "usda-fdc-172476",
+      "name": "普通豆腐（未烹调，硫酸钙凝固）",
+      "description": "Tofu, raw, regular, prepared with calcium sulfate",
+      "state": "raw regular tofu, calcium sulfate; source water 84.55 g/100g",
+      "identityNote": "仅对应硫酸钙凝固的regular豆腐，来源水分84.55g/100g；不自动等同中国南豆腐、内酯嫩豆腐、卤水豆腐或硬豆腐，额外沥水会改变克重基准。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/172476/nutrients",
+      "sourceId": "172476",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 76.0,
+        "proteinG": 8.08,
+        "fatG": 4.78,
+        "carbsG": 1.87,
+        "fiberG": 0.3,
+        "sodiumMg": 7.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1698163,
+          "name": "Energy",
+          "amount": 76.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1698168,
+          "name": "Protein",
+          "amount": 8.08,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 44
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1698160,
+          "name": "Total lipid (fat)",
+          "amount": 4.78,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 8
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1698145,
+          "name": "Carbohydrate, by difference",
+          "amount": 1.87,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1698150,
+          "name": "Fiber, total dietary",
+          "amount": 0.3,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1698182,
+          "name": "Sodium, Na",
+          "amount": 7.0,
+          "unit": "mg",
+          "derivation": "Not specified in source",
+          "dataPoints": 4
+        }
+      },
+      "waterEvidence": {
+        "nutrientId": 1051,
+        "foodNutrientId": 1698164,
+        "name": "Water",
+        "amount": 84.55,
+        "unit": "g",
+        "derivation": "Not specified in source",
+        "dataPoints": 65
+      }
+    },
+    {
+      "id": "usda-fdc-168249",
+      "name": "猪里脊（生，仅分离瘦肉）",
+      "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+      "state": "raw fresh pork tenderloin, separable lean only",
+      "identityNote": "仅对应鲜猪里脊的分离瘦肉；不代替带脂里脊、猪五花、其他部位、注液增强（enhanced）、腌制或熟猪肉。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+      "sourceId": "168249",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 109.0,
+        "proteinG": 20.95,
+        "fatG": 2.17,
+        "carbsG": 0.0,
+        "fiberG": 0.0,
+        "sodiumMg": 53.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1342518,
+          "name": "Energy",
+          "amount": 109.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1342515,
+          "name": "Protein",
+          "amount": 20.95,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 12
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1342467,
+          "name": "Total lipid (fat)",
+          "amount": 2.17,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 12
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1342528,
+          "name": "Carbohydrate, by difference",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1342529,
+          "name": "Fiber, total dietary",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1342509,
+          "name": "Sodium, Na",
+          "amount": 53.0,
+          "unit": "mg",
+          "derivation": "Analytical",
+          "dataPoints": 12
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-171769",
+      "name": "牛里脊牛排（生，Select级，仅瘦肉，去表面脂肪）",
+      "description": "Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+      "state": "raw Select beef tenderloin steak; boneless lean only, external fat trimmed to 0 inches",
+      "identityNote": "严格对应美国Select级去骨牛里脊牛排、仅分离瘦肉、表面脂肪修至0英寸；不泛化为所有牛肉、其他等级/部位/肥瘦或熟牛排。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171769/nutrients",
+      "sourceId": "171769",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 135.0,
+        "proteinG": 22.16,
+        "fatG": 5.1,
+        "carbsG": 0.0,
+        "fiberG": 0.0,
+        "sodiumMg": 42.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1638627,
+          "name": "Energy",
+          "amount": 135.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1638568,
+          "name": "Protein",
+          "amount": 22.16,
+          "unit": "g",
+          "derivation": "Analytical data; derived by linear regression",
+          "dataPoints": 12
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1638625,
+          "name": "Total lipid (fat)",
+          "amount": 5.1,
+          "unit": "g",
+          "derivation": "Analytical data; derived by linear regression",
+          "dataPoints": 12
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1638626,
+          "name": "Carbohydrate, by difference",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1638572,
+          "name": "Fiber, total dietary",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1638576,
+          "name": "Sodium, Na",
+          "amount": 42.0,
+          "unit": "mg",
+          "derivation": "Analytical data; derived by linear regression",
+          "dataPoints": 1
+        }
+      }
+    },
+    {
+      "id": "usda-fdc-171413",
+      "name": "橄榄油（沙拉或烹调用）",
+      "description": "Oil, olive, salad or cooking",
+      "state": "olive oil for salad or cooking, unheated reference",
+      "identityNote": "仅对应来源的通用橄榄油；不泛化其他食用油，也不声称是特级初榨产品；实用量须称克，不能把毫升直接当克。",
+      "sourceName": "USDA FDC SR Legacy (2018-04)",
+      "sourceUrl": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+      "sourceId": "171413",
+      "sourceVersion": "2019-04-01",
+      "datasetVersion": "SR Legacy final release April 2018; FDC publicationDate 4/1/2019",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "rawFile": "raw/foods-sr-legacy-20261025.json",
+      "rawFileSha256": "0cbf7144a758b11431c05a6ffccc7a3f2764e389d07fa42522786fe4a7018136",
+      "nutrientBasis": {
+        "grams": 100,
+        "portion": "edible portion",
+        "documentationUrl": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR-Legacy/SR-Legacy_Doc.pdf",
+        "section": "4.5, Table 6, Nutr_Val"
+      },
+      "nutrientsPer100g": {
+        "energyKcal": 884.0,
+        "proteinG": 0.0,
+        "fatG": 100.0,
+        "carbsG": 0.0,
+        "fiberG": 0.0,
+        "sodiumMg": 2.0
+      },
+      "nutrientEvidence": {
+        "energyKcal": {
+          "nutrientId": 1008,
+          "foodNutrientId": 1607768,
+          "name": "Energy",
+          "amount": 884.0,
+          "unit": "kcal",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "proteinG": {
+          "nutrientId": 1003,
+          "foodNutrientId": 1607794,
+          "name": "Protein",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Analytical",
+          "dataPoints": 4
+        },
+        "fatG": {
+          "nutrientId": 1004,
+          "foodNutrientId": 1607766,
+          "name": "Total lipid (fat)",
+          "amount": 100.0,
+          "unit": "g",
+          "derivation": "Other procedure used from imputing",
+          "dataPoints": 0
+        },
+        "carbsG": {
+          "nutrientId": 1005,
+          "foodNutrientId": 1607767,
+          "name": "Carbohydrate, by difference",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Calculated",
+          "dataPoints": 0
+        },
+        "fiberG": {
+          "nutrientId": 1079,
+          "foodNutrientId": 1607828,
+          "name": "Fiber, total dietary",
+          "amount": 0.0,
+          "unit": "g",
+          "derivation": "Not specified in source",
+          "dataPoints": 0
+        },
+        "sodiumMg": {
+          "nutrientId": 1093,
+          "foodNutrientId": 1607791,
+          "name": "Sodium, Na",
+          "amount": 2.0,
+          "unit": "mg",
+          "derivation": "Analytical",
+          "dataPoints": 4
+        }
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "manifest": "download-manifest-20261025.json",
+      "retrievedAt": "2026-10-25T14:50:44.0076862Z",
+      "addedReferenceCount": 12
+    }
+  ]
+}

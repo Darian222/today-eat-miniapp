@@ -1,0 +1,71 @@
+{
+  "reviewDate": "2026-10-18",
+  "purpose": "Record public source discovery; this file is not an active nutrient reference catalog.",
+  "activeReferenceCatalog": "server/catalog/nutrition-reference/references.json",
+  "formalRecipeNutritionChanged": false,
+  "sources": [
+    {
+      "id": "china-food-composition-standard-6",
+      "name": "中国食物成分表标准版，第6版，第一册与第二册",
+      "role": "food-composition reference",
+      "publisherUrl": "https://www.pumpedu.com/home-shop/5514.html",
+      "introductionUrl": "https://www.cnsoc.org/learnnews/711901200.html",
+      "status": "bibliographic-reference-only",
+      "structuredDataAcquired": false,
+      "note": "Book edition confirmed; no full licensed, individually checked nutrient data acquired during this review."
+    },
+    {
+      "id": "china-nutrition-public-lookup",
+      "name": "食物营养成分查询平台",
+      "url": "https://nlc.chinanutri.cn/fq/",
+      "introductionUrl": "https://www.chinanutri.cn/yyzyxxpt/sjzx/swcfsjk/201911/t20191128_207183.html",
+      "role": "official lookup and cross-checking",
+      "status": "lookup-only",
+      "edition6Confirmed": false,
+      "bulkReuseTermsConfirmed": false,
+      "note": "Official introduction describes approximately 1300 foods and 31 nutrient fields, without identifying all records as edition 6."
+    },
+    {
+      "id": "china-food-composition-data-center",
+      "name": "中国食物成分数据中心",
+      "url": "https://fndc.chinanutri.cn/",
+      "role": "official data access inquiry",
+      "status": "login-required",
+      "authenticatedAccessAttempted": false,
+      "note": "Public page requires username, password and SMS verification; data access scope and terms were not inspected behind login."
+    },
+    {
+      "id": "public-health-food-composition-2002",
+      "name": "公共卫生科学数据中心：中国食物成分数据库",
+      "url": "https://www.phsciencedata.cn/Share/ky_sjml.jsp?id=577e0301-ab65-432a-9bb7-a8342302e589",
+      "role": "historical food-composition reference",
+      "status": "different-edition",
+      "edition": "2002",
+      "note": "Official metadata explicitly identifies the 1506-food dataset as based on the 2002 table; do not relabel it as edition 6."
+    },
+    {
+      "id": "sanotsu-third-party-transcription",
+      "name": "Sanotsu/china-food-composition-data",
+      "url": "https://github.com/Sanotsu/china-food-composition-data",
+      "role": "third-party transcription candidate",
+      "status": "not-approved-for-active-reference",
+      "claimedEdition": "6",
+      "claimedFoodCount": 1677,
+      "countBasis": "Repository README claim, not a local exhaustive data audit.",
+      "bulkDataDownloaded": false,
+      "reuseTermsConfirmed": false,
+      "note": "README describes model transcription, partial manual correction, possible shared recognition errors, energy-unit anomalies and personal-study/research use. No nutrient values from this candidate were adopted."
+    },
+    {
+      "id": "diner",
+      "name": "Jumpy-pku/DiNeR",
+      "url": "https://github.com/Jumpy-pku/DiNeR",
+      "revision": "b144feaa8969776c2525126e18644ad828161864",
+      "paperUrl": "https://aclanthology.org/2023.emnlp-main.924/",
+      "role": "dish-name recognition research",
+      "status": "not-a-nutrient-dataset",
+      "reviewFile": "diner/review.json",
+      "note": "Food/action/flavour glossary labels are not nutrient measurements; no connection to edition 6 food composition data was established."
+    }
+  ]
+}

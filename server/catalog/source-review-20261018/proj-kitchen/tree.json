@@ -1,0 +1,1370 @@
+{
+  "repository": "https://github.com/chenranj/proj.kitchen",
+  "revision": "faa89fa8008a87b45c264078a3c960deb5470f05",
+  "files": [
+    {
+      "path": "recipes/b52轰炸机.json",
+      "sha256": "c92d5c2ee2c43befe6e15fbf8616f328536a0269c42a40b28494e59383727bd7"
+    },
+    {
+      "path": "recipes/fanqiechaodan.json",
+      "sha256": "e0a7a2456b878c8d3cf8713e4af7a92f46460a94f8b273803ef75cbb0aa0f995"
+    },
+    {
+      "path": "recipes/gongbaojiding.json",
+      "sha256": "636e62de2ab26e35352a865a37bdeb1447627f5b412e9262e0a3f523a38b5139"
+    },
+    {
+      "path": "recipes/hongshaorou.json",
+      "sha256": "8a33d7c1d3740164398f60a324696edb5d73b1a7c737c59361082c0c7415dd18"
+    },
+    {
+      "path": "recipes/mapodoufu.json",
+      "sha256": "676842ed49fae2526ad39858e3e95491ffdb3f077dba498d61cec04b4e1e021c"
+    },
+    {
+      "path": "recipes/mojito莫吉托.json",
+      "sha256": "0c96086671ac88c9ef623d753a5c49533de37d39dc80e43b45100b15de0e7df2"
+    },
+    {
+      "path": "recipes/tangcupaigu.json",
+      "sha256": "8f8dde520962dd1a53ac99cfedae82efb2af069100fd7db8cb7f2760dacdd7f9"
+    },
+    {
+      "path": "recipes/上汤娃娃菜.json",
+      "sha256": "57cdabe51051dd53a0a1b9be9ad72d8b416b186f9c21ddf9df0cb2a85e7bb055"
+    },
+    {
+      "path": "recipes/中式馅饼.json",
+      "sha256": "e8a83c22a49a6481c4ac0b012e3c0569bae35d2c0ccb71efee6777672d2f4739"
+    },
+    {
+      "path": "recipes/乡村啤酒鸭.json",
+      "sha256": "c4c0af902b09cf38fabb4543832f65d45b460627ac24b8e18811e9a38f4812ce"
+    },
+    {
+      "path": "recipes/冬瓜酿肉.json",
+      "sha256": "b5fe9602366372acab4957bd22dc5c666ec424147c57de333e0428b9632932ce"
+    },
+    {
+      "path": "recipes/冰粉.json",
+      "sha256": "588fc1bf5242589eb5d00d93ca0060ff1097fd801e616eecbd66de4c081e22a6"
+    },
+    {
+      "path": "recipes/凉拌木耳.json",
+      "sha256": "56609676be97cd587ff868b5b7bb1b7815f1a7aa95aefcb3588e25ee90c56ddd"
+    },
+    {
+      "path": "recipes/凉拌油麦菜.json",
+      "sha256": "d10a9a5b7d33635dd4f789308cbc3de73b01f118c86ce117418e930996091e7a"
+    },
+    {
+      "path": "recipes/凉拌莴笋.json",
+      "sha256": "9159b901ef6232457e4aeefcac55b27a98dfc1e870e6a733c37d0ca951205d96"
+    },
+    {
+      "path": "recipes/凉拌豆腐.json",
+      "sha256": "2a23042bf33b17817ca75f5632bd88d3227a0cd32653af1404512d818d2aa97f"
+    },
+    {
+      "path": "recipes/凉拌金针菇.json",
+      "sha256": "1a653029e487ef5c07bef36d9eb53b1c38def079d044e1e5e6194de70784e984"
+    },
+    {
+      "path": "recipes/凉拌鸡丝.json",
+      "sha256": "477575732fe10e61aa6937d4f099d8a139aa8d5d42e8873c1f5e4fc570e979a2"
+    },
+    {
+      "path": "recipes/凉拌黄瓜.json",
+      "sha256": "e1fbc42d24cfe61436b577bf0b2a030745683fdee1538a77a250989e717df547"
+    },
+    {
+      "path": "recipes/凉皮.json",
+      "sha256": "d559e74b6048200c70d26d03ba09557d041988e675cf40ad937e48d2c8c109bb"
+    },
+    {
+      "path": "recipes/凉粉.json",
+      "sha256": "18a97a32da88e15cc4a4b845e8663fb0598634ddfc99c59a789896b9c0aa33c0"
+    },
+    {
+      "path": "recipes/利提巧卡.json",
+      "sha256": "9ed16a8a50b47821132df69d5af54e81abcde44fcef4c21d5da39c481f3f5cde"
+    },
+    {
+      "path": "recipes/勾芡香菇汤.json",
+      "sha256": "b5114e344106bba97e1a5a9adc3ee613aea0ae2716f03b90085b766f7440f307"
+    },
+    {
+      "path": "recipes/包菜炒鸡蛋粉丝.json",
+      "sha256": "17194be4bad4df4421c4c7c751550d4a5d5909425771977e1e58ad8ad3478372"
+    },
+    {
+      "path": "recipes/半成品意面.json",
+      "sha256": "2fd3bae4ca7838502aff78c8081d30972f7366e65f0b2ac5627434411bc10120"
+    },
+    {
+      "path": "recipes/南派红烧肉.json",
+      "sha256": "b849e274e8ca350fc6d7b7d9d279c946cdf98845164cabf451a59fb73da34cda"
+    },
+    {
+      "path": "recipes/卤菜.json",
+      "sha256": "469af258f31f31bff47beb1528dfbfc506af888207378cf41419788964e79e53"
+    },
+    {
+      "path": "recipes/印度土豆花菜.json",
+      "sha256": "d0a74d2ce4b5361ed57892b5aabef9d535c8e3078ebb031024f66309b06be5c0"
+    },
+    {
+      "path": "recipes/印度奶茶.json",
+      "sha256": "41d1db0f0cfb46f7fec3e2c1c0fa0a8fca563b58f411ff915208579b3338f53c"
+    },
+    {
+      "path": "recipes/印度烤饼.json",
+      "sha256": "f238ebef3168b4cfdaa7fc3ce2dcd4a79deca1b4d33f4e1b7d50fe83f4168ca1"
+    },
+    {
+      "path": "recipes/印度焖饭.json",
+      "sha256": "ac2f9b8ad43fa91008bd65a76a6ebaddb470b4406e2eaa0ed0ee580ce1e27d07"
+    },
+    {
+      "path": "recipes/印度葫芦丸子.json",
+      "sha256": "c078f72320177d23e8c79f351dd18556a2c2892f1db14a0b4e1207a942935097"
+    },
+    {
+      "path": "recipes/反沙芋头.json",
+      "sha256": "978cb88a5989ddf763e2c0516b51f6672d0bd22a855299fd497d5a97105419c3"
+    },
+    {
+      "path": "recipes/口水鸡.json",
+      "sha256": "2e217e0078f1e826e12bb06ffab0f675fc8ff5fc582b29821f8b2b713d489388"
+    },
+    {
+      "path": "recipes/可乐炒饭.json",
+      "sha256": "46aca9871398b50b93a63d54b6ff939e4f9cd8133d141b087ad229d18e9a18cd"
+    },
+    {
+      "path": "recipes/可乐鸡翅.json",
+      "sha256": "c8e401151b8d0a84d97078b081b322fdc25ff6e26236debb80aef95e60578350"
+    },
+    {
+      "path": "recipes/台式卤肉饭.json",
+      "sha256": "a764cf5d3964f58c78dab330c8d4dd07102fdacd1a62572aca509d30336f4bb3"
+    },
+    {
+      "path": "recipes/吐司果酱.json",
+      "sha256": "7a629ea8ea67a55ff5620ab4a1300235a1249b345ff7bb72e78826efaba43d8b"
+    },
+    {
+      "path": "recipes/咕噜肉.json",
+      "sha256": "941187adb4aca895c7d62431670ae5ea093fad7931597b67689cb401543495e2"
+    },
+    {
+      "path": "recipes/咖啡椰奶冻.json",
+      "sha256": "b22650145e4e83aa5af42d7f1518eac7e4ade7a633a9510a9db90b8c6d02e018"
+    },
+    {
+      "path": "recipes/咖喱炒蟹.json",
+      "sha256": "018115a50fc6940620841cdf90ba126cc2a1bb8f0417940b4c8ef9eddcb5ea49"
+    },
+    {
+      "path": "recipes/咖喱肥牛.json",
+      "sha256": "eb58c97d39964d009de64a77bf86c61d2b08a39a0f62045a61f81a4309aeb9bd"
+    },
+    {
+      "path": "recipes/咸肉菜饭的做法.json",
+      "sha256": "e21811492e0b833d9e41369430b3a44ce3f411603f59ca7013a14f032f5bf989"
+    },
+    {
+      "path": "recipes/响油鳝丝的做法.json",
+      "sha256": "dadfd49ce2b940e183149b13281670f90b6d901912aa15391faf0e6847a0a8b2"
+    },
+    {
+      "path": "recipes/商芝肉.json",
+      "sha256": "8ef8cce8f10cdb15ee394450aa1a668389be4a014a51c85876dab3eff1c97a32"
+    },
+    {
+      "path": "recipes/啤酒鸭.json",
+      "sha256": "66ee23e689bb280d48f98b48fcc18498ef6b4c1a226abdeb7d32480996719b75"
+    },
+    {
+      "path": "recipes/回锅肉.json",
+      "sha256": "7db8806ba8e97381c0bc26cfb2454d9121de4f9476797bbbb20cc2439e2bb347"
+    },
+    {
+      "path": "recipes/土豆炖排骨.json",
+      "sha256": "ce613ba9a73ac3095496f6e4e62d85d31302abb6e8b7cfbfe4e28598f5763633"
+    },
+    {
+      "path": "recipes/地三鲜.json",
+      "sha256": "7bee11e9deb04d5bdabda7f4a927f92f2a2ab7b8799d6cfd0aae5c44bb490b53"
+    },
+    {
+      "path": "recipes/基础牛奶面包.json",
+      "sha256": "858648c58320fcf9104df14d8331737e20acc9038d350a731496f37d3cf8c654"
+    },
+    {
+      "path": "recipes/太阳蛋.json",
+      "sha256": "83982ef5b62646e24a9e0dbcf3d07c0af6407eee2d3e9794f57de0c84070fe4a"
+    },
+    {
+      "path": "recipes/奇异果菠菜特调.json",
+      "sha256": "1df3e0b77688534acf299f9fe848d9e3155527f5c9cd89c97608590af2a74038"
+    },
+    {
+      "path": "recipes/奥利奥冰淇淋.json",
+      "sha256": "0567c2501475651df008768bb01779903f80c67625889a1ac3c5dccb87d328a5"
+    },
+    {
+      "path": "recipes/奶茶.json",
+      "sha256": "00c10f1c0bc5d22a07d29ce0655cd9e3d9bfa4e4214ed5ad2a49407bba2ff136"
+    },
+    {
+      "path": "recipes/奶酪培根通心粉.json",
+      "sha256": "d03ba3c074ae4b7f8c86946f716b1d618d7f9746d589f8da02f1ffb5b932705a"
+    },
+    {
+      "path": "recipes/姜炒鸡.json",
+      "sha256": "7effe3ca0b875d797527ceebb34e4ab5a24950848073baaf0d1b1c0a9ec1dd97"
+    },
+    {
+      "path": "recipes/姜葱捞鸡.json",
+      "sha256": "81a867ce98d2dc9f821b6ed904abee49c159c94d44cb598c23c1c1e63de0af0c"
+    },
+    {
+      "path": "recipes/孜然牛肉.json",
+      "sha256": "9161eeaa5a058d81b54c1ea22ae7d2335690e6c1ec220efd519be7fbf2f8381f"
+    },
+    {
+      "path": "recipes/完美水煮蛋.json",
+      "sha256": "ee8f07ca0a00c158c808a6601f754689d8d08511c7edcebcc1660dc8b754cd99"
+    },
+    {
+      "path": "recipes/宫保鸡丁.json",
+      "sha256": "5fc2884b3ffd36120807e38213e964c3b121f7b2db219bcdb55c1d369a401663"
+    },
+    {
+      "path": "recipes/家常日本豆腐.json",
+      "sha256": "220823b45fff540f713d203b642998fe3beb8a0b69361089e16c058cd762b5d5"
+    },
+    {
+      "path": "recipes/小炒肉.json",
+      "sha256": "5390abdc253b4aabd249209235c29d6c8ef1732ce5af5db1d2488b734565c3e4"
+    },
+    {
+      "path": "recipes/小炒藕丁.json",
+      "sha256": "0fbe1e31dc24c785ba845b4c594e29f577672321cdd99226e07e5831bf95220d"
+    },
+    {
+      "path": "recipes/小炒鸡肝.json",
+      "sha256": "49fa36aac3c581cfa8cdbb95005678c263749b7d5bdfc03eb1beeb0e4ab5d975"
+    },
+    {
+      "path": "recipes/小炒黄牛肉.json",
+      "sha256": "ec074420242cce8c327dd3d4e5b9fa4bbc16122944482b01e80b23a2c0b7e39d"
+    },
+    {
+      "path": "recipes/小米粥.json",
+      "sha256": "8392ff3f4941e41d8aaaf196591aba490924d833885498e81ca704ec3d49297d"
+    },
+    {
+      "path": "recipes/小米辣炒肉.json",
+      "sha256": "fa727980288d0f16e8efd6915b61b5f6492806b4a7fa289e71dc6b9e8fe81bd6"
+    },
+    {
+      "path": "recipes/小酥肉.json",
+      "sha256": "3a7702e390e2da178651c190e78443d69372e92f22986a0f2c58204fb2935677"
+    },
+    {
+      "path": "recipes/小龙虾.json",
+      "sha256": "c7b17be78a1b4ac300fc2122c59ce20cd4dc4f916358dac5a7218529adac3da4"
+    },
+    {
+      "path": "recipes/尖叫牛蛙.json",
+      "sha256": "c79378071cab71827a7ef95405b6d90d966be13a7175eae35afcf3327e946f5f"
+    },
+    {
+      "path": "recipes/尖椒炒牛肉.json",
+      "sha256": "b491b0bb4180b5f21f190ebc42f572923bfb8a11578b6f1347a107cc336dd8bf"
+    },
+    {
+      "path": "recipes/山西过油肉.json",
+      "sha256": "25b82325c4376f48536f2883429fed2f7111c523a078c07248dd95fa1eada435"
+    },
+    {
+      "path": "recipes/巴基斯坦牛肉咖喱.json",
+      "sha256": "ab9a9ac4f8b979a354cc992889879cddb3b035c8d14e41e7a330ae29ceaf22f0"
+    },
+    {
+      "path": "recipes/带把肘子.json",
+      "sha256": "5c708e8c00b246a10bcc1cd73134f1cfb7103033849fbe685b53d3fb10ccae19"
+    },
+    {
+      "path": "recipes/干煎阿根廷红虾.json",
+      "sha256": "26a79a9e225c26ea053c3bbe87bb112552194ac8ffb633cbfff1df017a8e5c9e"
+    },
+    {
+      "path": "recipes/干煸仔鸡.json",
+      "sha256": "c11c0f962b0c1336ff9c5024bd361145f3b529f06243e8c0e15a5ea876068f76"
+    },
+    {
+      "path": "recipes/干锅花菜.json",
+      "sha256": "d1ddd514bbebc26d22e353ef5c60145bb4461b9aba9a1139f957cc9aba27696b"
+    },
+    {
+      "path": "recipes/广式萝卜牛腩.json",
+      "sha256": "e22d8f75df6e52f60c24fe91606a12c42db717ee35322e7649730dd0a53b340d"
+    },
+    {
+      "path": "recipes/微波炉腊肠煲仔饭.json",
+      "sha256": "4a3a6a2650401e493c1523dca9f9c1ef86bb6500cea209d9c7ce39b6b4a9d6d9"
+    },
+    {
+      "path": "recipes/微波炉荷包蛋.json",
+      "sha256": "0905ff5ebf717a3f7a731472931e3b7d8e4e47a97c4fe30bc7aaf75434707ac3"
+    },
+    {
+      "path": "recipes/微波炉蒸蛋.json",
+      "sha256": "6b217224c4115be6221b196d63d50ef8850d6fb8350dcc7426b6ee719ee15abe"
+    },
+    {
+      "path": "recipes/微波炉蛋糕.json",
+      "sha256": "365bcd65acbf062329f3a8cb0f6a0f8d953041d3e9454108cd98e9892511985a"
+    },
+    {
+      "path": "recipes/微波炉鸡蛋羹.json",
+      "sha256": "e142586652b4eda93519919b92a68a4b73ab8eb1681648f02944a2d28c5bbec6"
+    },
+    {
+      "path": "recipes/微波葱姜黑鳕鱼.json",
+      "sha256": "0c89aba4afca85229910b00b4a4d68cd6f37dd3ab4aa99acb15c77e2558ae9b9"
+    },
+    {
+      "path": "recipes/徽派红烧肉.json",
+      "sha256": "c36ec5fe5b9f742c1f0153afaf16f5ee6e3d7e62438cab3dc046028a14ee15a4"
+    },
+    {
+      "path": "recipes/意式烤鸡.json",
+      "sha256": "1e8ef5644c92284ca91d82f9ffc390b12d9b806dd4bfb3ab647b9e1d90bb69d8"
+    },
+    {
+      "path": "recipes/意式肉酱面.json",
+      "sha256": "1959fcbe0e4394bb99abb0216d1e97853f706858f4bd06c0ab35fda02532b012"
+    },
+    {
+      "path": "recipes/意式香肠北非蛋.json",
+      "sha256": "e9f57c30a97a5b052c21e851a535a66d5d234a84da18df4acad7de746d28fa46"
+    },
+    {
+      "path": "recipes/懒人蛋挞.json",
+      "sha256": "0418fbd078072538253a18577ef8b776d4fa39743946c015cf64513ea823fc9a"
+    },
+    {
+      "path": "recipes/戚风蛋糕.json",
+      "sha256": "130055498cf4db8a84b538a21cdadea0c13f38edf5030822d0b0d4e2b0a6c1a4"
+    },
+    {
+      "path": "recipes/手工水饺.json",
+      "sha256": "6e1d781202fc70e3a0c4f49e8784c9689052460c6c8e9656e1f040a033d7422a"
+    },
+    {
+      "path": "recipes/手撕包菜.json",
+      "sha256": "c592a3b746886f2d2d8e9286a00d543c4b045faf49963eaccd56e432d1544980"
+    },
+    {
+      "path": "recipes/扬州炒饭.json",
+      "sha256": "8b17324010ed3761a1a9ae60731c33259f27aaf61c99dfa265d0bf417537743e"
+    },
+    {
+      "path": "recipes/披萨饼皮.json",
+      "sha256": "2c1838e5a8c415fe8279d032c2e5327fe37d0d7683959fe4c2c39db295ac6fcc"
+    },
+    {
+      "path": "recipes/拔丝土豆.json",
+      "sha256": "436e0899119eeccffe7dde953b25a67cd7532dde57506e06bbffc1ee5a0997e3"
+    },
+    {
+      "path": "recipes/排骨苦瓜汤.json",
+      "sha256": "8cfdc281797a4ee25dd08fbfcee0bbe85ea7361eb477737cb2d33320993102a0"
+    },
+    {
+      "path": "recipes/提拉米苏.json",
+      "sha256": "c1048ca75a9d91b68569b24ebeb4b1bf77c97d8f944af049d6a36211134950bf"
+    },
+    {
+      "path": "recipes/新疆大盘鸡.json",
+      "sha256": "55148afc93f14eb4217842c08362952f96ed8f77265c07d8ef787f843abfefbf"
+    },
+    {
+      "path": "recipes/无厨师机蜂蜜面包.json",
+      "sha256": "634ce4676d1d4252999c8b7d6a234805346380118e2f80e4dfbb8dce5fe0f934"
+    },
+    {
+      "path": "recipes/无骨鸡爪.json",
+      "sha256": "cdd28573aa9305553e27c98974cee6d161a5225a3d1569d9935b4dc7b2148eb8"
+    },
+    {
+      "path": "recipes/日式咖喱饭.json",
+      "sha256": "911d50049f7b4f93ea28c567ae77b114193c191dadf4e220560e415ec4fb2c78"
+    },
+    {
+      "path": "recipes/日式肥牛丼饭.json",
+      "sha256": "8b9d8a4f505216cf31485eb378e7ab0013d2fbdf8efdab9a4f3e3e4513b3f887"
+    },
+    {
+      "path": "recipes/昂刺鱼豆腐汤.json",
+      "sha256": "bd80ea179160930b4a86d4ec33b48ae6f8bd919837d444e2be91fbf5eb086db0"
+    },
+    {
+      "path": "recipes/朱雀汤的做法.json",
+      "sha256": "6b108e6d9a80b6c5ad8501724cab3b25b3dc609651ece78a2cc0449196cd2b64"
+    },
+    {
+      "path": "recipes/杀猪菜.json",
+      "sha256": "13dfdaf99291e185b7bf390a3732468224ba020655a7aa04d260086a55ac50b0"
+    },
+    {
+      "path": "recipes/杨枝甘露.json",
+      "sha256": "70aaf711cec3fc6f24f33ea518235280b5c7cbe81b243d1ad69120db1f455b65"
+    },
+    {
+      "path": "recipes/松仁玉米.json",
+      "sha256": "233a9cb88d8aef08faceca294a760a53272a5ddeb5eae6e41e6ff9f942b6d41b"
+    },
+    {
+      "path": "recipes/枝竹羊腩煲.json",
+      "sha256": "78612d9b34ca23709bf665d5e363cdf760ea707c0ba73ba454ba48ade97c9ab9"
+    },
+    {
+      "path": "recipes/柠檬水.json",
+      "sha256": "696853ec0e5b2140f115fb6fc9841b6c393838dcaf6a511000123e837a53c983"
+    },
+    {
+      "path": "recipes/柱候牛腩.json",
+      "sha256": "647458a55bb54b885ecc0040f2e334c2008b81558721af4a6ef4b170910f9eb0"
+    },
+    {
+      "path": "recipes/桂圆红枣粥.json",
+      "sha256": "1a4a62d3807154c4755c579fde1f9b1a9daac955322021ba69c20616c08120f4"
+    },
+    {
+      "path": "recipes/梅菜扣肉.json",
+      "sha256": "00f4e658b7a8b9b34de47bdb0e49146f24c28e3a2e22ff85f6f3b1a4d016a30d"
+    },
+    {
+      "path": "recipes/椒盐排条.json",
+      "sha256": "44191560a842719c9fec69fa065360be182996d0dec3207294ce2335a2c02d5d"
+    },
+    {
+      "path": "recipes/椒盐玉米.json",
+      "sha256": "20e8d1ba71b1ae9a02790a15fd2f30174495fe18d01480b336a876073d002256"
+    },
+    {
+      "path": "recipes/榄菜肉末四季豆.json",
+      "sha256": "16000aa2cac9e3f41f308755bbf59888f318918d2806b9cc6b3356c3bbcaaae9"
+    },
+    {
+      "path": "recipes/水油焖蔬菜.json",
+      "sha256": "aa8b25f5e7c066e1bdfbb11870a51493db0486207f005d595e031aef19b9752e"
+    },
+    {
+      "path": "recipes/水煮牛肉.json",
+      "sha256": "ceb6888d3edec9518711c6c58ad7c10f5767be18d8a4b6e2d6fd553b4bdfe70d"
+    },
+    {
+      "path": "recipes/水煮玉米.json",
+      "sha256": "ceda80d6a2649366d746df1823fb43585ff9c4839d1cde35c0c912fe7529780f"
+    },
+    {
+      "path": "recipes/水煮肉片.json",
+      "sha256": "11c0680db7f8f9bd169f41f1760ce98b247c02a12e8733ba2ca53b58d7b579e9"
+    },
+    {
+      "path": "recipes/水煮鱼.json",
+      "sha256": "d33d5c2957e71ec456bbb45ef1bc122575b3361c0c46cf710a0b11569b2aa94b"
+    },
+    {
+      "path": "recipes/汤面.json",
+      "sha256": "76044e37a7204da7cd2136ca7ca8f9c801734d231ffb5f6b270594ee48689a8c"
+    },
+    {
+      "path": "recipes/河南蒸面条.json",
+      "sha256": "0e1ddcac7f5bb297668d0fb878598e62d0fe6b9a954f8b05fd5982b755fceefc"
+    },
+    {
+      "path": "recipes/油泼辣子.json",
+      "sha256": "3e296d17ef683717ea3e38f1d8dd4dd9a6b8cc1d0ee0cd27a575c543450321ba"
+    },
+    {
+      "path": "recipes/油焖大虾.json",
+      "sha256": "b8ede4508a9a9838c08524749915bd8a302cb45f827a77439f865256314289a8"
+    },
+    {
+      "path": "recipes/油酥.json",
+      "sha256": "34741210905819728f5cef02e8f282dff55445d7f552d5e79badf4307d24ff9b"
+    },
+    {
+      "path": "recipes/油醋爆蛋.json",
+      "sha256": "6635e03c3e51508c5b90563cd15fa62a0e6ec5bc34bd642c8216aab3f11a4299"
+    },
+    {
+      "path": "recipes/泰国手标红茶.json",
+      "sha256": "a1f9b68714e04e39554a647f1370cbf219dbe298c4ca796d7407ab9cbeab3965"
+    },
+    {
+      "path": "recipes/洋葱炒猪肉.json",
+      "sha256": "73bccda792cebc6d8e7489966404ff091caf72d588bf52a5c3f5e258833a8cae"
+    },
+    {
+      "path": "recipes/洋葱炒鸡蛋.json",
+      "sha256": "403bb9362754800caccaae58c715913077ca819aebdf4dc24ec9298c390c0802"
+    },
+    {
+      "path": "recipes/清炒花菜.json",
+      "sha256": "c02b73aaf47ea3891f4ca11997788d378f713c0e0a2ac175ebdf502a5f31f55d"
+    },
+    {
+      "path": "recipes/清蒸南瓜.json",
+      "sha256": "dd00fa78ff6d093cf3be35835befd386233e233514c29186c7fd5f59153b2b5a"
+    },
+    {
+      "path": "recipes/清蒸生蚝.json",
+      "sha256": "f63a2588872365da6701a871d0b6a99472a3008f8c3f69df4a6aac301b46f491"
+    },
+    {
+      "path": "recipes/清蒸鲈鱼.json",
+      "sha256": "245788f74238962c6f539075eb0a8b4407b6189b115dbd7b185343d9ff02a41a"
+    },
+    {
+      "path": "recipes/清蒸鳜鱼.json",
+      "sha256": "869cf30170b4a1657f47848e64cf15df639d9953fdcf12a4d5a1416e730a8780"
+    },
+    {
+      "path": "recipes/温泉蛋.json",
+      "sha256": "b473f4c91e7cdbe32168f4d6352efe2fa9fed1ce41ce978655a3796340082bd3"
+    },
+    {
+      "path": "recipes/湖南家常红烧肉.json",
+      "sha256": "efe139bd3d15b62f5b38624d60bc709929b414ff73f7e698f8d60c984980d027"
+    },
+    {
+      "path": "recipes/湘祁米夫鸭.json",
+      "sha256": "08f682fe8b2a50fc5580cfcb7cbeff0f480606e8f28e0c97d51b2dcebc61eb97"
+    },
+    {
+      "path": "recipes/溏心蛋.json",
+      "sha256": "adeceac930b56a359f1a98fd18b7174743795deed7311972a5d01e525f3f99d3"
+    },
+    {
+      "path": "recipes/澳门湿版免治牛肉饭.json",
+      "sha256": "ad42b42833cb264469a42eab6e8cc771b7a09cf91c13aee0a6bdde03855c70ff"
+    },
+    {
+      "path": "recipes/火腿饭团.json",
+      "sha256": "0de33ac960bc933e49125b9db024c30ba9f87face3fc7acf8f15edcfdaa086d7"
+    },
+    {
+      "path": "recipes/炒凉粉.json",
+      "sha256": "e66d193f27be2181f1f64679834159bb6dd356fe43301a64f79d635a46436e25"
+    },
+    {
+      "path": "recipes/炒年糕.json",
+      "sha256": "a22f8b8b2490f4cccd1b3eb020966c54212309f861ce092206e8d3965c22d69b"
+    },
+    {
+      "path": "recipes/炒意大利面.json",
+      "sha256": "5dbf1a32a67f9ac5a6879fc66c0a36a93126a9309e330b3178145928bc336eb7"
+    },
+    {
+      "path": "recipes/炒方便面.json",
+      "sha256": "8ea2186457c45665585e2b310846115ab12a261acefe8b699c46b35efa40ba94"
+    },
+    {
+      "path": "recipes/炒河粉.json",
+      "sha256": "4fbfa72e083117e5e187c454413718b716c4edff86e853738e84a72b21279f13"
+    },
+    {
+      "path": "recipes/炒滑蛋.json",
+      "sha256": "2bdb508ae2ba744d4d1415f26c9b0c59f5c751551541af0ce37b9010d16106f0"
+    },
+    {
+      "path": "recipes/炒茄子.json",
+      "sha256": "b24a64dfdb43bd8ad47c06bfa2a2e318c0ca8ef4812837aeefa5ee62afb5da7a"
+    },
+    {
+      "path": "recipes/炒青菜.json",
+      "sha256": "11ef34f3c0c01f2060179168f4725a7521e06b4c68ea46d107569fa3ae98c9ea"
+    },
+    {
+      "path": "recipes/炒馍.json",
+      "sha256": "f84a9ee65f90ed23eae6b83234003e746bcc32a5d6df08e2d3c0c4ce1cc935d0"
+    },
+    {
+      "path": "recipes/炸串酱料的做法.json",
+      "sha256": "35d3789d27205aac62c53aead48f959d6051c290087e39a26a0f8df98a2d0189"
+    },
+    {
+      "path": "recipes/炸薯条.json",
+      "sha256": "e422c5ff66f6b2f30c6bd6d5e1c02bff680c7537df19c3eb0826fed5da25f577"
+    },
+    {
+      "path": "recipes/炸鲜奶.json",
+      "sha256": "4783263097fde4dde5ff4d6b67a692828d9b4698d2f7812470fbc3848213e25c"
+    },
+    {
+      "path": "recipes/烙饼.json",
+      "sha256": "df3aaf13ed8fd7b82d7d5f5f45f6e528eeac533da90bbbfa6a436fbb5072c5d8"
+    },
+    {
+      "path": "recipes/烤箱版巴斯克芝士蛋糕.json",
+      "sha256": "57c6c9256decaf3a2a912c326f9ef88ba13f4ee80e0ece6eb386b4d53866d957"
+    },
+    {
+      "path": "recipes/烤茄子.json",
+      "sha256": "24bd301c67e3d6269504db9e4cc88c715d446fbc81f7d7ea3521d0585e8aa364"
+    },
+    {
+      "path": "recipes/烤蛋挞.json",
+      "sha256": "ca120ab698dd36f63990bbe686bac88bb7c20941ea65b53468e1d6e441361015"
+    },
+    {
+      "path": "recipes/烤鱼.json",
+      "sha256": "62db29634ea55ee05803fd3973a574c0a84d7ccacb4d02f61a2082d7c0055e72"
+    },
+    {
+      "path": "recipes/烤鸡翅.json",
+      "sha256": "434ec775f8a93845c5dde26241bdd2ec4432255da54ddb746cea114a16f30b52"
+    },
+    {
+      "path": "recipes/热干面.json",
+      "sha256": "001e59042f54ecc4b8bbb22a88542f2a6eff64c2e0ff832afd1df52a0cd3953a"
+    },
+    {
+      "path": "recipes/煎烤羊排.json",
+      "sha256": "1491c332ca7d57cc0fbdd9adf6de481308f0e00daee1e96e902c7b86c75397e6"
+    },
+    {
+      "path": "recipes/煎饺.json",
+      "sha256": "63d6a510fc582c4b446ab66277301b2e3ca35608ee0426c178bffe305b854b7f"
+    },
+    {
+      "path": "recipes/照烧鸡腿饭.json",
+      "sha256": "98eb60a8654b64ec83dadf17d91592b693b10ceba32de05f0b10855929cc9fef"
+    },
+    {
+      "path": "recipes/煮泡面加蛋.json",
+      "sha256": "0168790c5aab35a142eddae1350565611177ac8da4e0ce621b79abe6ad3f6b19"
+    },
+    {
+      "path": "recipes/煮锅蒸米饭.json",
+      "sha256": "4640d24e7cfd9765ab191a82239f6f1a7b5d05f9d904f87670e827dc06b57802"
+    },
+    {
+      "path": "recipes/燕麦鸡蛋饼.json",
+      "sha256": "c5ed5998cb9caca91f7d92f6fb7163fc5875ff291cd2f29c4dea3631e8b580ba"
+    },
+    {
+      "path": "recipes/牛奶燕麦.json",
+      "sha256": "319f26916bbdd890b30fe0cbfb398a71afd9c9a9df8692d3553019cd72bcd4c1"
+    },
+    {
+      "path": "recipes/牛排.json",
+      "sha256": "195b70e0f84f80ce9efd975812b336cafac76f257962bb6dd3c622d5a3ecc97c"
+    },
+    {
+      "path": "recipes/牛油果拉西.json",
+      "sha256": "6efbacf89f0c88f73da4e04185ba8cce1dc086bd4da801b2fe5bacac306ce7a3"
+    },
+    {
+      "path": "recipes/牛油火锅底料.json",
+      "sha256": "4cdab058fdbee60afcbc761fbd9b69cc84ca8892bfa0f6dcb8b917309042bc49"
+    },
+    {
+      "path": "recipes/猪油拌饭.json",
+      "sha256": "78167ee1cd6a7f865373049270d90ac308a7258b535d3243a50d69ec054f9ebe"
+    },
+    {
+      "path": "recipes/猪皮冻.json",
+      "sha256": "b7e56b28679b22368e0f11eaa03d90d4aacc7cd6169182107fc0ef7322e5d49b"
+    },
+    {
+      "path": "recipes/猪肉烩酸菜.json",
+      "sha256": "e7fe56bf71b6fbadb6fe17c901cb666f88594a1a2ae39db2c55e145af48c6b27"
+    },
+    {
+      "path": "recipes/玉米排骨汤.json",
+      "sha256": "921383d53a8df70f1259e912a07adb5382adaf83467a17b039ed458185fae0b0"
+    },
+    {
+      "path": "recipes/玛格丽特饼干.json",
+      "sha256": "d0a858f6a86e98079abde450411b5a029c080acba2d7a8ff3fac3b76de243b54"
+    },
+    {
+      "path": "recipes/甜辣烤全翅.json",
+      "sha256": "beeec4d82705d8341f45fbab0c0fbd9dcbb04af27beb53138b9f303d31eeae78"
+    },
+    {
+      "path": "recipes/生汆丸子汤.json",
+      "sha256": "2e005daded8b0c4d3b9bb1b9e12193175dc12b51370db1360e650e21d27b95af"
+    },
+    {
+      "path": "recipes/电饭煲三文鱼炊饭.json",
+      "sha256": "0da648479b22a67116e4add72506384bd0bbfcbc039e195863aaac984f9ec58c"
+    },
+    {
+      "path": "recipes/电饭煲蒸米饭.json",
+      "sha256": "da4276453a17787cbf8d8681dcde7a2727cf5e30a37815584ae32c612733a940"
+    },
+    {
+      "path": "recipes/番茄牛肉蛋花汤.json",
+      "sha256": "dbe18b45a02ce2c8df3c58268b6f4685950de634b33afc11b3ceb42d5d5fcae5"
+    },
+    {
+      "path": "recipes/番茄红酱.json",
+      "sha256": "fe57dab4b71c2d1c46880e2635ffa615063ca736c3622a3b8ca1d2c32ac7d315"
+    },
+    {
+      "path": "recipes/瘦肉土豆片.json",
+      "sha256": "0c2bcdcee69762d4d3f63102cabd7e55b67ff7f88ad970949e24db8898ab98dd"
+    },
+    {
+      "path": "recipes/白灼虾.json",
+      "sha256": "fda67b27162e1b28fd885c50a27710f25ad6a4b66d3812cbffa788196eddc2e9"
+    },
+    {
+      "path": "recipes/白菜猪肉炖粉条.json",
+      "sha256": "0331d7f0536c2ac49a48f4a3cd0033342b066a976d04144ac0519caec145df05"
+    },
+    {
+      "path": "recipes/百香果橙子特调.json",
+      "sha256": "9616061a17b6a2fc5a8ea8155a123cd582ddc33c042cf25dd86a2688a22d3c7b"
+    },
+    {
+      "path": "recipes/皮蛋瘦肉粥.json",
+      "sha256": "5954bd708a3243a358a448388eeafc13827e0f3d74b4c3f6d847e20335589313"
+    },
+    {
+      "path": "recipes/皮蛋豆腐.json",
+      "sha256": "29bc289431f08d318b3e68dfe3dc3e1b70d298d8bf3911200a7af3d4d9f9618c"
+    },
+    {
+      "path": "recipes/砂糖椰子冰沙.json",
+      "sha256": "b58c71b920b2751724e34a892fbcbef511232d8874a33339e535c1f05deb0d9d"
+    },
+    {
+      "path": "recipes/空气炸锅照烧鸡饭.json",
+      "sha256": "d109e2fb3c8dd6bd58cb3970fe53e18fe3b984f840bd392d94eba1e875ae34a2"
+    },
+    {
+      "path": "recipes/空气炸锅羊排.json",
+      "sha256": "dfa579b7b2666ad426c5d1273135d7a4368eb73d65089bf343221a7cf3d9e931"
+    },
+    {
+      "path": "recipes/空气炸锅面包片.json",
+      "sha256": "4c2696892bbe55435a5c0d352e54a4f4058e549a08b174ba7eb67733cce7ffd5"
+    },
+    {
+      "path": "recipes/空气炸锅鸡翅中.json",
+      "sha256": "b5b27cf6cf42d213ad11748db41f581da6a291a9dde6b449adf458bb76c626f7"
+    },
+    {
+      "path": "recipes/简易版炒糖色.json",
+      "sha256": "7ac79054737452d00a7e8b753da812667c9874482860f4ba4d76ee104c840ad2"
+    },
+    {
+      "path": "recipes/简易红烧肉.json",
+      "sha256": "6e066864429daa46c58bee2a3fd5a73d7b3f4a373c6f3a403213b9dbb2e96385"
+    },
+    {
+      "path": "recipes/米粥.json",
+      "sha256": "91234669b1cf4a609f3862b22db7d7ef23b80927ca3d563fce528d0789c905a3"
+    },
+    {
+      "path": "recipes/粉蒸肉.json",
+      "sha256": "9c0ca8a0810f9faffded4088cfe59be59156ac80ee7e2ab22619024e6e73973b"
+    },
+    {
+      "path": "recipes/糖拌西红柿.json",
+      "sha256": "180420771b0cbcc54cdfbaab9b8d8c3334b281973c00b9864022b1c6201552d3"
+    },
+    {
+      "path": "recipes/糖醋排骨.json",
+      "sha256": "1a4ad2d0bd97108040d8c72fd261f30fff757ddfab77c9819fab8d4e79b16859"
+    },
+    {
+      "path": "recipes/糖醋汁.json",
+      "sha256": "e12261fdceed595b542f6a2f0baf850c9167309b458358e1e331e802d2f16d45"
+    },
+    {
+      "path": "recipes/糖醋里脊.json",
+      "sha256": "afb93581125126152fe066e8c5857f57ca8fe4141e22d3b88540be96ceca04e1"
+    },
+    {
+      "path": "recipes/糖醋鲤鱼.json",
+      "sha256": "5cc19db892eb89c7a5cb9c2412912294e65b7702190cade120819e59fe87e393"
+    },
+    {
+      "path": "recipes/素炒豆角.json",
+      "sha256": "16ff8567c504edf9766bf75204d64af9ee8454c044aef80647ce73ce45dfc787"
+    },
+    {
+      "path": "recipes/紫菜蛋花汤的做法.json",
+      "sha256": "4e52a97a4acd93239aad72283d000db18a08a70693e43b5c60ea17822490bce8"
+    },
+    {
+      "path": "recipes/红柚蛋糕.json",
+      "sha256": "ac25bd079a3d0f41379f3901d8d15097fe99482f9b55eb60936582c71a3d58fd"
+    },
+    {
+      "path": "recipes/红烧冬瓜.json",
+      "sha256": "1feaf0a357f703f48aa79d69feaf7a174c35d289bb9593bac5904571fef347b9"
+    },
+    {
+      "path": "recipes/红烧猪蹄.json",
+      "sha256": "95051a383ca641ecbc3b308f34e6fb8dce6074861695b7e2b0df9e6256d267f2"
+    },
+    {
+      "path": "recipes/红烧鱼.json",
+      "sha256": "435691daf78d47e4638c0198a82f385a8f1fd37cf3ba0f120e21c2baec5e5652"
+    },
+    {
+      "path": "recipes/红烧鱼头.json",
+      "sha256": "6338e8efc8bdb3fe5afa4e9d3b12481c540c8f7f41ec751917e8065c38b231fc"
+    },
+    {
+      "path": "recipes/红烧鲤鱼.json",
+      "sha256": "bb72c78e2cdf4bd21d772ecafbeaa7151c7a3a8c364fa5ad3159eee96f1694d5"
+    },
+    {
+      "path": "recipes/红烧鸡翅.json",
+      "sha256": "2372c6ac6c8fe9ec5369a16fec6c07dd6ac5cffb32b27c92228325732b262433"
+    },
+    {
+      "path": "recipes/红芸豆拌饭.json",
+      "sha256": "1cc3c9a84b2fbecf4567fdb18e094b31d1899c878cea273a08aeca87f23948d6"
+    },
+    {
+      "path": "recipes/罗宋汤.json",
+      "sha256": "630d4a3066d9cb9cf7d72c8c037c49e14678ff67d42f22f5a76bacc36e9b7fe6"
+    },
+    {
+      "path": "recipes/羊排焖面.json",
+      "sha256": "e36644a0293690603744960ef4255c5359e1b4088954dcd2a54d5fb7e73cefd4"
+    },
+    {
+      "path": "recipes/羊肉汤.json",
+      "sha256": "54d918e90af21470a997c156b9ccd9a7fe65eef922ac7434a141626d8597d05a"
+    },
+    {
+      "path": "recipes/美式炒蛋.json",
+      "sha256": "3ebd52e8e882e5f92a1cf605cee6bae8572f3cfa6a0114db20fdf333639fb90d"
+    },
+    {
+      "path": "recipes/老友猪肉粉.json",
+      "sha256": "921ab78b83f0928fcfebf5e75396f1622e951e6d5ba27b0e277bc7393c758d12"
+    },
+    {
+      "path": "recipes/老妈蹄花.json",
+      "sha256": "2fd42238eb621aa9ae7d165a551f2d9f141b43c73daa2683d49defc701bb6fd1"
+    },
+    {
+      "path": "recipes/老干妈拌面.json",
+      "sha256": "b9729019b3c66f207e96e03f1e00b33a52fb0b9e185421768c97a2fad3a99acd"
+    },
+    {
+      "path": "recipes/老式锅包肉.json",
+      "sha256": "aae6db8ea60d82ffa5b076b559e12d7056d4376d1a1fb2c524d57aaf588fff3c"
+    },
+    {
+      "path": "recipes/耙耙柑茶.json",
+      "sha256": "f567b7fb7f4b2f86a022e790218b2fba159bdc0aa28dbec57517821d7abc9f4e"
+    },
+    {
+      "path": "recipes/肉蛋盖饭.json",
+      "sha256": "6c4b622c4650c22c05adbad98df1f20dd8be304ec1a3fb5d8c966c77d603c68f"
+    },
+    {
+      "path": "recipes/肉蟹煲.json",
+      "sha256": "3b3459113e7934fd56ac9cf9a8684e2c3a035dae20a42d941a95013a6f7f1a02"
+    },
+    {
+      "path": "recipes/肉饼炖蛋.json",
+      "sha256": "163245e3715b0e72001d7f30efda9c3f69f456bcd72e195b3871f86e8dcf58a9"
+    },
+    {
+      "path": "recipes/胡萝卜甜糕.json",
+      "sha256": "a05f0f8f7f0e4759aa6ad48f985bd1141c4fc7f205ebdce43a0ee7fac85a1bca"
+    },
+    {
+      "path": "recipes/脆皮豆腐.json",
+      "sha256": "5da84291094b217248d6cec9e55dbe508626db9997cf59d6fe8ad3b1ebc83481"
+    },
+    {
+      "path": "recipes/腊八粥.json",
+      "sha256": "e8bb6bf40a05a2627ffe0423eee94d489325fda7b5238ceac5596732adf7ee51"
+    },
+    {
+      "path": "recipes/腐乳肉.json",
+      "sha256": "2b586af572f7ee5378ff78b1bb922de15a5bf1e7378c6ea974d9135c0b1ae28a"
+    },
+    {
+      "path": "recipes/芋泥雪媚娘.json",
+      "sha256": "8c63261cc543951bdbdf3cfb3b491efcdd76b3309574b43ee99b137af1e8dc7a"
+    },
+    {
+      "path": "recipes/芝麻烧饼.json",
+      "sha256": "19103b17a454c0882bc1117d66aacbbe438d5101d68c15d9930c66f5fb589283"
+    },
+    {
+      "path": "recipes/芥末罗氏虾.json",
+      "sha256": "f12929ff1b45081d533eed56a4a1520da504fbf9fedc556af1956a09a6f9f350"
+    },
+    {
+      "path": "recipes/芥末黄油罗氏虾.json",
+      "sha256": "7b29a67c078b9bbb1374167d3e28185f93acdd06b4956e059347bf68cf7ab8a2"
+    },
+    {
+      "path": "recipes/芹菜拌茶树菇.json",
+      "sha256": "ccf3610e0b4dbb7396bb9fe8f95d31563308f6b4631f7b77490ee30402deee1a"
+    },
+    {
+      "path": "recipes/苏格兰蛋.json",
+      "sha256": "ef8017e8b39c2d85bd5ec9efc1a95251d0720b18ebaef7e11337a6517d768216"
+    },
+    {
+      "path": "recipes/英式司康.json",
+      "sha256": "77e627198c523f84114457727c3aca8aff581ceda9d64d406a2a514319643aaf"
+    },
+    {
+      "path": "recipes/茄子肉煎饼.json",
+      "sha256": "2d7b73686019f479cd94f44d97574ef0c4f2dddeff5c91149241fd326d33af9f"
+    },
+    {
+      "path": "recipes/茭白炒肉.json",
+      "sha256": "f2670b1752d1d3a6db006c5c95689c4f6d6faeccf871896fa2dbad3cd31c9aa7"
+    },
+    {
+      "path": "recipes/茶叶蛋.json",
+      "sha256": "565abe2bec78e6bff56ad75a14205e149d2f052dd535ab7eee11ad8513f16986"
+    },
+    {
+      "path": "recipes/草莓冰淇淋.json",
+      "sha256": "e7dd5edf249a6a3e9c107964424634237cffb90e684b0010fa3fcad5c42d4414"
+    },
+    {
+      "path": "recipes/草莓酱.json",
+      "sha256": "1402bdc135744f73d362ed6c2fab6442d5fe4e960c012335f293f5218a4808e7"
+    },
+    {
+      "path": "recipes/荔枝肉.json",
+      "sha256": "219c517c96a762af41b46317940a35e9ba4fd988e0a0058f4d68629ceba418b4"
+    },
+    {
+      "path": "recipes/荷兰豆炒腊肠.json",
+      "sha256": "b785a83e81f7cf49b3ca8f70fbf0126a08d8ecc0173b59393a2146a35f4c0061"
+    },
+    {
+      "path": "recipes/莴笋叶煎饼.json",
+      "sha256": "3ac0b2721bfd2d3200d287dc781959871ac4272428b5d97454287e830d4f5956"
+    },
+    {
+      "path": "recipes/菌菇炖乳鸽.json",
+      "sha256": "5adfdc886f8df83f3a290a943323a939b4a6f0771285032fd09cdbd865cbe313"
+    },
+    {
+      "path": "recipes/菠菜炒鸡蛋.json",
+      "sha256": "2ec5261b8f129c6c5c71ab9d7aee72822be3a94f293473dcfee8f1df2f600bdd"
+    },
+    {
+      "path": "recipes/菠萝咖啡特调.json",
+      "sha256": "9d0e7d23eb3e856a67dea675a2d79b45c57bec9bbb8f4148c9b5cb3c93943ecd"
+    },
+    {
+      "path": "recipes/萝卜炖羊排.json",
+      "sha256": "25f3279837a432e70c2eb5843cdbfb0dee0098c2f4bfd3460b4bdeae567d9ba9"
+    },
+    {
+      "path": "recipes/葱油.json",
+      "sha256": "dac8b30e11b65753cee34d18a377ae8dfec3babb7aa46cd05e9bb12ed9392faa"
+    },
+    {
+      "path": "recipes/葱油拌面.json",
+      "sha256": "7ad455b709e390eb20f1b7ea6e979cb91fe32288e2cec147615190272b378c3e"
+    },
+    {
+      "path": "recipes/葱油桂鱼.json",
+      "sha256": "8cc2849ffb63024fbd95160200e1bc0d54547a8e059472a4d300ff06ad99da83"
+    },
+    {
+      "path": "recipes/葱烧海参.json",
+      "sha256": "7a7a7e2bf71434cc714eeae47ce49d5680c97029d05890d9d8697cecbd9018b1"
+    },
+    {
+      "path": "recipes/葱煎豆腐.json",
+      "sha256": "4a3c0a20783135186186cb599a99e31e41621697154c913779b874328e5b5dab"
+    },
+    {
+      "path": "recipes/蒜苔炒肉末.json",
+      "sha256": "3d4456b4ff48e96d58b18858747dd8f0211b7852963ebad69546b35c00b666d1"
+    },
+    {
+      "path": "recipes/蒜蓉空心菜.json",
+      "sha256": "9efe3589d1affe64af05ea36a2b74ba53f935967b1dd7b353795ad263f9e99ab"
+    },
+    {
+      "path": "recipes/蒜蓉虾.json",
+      "sha256": "b6dbc3159334f11cc5875539e189cd5ca188d7d3298219e08357f9b261384436"
+    },
+    {
+      "path": "recipes/蒜蓉西兰花.json",
+      "sha256": "9186f045e4c4f4704d7ea3c8381a97b9b82475df17eafd9d928d353285465abc"
+    },
+    {
+      "path": "recipes/蒜香酱油.json",
+      "sha256": "eae39fcde9cb4b5086e3568b2428ba5d9508a89a4d17891ca522d9c0ca62140f"
+    },
+    {
+      "path": "recipes/蒜香黄油虾.json",
+      "sha256": "e4b11b9ab329effffe8fa0b000ae7d563c9eb1153218debf83514580a812b522"
+    },
+    {
+      "path": "recipes/蒲烧茄子.json",
+      "sha256": "8c1c441c2a6fad28616c8b87239714ca4fb818470d63e863c0d400c9c11e9981"
+    },
+    {
+      "path": "recipes/蒸卤面.json",
+      "sha256": "e44acb8a99d7e9758a7352be45b77943ff69eddd9b36f0f25da3e36a60390d71"
+    },
+    {
+      "path": "recipes/蒸水蛋.json",
+      "sha256": "5cbb7f5e34f3fea7c53afa967ee94256268d4a73251c2416e37f5e9e23b81a98"
+    },
+    {
+      "path": "recipes/蒸箱鸡蛋羹.json",
+      "sha256": "43c3fde16068b5bcf30eae6f2b139537ac9f602368c95de3a96685934a38f2ca"
+    },
+    {
+      "path": "recipes/蒸花卷.json",
+      "sha256": "92028d6376aa93a60c7e5cfa30627ce0305c32c3be1fc0afbf237da3b026e606"
+    },
+    {
+      "path": "recipes/虎皮肘子.json",
+      "sha256": "2fe054e0de0e55682ac441686f567c2c73d342f0a4a501c1504a787154c8d7bf"
+    },
+    {
+      "path": "recipes/虎皮青椒.json",
+      "sha256": "45d7cdb1e7e0ae298566a1655dfda84ef3a44c03ed4cd21ae070e63f426245a4"
+    },
+    {
+      "path": "recipes/蚂蚁上树.json",
+      "sha256": "a6723e4f8b9558cd1abbc777347f5ecbbb3759d42974b19a5b69757f3bb6f894"
+    },
+    {
+      "path": "recipes/蚝油三鲜菇.json",
+      "sha256": "6b577d57f0ff720d6781024e1b3759ddd9eebf1d38a43fa1f9595b48fdc6b4fb"
+    },
+    {
+      "path": "recipes/蚝油生菜.json",
+      "sha256": "daad4a32778222438f12d8a8ae4863c9c71e2b4a35610257a91a72baecea5856"
+    },
+    {
+      "path": "recipes/蛋包饭.json",
+      "sha256": "b37b674076b89684110e11434b95f8b1c205cf2f96004d9b0d5146671a0aee99"
+    },
+    {
+      "path": "recipes/蛋炒饭.json",
+      "sha256": "abfae6be49042ad40e6ce0866cdbf582683ed2bfbf9c36a52c27dccd01c24eba"
+    },
+    {
+      "path": "recipes/蛋煎糍粑.json",
+      "sha256": "db2a0eb255e7263dbffcf87b6fc2eba95ffd3ae89b943af7c1e5d1522dcca9dd"
+    },
+    {
+      "path": "recipes/蛏抱蛋.json",
+      "sha256": "bddda9274f83bb7b61fc89365b644f48faf154d533c1191aa5000c9a1a738cbc"
+    },
+    {
+      "path": "recipes/螺蛳粉的做法.json",
+      "sha256": "e6776715b183cbdc00853153735875e848c2f12fb399ec5e3110359278a0275a"
+    },
+    {
+      "path": "recipes/血浆鸭.json",
+      "sha256": "f3317eca20489f6475551278ac5b4ed22196a4e8aac6c3e65c2f6472c9760e84"
+    },
+    {
+      "path": "recipes/西红柿土豆炖牛肉.json",
+      "sha256": "99cd75f4fb8fca4fc7f6879d3622c08393fbe1f31d5161463cb42c7a91cab900"
+    },
+    {
+      "path": "recipes/西红柿炒鸡蛋.json",
+      "sha256": "13875a192f408f6cb78c93c996d9f494247f28ab6955f5a00fde0b86c7ba2418"
+    },
+    {
+      "path": "recipes/西红柿牛腩.json",
+      "sha256": "bb8fc5596334e7228104b0518072825aa1ed909d7d5dffb6e83fecc7145d44ed"
+    },
+    {
+      "path": "recipes/西红柿豆腐汤羹.json",
+      "sha256": "f1634f60a136c3fcac19ea656c1e4173a7b1420c6887fe962426e50cbe1c9c22"
+    },
+    {
+      "path": "recipes/西红柿鸡蛋挂面.json",
+      "sha256": "18c6742ca39facc6e9a9949f11a913f3673f573f0ee4117131d87e89f0fd0b08"
+    },
+    {
+      "path": "recipes/西葫芦炒鸡蛋.json",
+      "sha256": "0ee71b4f5e3770d39cb55397b74ff2cfd2dd5c6bc5476702ed1096d5106f52cf"
+    },
+    {
+      "path": "recipes/话梅煮毛豆.json",
+      "sha256": "7a661b60abeda5e8444cc694f0e4541fa6e862b6c47f99d570920565a129f1d4"
+    },
+    {
+      "path": "recipes/豆角焖面.json",
+      "sha256": "9c5ee10a3a6d87fec1dfdf2c91d46605b1bb8190ec5a387a8fc75dd75db19e77"
+    },
+    {
+      "path": "recipes/豆豉鲮鱼油麦菜.json",
+      "sha256": "86fc72a828c653db003d319d8903450aa70141aad549d6c0e99abcf77998a0a7"
+    },
+    {
+      "path": "recipes/豉汁排骨.json",
+      "sha256": "08265037999f19d492312bab5b3dfa78c48e353e4978f7ca5ea13c1cfec5de8b"
+    },
+    {
+      "path": "recipes/豉汁蒸白鱔.json",
+      "sha256": "03683060c70b61f673838247ea60b5998f32bb77eb486405b3659a314e2574b3"
+    },
+    {
+      "path": "recipes/贵州辣子鸡.json",
+      "sha256": "fdef5ebfe0b7bc0ac5641d926d05a8fd116872086582802a4789ad655a9e8a94"
+    },
+    {
+      "path": "recipes/辣椒炒肉.json",
+      "sha256": "05db5d2c9264d77bbaf6003bd23be9e2c1cb3830309e8cb866d4e76434c12af4"
+    },
+    {
+      "path": "recipes/速冻水饺.json",
+      "sha256": "304ee11f4f04936618f7da27475421304c9a9c8cb2ce7775e03f46d103e76d63"
+    },
+    {
+      "path": "recipes/速冻馄饨.json",
+      "sha256": "d5c00e1b7c9a7831510a81b17e87080056b45c45fdb104fea746d3c5dc58bbfa"
+    },
+    {
+      "path": "recipes/酒酿醪糟.json",
+      "sha256": "402572a1cc3be8d06c9f72f455e0b22f9eb1cd651023c3065919171364eb2f7b"
+    },
+    {
+      "path": "recipes/酱拌荞麦面.json",
+      "sha256": "8c11c6c436db0e068ed4f4b03b9818679c283e9b127910821ce32d492e006ad6"
+    },
+    {
+      "path": "recipes/酱排骨.json",
+      "sha256": "9bec4d4a360d4e3ab562ffaf573de292b85374b817edc0f3e5cc3afabd30033a"
+    },
+    {
+      "path": "recipes/酱炖蟹.json",
+      "sha256": "203ad4499293340f69038f8c9da80d1476c0e4b385e227dc4eba943296116401"
+    },
+    {
+      "path": "recipes/酱牛肉.json",
+      "sha256": "e234c06f29c880354f8137bb4db3de10cf9a723dfd999d2b65369abe4ab83e70"
+    },
+    {
+      "path": "recipes/酸奶意式奶冻.json",
+      "sha256": "4d33d6dd90e325c3dd3462bcd246596a25fa8fb03f11db9db67aecf45e56abeb"
+    },
+    {
+      "path": "recipes/酸梅汤.json",
+      "sha256": "98d147c0753364ed99c61e0a82b3e580dd51c61295eab2ae54369c79c2e6e248"
+    },
+    {
+      "path": "recipes/酸梅汤半成品加工.json",
+      "sha256": "10ac07fd9a6d1743395a23cb634bba3cec739b07e9ab9ddab946e56a0b57f8c4"
+    },
+    {
+      "path": "recipes/酸辣土豆丝.json",
+      "sha256": "8291d9faa4bd069813612e9e751d8fc14a09e5134b2a12e70204d86fbe7f377e"
+    },
+    {
+      "path": "recipes/酸辣蕨根粉.json",
+      "sha256": "4472b7441a93ebdbbb30e9dc8cc9de0e72b2ba2011f87a4f091100de0144303c"
+    },
+    {
+      "path": "recipes/醉排骨.json",
+      "sha256": "c362fe998368278870760ee10ef6664152a2f84cbec8c877ad5e1b6d6b9fcb60"
+    },
+    {
+      "path": "recipes/醪糟小汤圆.json",
+      "sha256": "f4984a8c5698fc1e85337f60fa297b668d04c1567fdd0fa4ee5e56fa8a227633"
+    },
+    {
+      "path": "recipes/金枪鱼酱三明治.json",
+      "sha256": "d75a50c2596607e19666a897909c2e688a6d11c19114f21891e1fd53a930b560"
+    },
+    {
+      "path": "recipes/金针菇日本豆腐煲.json",
+      "sha256": "df36960c22221aa19bfe48fc91f950a17a89796450c27323f71a7629c3bf0439"
+    },
+    {
+      "path": "recipes/金钱蛋.json",
+      "sha256": "c149d429ee0bc2db90e28e1198e0f1f7b1d0a8139f9637f3c53aa8e5702d0740"
+    },
+    {
+      "path": "recipes/银耳莲子粥.json",
+      "sha256": "cb1f86fd44e7b05b2f0504703ab88c980369cf24142098a127bf6434a5c0f2d3"
+    },
+    {
+      "path": "recipes/长岛冰茶.json",
+      "sha256": "cf0f2bd893ef3c30eefebb9990d3838ec01ee8c9c8cad51ac1363dd9634158c8"
+    },
+    {
+      "path": "recipes/陈皮排骨汤.json",
+      "sha256": "a6b52b303351b66d3fbbc9848d65f199affba82afc49b4ad3918e008e12136b3"
+    },
+    {
+      "path": "recipes/陕北熬豆角.json",
+      "sha256": "0b24251bcddabfb1781ecf34884a0457fb27e7a9faec70642cc605e24ba8106d"
+    },
+    {
+      "path": "recipes/陕西油泼面.json",
+      "sha256": "984efd12757d26fba76a6b73b5bc0b943fab199d4c298ec2970b01d258f217e9"
+    },
+    {
+      "path": "recipes/雪花酥.json",
+      "sha256": "71f41e4375ea8e2d614ac5c17af39ee08d0da90e244db827af2bcd69cf1cd161"
+    },
+    {
+      "path": "recipes/雷椒皮蛋.json",
+      "sha256": "3a5b033bfdb62ce558a1b267a0003bbccbb2e950490675692bc6b607f1f791c2"
+    },
+    {
+      "path": "recipes/青椒土豆炒肉.json",
+      "sha256": "bf793fbf3e29e5195edb7c7a677f97d5312732e313274afc8d875a9631b00cf1"
+    },
+    {
+      "path": "recipes/韩国麻药鸡蛋.json",
+      "sha256": "a7ee3df0b6221312cdc1b134af00818334e10aef97c84cc42b0908172a7fb559"
+    },
+    {
+      "path": "recipes/韩式拌饭.json",
+      "sha256": "0a4bca62152fa8f10b9cd58620634f82267dc91156ad53fc2e7bac9d77c4df38"
+    },
+    {
+      "path": "recipes/韭菜盒子的做法.json",
+      "sha256": "93b38e83fd7d9196b9501d1c88fceb51cbd4f38e0da002060012fc0a6ffe637c"
+    },
+    {
+      "path": "recipes/香干肉丝.json",
+      "sha256": "c3e7a9a30d1496fef348751c5a9ba27b6e25ddb33272ccd8f3083b4b0da00ab1"
+    },
+    {
+      "path": "recipes/香干芹菜炒肉.json",
+      "sha256": "c3d0be3ed750146d9ef6a3a03e69ab9eebd37c309beefad5ad77f3d09266efed"
+    },
+    {
+      "path": "recipes/香煎五花肉.json",
+      "sha256": "daa8fc85846e0363d8e107de77f803f4a47c13076586fcddaf277905bbb054be"
+    },
+    {
+      "path": "recipes/香煎翘嘴鱼.json",
+      "sha256": "47457933be6c7259d4f408058471345f45ae0a8fec32838d4f1b5e2d62a6e742"
+    },
+    {
+      "path": "recipes/香菇滑鸡.json",
+      "sha256": "9a86d2dc677f4184c54aaca133ce7ed01e6e8e1c2d1054fed8fbc99ca29d9437"
+    },
+    {
+      "path": "recipes/香辣鸡爪煲.json",
+      "sha256": "1e63ce73020173de4c47ef027ceb1ea804f322eef840e548cc48393226b03b2a"
+    },
+    {
+      "path": "recipes/魔芋蛋糕.json",
+      "sha256": "f8528ecdf290fd5a1e2a76ed47bde08f162deff197b6e2234606af6c5c0a936d"
+    },
+    {
+      "path": "recipes/鱼香肉丝.json",
+      "sha256": "6244ddcd490aa3684a8d7585f6442677898f63600673adc871e28b9de4386ed6"
+    },
+    {
+      "path": "recipes/鱼香茄子.json",
+      "sha256": "9fbdcf64d2d5e6891c12a425bf35bf7c27c94daf8f1e54027b0819a218aa1a46"
+    },
+    {
+      "path": "recipes/鲜肉烧卖.json",
+      "sha256": "729b27fc1c1de90ae599beb614ee73b7e83bf4ded3015cd1328c2be109a95abe"
+    },
+    {
+      "path": "recipes/鲣鱼海苔玉米饭.json",
+      "sha256": "03d33fdb33d616f89bc76a6879e108384bd7559617b7645b197978fcf87b1b94"
+    },
+    {
+      "path": "recipes/鲤鱼炖白菜.json",
+      "sha256": "12eff85c804dc0c8a0d137a17278ffc78513ef3763602aed7a35b792b2bcc16d"
+    },
+    {
+      "path": "recipes/鳊鱼炖豆腐.json",
+      "sha256": "0beca07cdadeb56a126857d71a5c7934b5afed2565654d32f4ab5d298a6e30c7"
+    },
+    {
+      "path": "recipes/鸡蛋三明治.json",
+      "sha256": "23bd01f4f30f11e8f171cd4a36087978cd28ada50718a3ce3a605543b65666bd"
+    },
+    {
+      "path": "recipes/鸡蛋火腿炒黄瓜.json",
+      "sha256": "062bdfb5501285814a309b07baec17168e0d1822a5b79b7c9c651962330f10c4"
+    },
+    {
+      "path": "recipes/鸡蛋羹.json",
+      "sha256": "4353b50a064f0b8a03c1c82676818757d3e5c9c42075161608cc3e52a1776a87"
+    },
+    {
+      "path": "recipes/鸡蛋花的做法.json",
+      "sha256": "0f42c029716b9e207266fb1a994204b3e92cbfc65e28b43eebbe2de2c74046d9"
+    },
+    {
+      "path": "recipes/鹰嘴豆炸饼.json",
+      "sha256": "d9a8d79160de547a851fcb45b9c0c9d06e7d18062ca30c182c82de65639bb4c4"
+    },
+    {
+      "path": "recipes/麻婆豆腐.json",
+      "sha256": "7575604c4b05cfbc756693c3b7bd44818fdafe53f0534e2986a0807d0caa9605"
+    },
+    {
+      "path": "recipes/麻油拌面.json",
+      "sha256": "bdc4ac54dec83a9e32768f01cedcf795e37625a39ded20784706d26991f055fc"
+    },
+    {
+      "path": "recipes/麻辣减脂荞麦面.json",
+      "sha256": "c180ed430f20bf5b5172a4538de1a0114deb779a1671cadf74f97e9db0ad8d14"
+    },
+    {
+      "path": "recipes/黄油煎虾.json",
+      "sha256": "328ac1e7cb988de89477af52feb67fbff7c229ef3847514129c1b8bd22b990f5"
+    },
+    {
+      "path": "recipes/黄油鸡.json",
+      "sha256": "39fde5cd885793e6d29841e6036d90d1f3137849cb9847d7a6191c7944505f69"
+    },
+    {
+      "path": "recipes/黄焖鸡.json",
+      "sha256": "cac87f0054d6243fd38e7365851e73d5d05de7db714ed91df4060a03246bc237"
+    },
+    {
+      "path": "recipes/黄瓜炒肉.json",
+      "sha256": "7f6726ab4af9941024bc49dcff15025f8716dc07e3ccf5c0a3f3e5677dddb6c4"
+    },
+    {
+      "path": "recipes/黄瓜皮蛋汤.json",
+      "sha256": "1285f444c61c2743a371cf81140cff0a6db65aa5f314e17c6f962a017eee756f"
+    },
+    {
+      "path": "recipes/黑椒牛柳.json",
+      "sha256": "4e575516b9ac4964f3945790f6708770dddef0b6694b97c69effde1da932acee"
+    },
+    {
+      "path": "recipes/黔式腊肠娃娃菜.json",
+      "sha256": "1636fe5f77889870b90a5d8324796f535a6052b0225be0f6f54daae66ea2bd5d"
+    }
+  ]
+}

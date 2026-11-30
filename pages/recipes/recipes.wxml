@@ -1,0 +1,6 @@
+<view class="page-shell">
+  <view class="surface route-message">
+    <text>{{redirectError ? '暂时无法打开页面' : '正在打开' + destination + '…'}}</text>
+    <button wx:if="{{redirectError}}" class="cloud-button" bindtap="onRetry">重新打开{{destination}}</button>
+  </view>
+</view>

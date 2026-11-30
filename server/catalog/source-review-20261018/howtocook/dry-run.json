@@ -1,0 +1,1672 @@
+{
+  "mode": "dry-run",
+  "databasePath": "D:\\Documents\\New project 2-微信小程序-今天吃食\\server\\data\\recipes.db",
+  "existingCount": 355,
+  "existingEnabledCount": 326,
+  "wouldAdd": 97,
+  "skipped": [
+    {
+      "name": "咖喱炒蟹",
+      "existingId": 33,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "响油鳝丝",
+      "existingId": 34,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "小龙虾",
+      "existingId": 35,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "干煎阿根廷红虾",
+      "existingId": 36,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "微波葱姜黑鳕鱼",
+      "existingId": 37,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "水煮鱼",
+      "existingId": 38,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "油焖大虾",
+      "existingId": 39,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "烤鱼",
+      "existingId": 40,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "清蒸生蚝",
+      "existingId": 41,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "existingId": 9,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "白灼虾",
+      "existingId": 42,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "糖醋鲤鱼",
+      "existingId": 43,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "红烧鱼",
+      "existingId": 44,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "红烧鱼头",
+      "existingId": 45,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "红烧鲤鱼",
+      "existingId": 46,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "肉蟹煲",
+      "existingId": 47,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "芥末黄油罗氏虾",
+      "existingId": 48,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "葱油桂鱼",
+      "existingId": 49,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "葱烧海参",
+      "existingId": 50,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒜蓉虾",
+      "existingId": 51,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蛏抱蛋",
+      "existingId": 52,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酱炖蟹",
+      "existingId": 53,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "阳朔啤酒鱼",
+      "existingId": 54,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "香煎翘嘴鱼",
+      "existingId": 55,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "鲤鱼炖白菜",
+      "existingId": 56,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "鳊鱼炖豆腐",
+      "existingId": 57,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "太阳蛋（可控火候微波炉）",
+      "existingId": 58,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "太阳蛋（不可控火候微波炉）",
+      "existingId": 59,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "完美水煮蛋",
+      "existingId": 60,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "微波炉荷包蛋",
+      "existingId": 61,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "微波炉蒸蛋",
+      "existingId": 62,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "桂圆红枣粥",
+      "existingId": 63,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "水煮玉米",
+      "existingId": 64,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "溏心蛋",
+      "existingId": 65,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "燕麦鸡蛋饼",
+      "existingId": 66,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "牛奶燕麦（常规燕麦版）",
+      "existingId": 67,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "牛奶燕麦（快煮燕麦版）",
+      "existingId": 68,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "茶叶蛋",
+      "existingId": 69,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒸水蛋",
+      "existingId": 70,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒸花卷",
+      "existingId": 71,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蛋煎糍粑",
+      "existingId": 72,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "反沙芋头",
+      "existingId": 73,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炸鲜奶",
+      "existingId": 74,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "雪花酥",
+      "existingId": 75,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "龟苓膏",
+      "existingId": 76,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "冬瓜茶",
+      "existingId": 77,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "冰粉",
+      "existingId": 78,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "奶茶",
+      "existingId": 79,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "杨枝甘露",
+      "existingId": 80,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "柠檬水",
+      "existingId": 81,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "耙耙柑茶",
+      "existingId": 82,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酒酿醪糟",
+      "existingId": 83,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酸梅汤",
+      "existingId": 84,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "乡村啤酒鸭",
+      "existingId": 85,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "农家一碗香",
+      "existingId": 86,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "冬瓜桑拿鸡",
+      "existingId": 87,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "冬瓜酿肉",
+      "existingId": 88,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "冷吃兔",
+      "existingId": 89,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉拌鸡丝",
+      "existingId": 90,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "卤菜",
+      "existingId": 91,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "口水鸡",
+      "existingId": 92,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "可乐鸡翅",
+      "existingId": 93,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "台式卤肉饭",
+      "existingId": 94,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "咕噜肉",
+      "existingId": 95,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "咖喱肥牛",
+      "existingId": 96,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "商芝肉",
+      "existingId": 97,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "啤酒鸭",
+      "existingId": 98,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "回锅肉（常规版）",
+      "existingId": 99,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "回锅肉（简易版）",
+      "existingId": 100,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "土豆炖排骨",
+      "existingId": 101,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "姜炒鸡",
+      "existingId": 102,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "姜葱捞鸡",
+      "existingId": 103,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "孜然牛肉",
+      "existingId": 104,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "宫保鸡丁（简易版）",
+      "existingId": 105,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "宫保鸡丁（进阶版）",
+      "existingId": 106,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "小炒肉",
+      "existingId": 107,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "小炒鸡肝",
+      "existingId": 108,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "小炒黄牛肉",
+      "existingId": 23,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "小米辣炒肉",
+      "existingId": 109,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "小酥肉",
+      "existingId": 110,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "尖叫牛蛙",
+      "existingId": 111,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "尖椒炒牛肉",
+      "existingId": 112,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "山西过油肉",
+      "existingId": 113,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "带把肘子",
+      "existingId": 114,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "干煸仔鸡",
+      "existingId": 115,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "广式萝卜牛腩",
+      "existingId": 116,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "徽派红烧肉",
+      "existingId": 117,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "新疆大盘鸡",
+      "existingId": 118,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "无骨鸡爪",
+      "existingId": 119,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "杀猪菜",
+      "existingId": 120,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "枝竹羊腩煲",
+      "existingId": 121,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "柱候牛腩",
+      "existingId": 122,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "梅菜扣肉",
+      "existingId": 123,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "椒盐排条",
+      "existingId": 124,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "水煮牛肉",
+      "existingId": 125,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "水煮肉片",
+      "existingId": 126,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "洋葱炒猪肉",
+      "existingId": 127,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "淄博烧烤",
+      "existingId": 128,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "清蒸鳜鱼",
+      "existingId": 129,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "湖南家常红烧肉",
+      "existingId": 130,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "湘祁米夫鸭",
+      "existingId": 131,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "澳门湿版免治牛肉饭",
+      "existingId": 132,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "烤鸡翅",
+      "existingId": 133,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "猪皮冻",
+      "existingId": 134,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "猪肉烩酸菜",
+      "existingId": 135,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "甜辣烤全翅",
+      "existingId": 136,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "田螺酿",
+      "existingId": 137,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "瘦肉土豆片",
+      "existingId": 138,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "白菜猪肉炖粉条",
+      "existingId": 139,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "空气炸锅脆皮现腌炸鸡",
+      "existingId": 140,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "粉蒸肉",
+      "existingId": 141,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "糖醋排骨",
+      "existingId": 142,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "糖醋里脊",
+      "existingId": 6,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "红烧猪蹄",
+      "existingId": 143,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "南派红烧肉",
+      "existingId": 144,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "简易红烧肉",
+      "existingId": 145,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "红烧鸡翅",
+      "existingId": 146,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "羊排焖面",
+      "existingId": 147,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "老妈蹄花",
+      "existingId": 148,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "老式锅包肉",
+      "existingId": 149,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "肉饼炖蛋",
+      "existingId": 150,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "腐乳肉",
+      "existingId": 151,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "芥末罗氏虾",
+      "existingId": 152,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "茭白炒肉",
+      "existingId": 153,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "荔枝肉",
+      "existingId": 16,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "荷兰豆炒腊肠",
+      "existingId": 154,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "萝卜炖羊排",
+      "existingId": 155,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "葱烧鸡腿",
+      "existingId": 156,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒜苔炒肉末",
+      "existingId": 157,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蚂蚁上树",
+      "existingId": 158,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "血浆鸭",
+      "existingId": 159,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "西红柿土豆炖牛肉",
+      "existingId": 160,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "西红柿牛腩",
+      "existingId": 161,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "豆豉鲮鱼油麦菜",
+      "existingId": 162,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "豉汁排骨",
+      "existingId": 163,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "豉汁蒸白鱔",
+      "existingId": 164,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "贵州辣子鸡",
+      "existingId": 165,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "辣椒炒肉",
+      "existingId": 166,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酱排骨",
+      "existingId": 167,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酱牛肉",
+      "existingId": 168,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "醉排骨",
+      "existingId": 169,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "青椒土豆炒肉",
+      "existingId": 170,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "青椒酿",
+      "existingId": 171,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "香干肉丝",
+      "existingId": 172,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "香干芹菜炒肉",
+      "existingId": 173,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "香煎五花肉",
+      "existingId": 174,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "香菇滑鸡",
+      "existingId": 175,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "香辣鸡爪煲",
+      "existingId": 176,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "鱼香肉丝",
+      "existingId": 3,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "鱼香茄子",
+      "existingId": 177,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "麻婆豆腐",
+      "existingId": 2,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "麻辣香锅",
+      "existingId": 178,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "黄焖鸡",
+      "existingId": 179,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "黄瓜炒肉",
+      "existingId": 180,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "黑椒牛柳",
+      "existingId": 181,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "黔式腊肠娃娃菜",
+      "existingId": 182,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "勾芡香菇汤",
+      "existingId": 183,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "小米粥",
+      "existingId": 184,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "山药南瓜炖鸡汤",
+      "existingId": 185,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "排骨山药玉米汤",
+      "existingId": 186,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "排骨苦瓜汤",
+      "existingId": 187,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "昂刺鱼豆腐汤",
+      "existingId": 188,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "朱雀汤",
+      "existingId": 189,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "玉米排骨汤",
+      "existingId": 190,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "生汆丸子汤",
+      "existingId": 191,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "番茄牛肉蛋花汤",
+      "existingId": 192,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "皮蛋瘦肉粥",
+      "existingId": 193,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "米粥",
+      "existingId": 194,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "existingId": 32,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "罗宋汤",
+      "existingId": 195,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "羊肉汤",
+      "existingId": 196,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "腊八粥",
+      "existingId": 197,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "菌菇炖乳鸽",
+      "existingId": 198,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "西红柿鸡蛋汤",
+      "existingId": 199,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "金针菇汤",
+      "existingId": 200,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "银耳莲子粥",
+      "existingId": 201,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "陈皮排骨汤",
+      "existingId": 202,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "黄瓜皮蛋汤",
+      "existingId": 203,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "中式馅饼",
+      "existingId": 204,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉粉",
+      "existingId": 205,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "可乐炒饭",
+      "existingId": 206,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "咸肉菜饭",
+      "existingId": 207,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "微波炉腊肠煲仔饭",
+      "existingId": 208,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "手工水饺",
+      "existingId": 209,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "扬州炒饭",
+      "existingId": 13,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "汤面",
+      "existingId": 210,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "河南蒸面条",
+      "existingId": 211,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "滕州菜煎饼",
+      "existingId": 212,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒凉粉",
+      "existingId": 213,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒年糕",
+      "existingId": 214,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒河粉",
+      "existingId": 215,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒馍",
+      "existingId": 216,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炸酱面",
+      "existingId": 217,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "烙饼",
+      "existingId": 218,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "芝麻烧饼",
+      "existingId": 219,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "热干面",
+      "existingId": 220,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "猪油拌饭",
+      "existingId": 221,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "煮锅蒸米饭",
+      "existingId": 222,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "电饭煲蒸米饭",
+      "existingId": 223,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "老友猪肉粉",
+      "existingId": 224,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "老干妈拌面",
+      "existingId": 225,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "肉蛋盖饭",
+      "existingId": 226,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "茄子肉煎饼",
+      "existingId": 227,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "葱油拌面",
+      "existingId": 228,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒸卤面",
+      "existingId": 229,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蛋炒饭",
+      "existingId": 230,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "西红柿鸡蛋挂面",
+      "existingId": 231,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "豆角焖面",
+      "existingId": 232,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酱拌荞麦面",
+      "existingId": 233,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酸辣蕨根粉",
+      "existingId": 234,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "醪糟小汤圆",
+      "existingId": 235,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "陕西油泼面",
+      "existingId": 236,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "韭菜盒子",
+      "existingId": 237,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "鲜肉烧卖",
+      "existingId": 238,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "麻油拌面",
+      "existingId": 239,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "麻辣减脂荞麦面",
+      "existingId": 240,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "上汤娃娃菜",
+      "existingId": 241,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "乾隆白菜",
+      "existingId": 242,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉拌木耳",
+      "existingId": 243,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉拌油麦菜",
+      "existingId": 244,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉拌莴笋",
+      "existingId": 245,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉拌豆腐",
+      "existingId": 246,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉拌金针菇",
+      "existingId": 247,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "凉拌黄瓜",
+      "existingId": 248,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "包菜炒鸡蛋粉丝",
+      "existingId": 249,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "地三鲜",
+      "existingId": 27,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "家常日本豆腐",
+      "existingId": 250,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "小炒藕丁",
+      "existingId": 251,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "干锅花菜",
+      "existingId": 252,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "手撕包菜",
+      "existingId": 24,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "拔丝土豆",
+      "existingId": 253,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "松仁玉米",
+      "existingId": 254,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "椒盐玉米",
+      "existingId": 255,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "榄菜肉末四季豆",
+      "existingId": 256,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "水油焖蔬菜",
+      "existingId": 257,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "油醋爆蛋",
+      "existingId": 258,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "洋葱炒鸡蛋",
+      "existingId": 259,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "清炒花菜",
+      "existingId": 260,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "清蒸南瓜",
+      "existingId": 261,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒土豆和胡萝卜蒸菜",
+      "existingId": 262,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒滑蛋",
+      "existingId": 263,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒茄子",
+      "existingId": 264,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "炒青菜",
+      "existingId": 265,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "烤茄子",
+      "existingId": 266,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "白灼菜心",
+      "existingId": 11,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "皮蛋豆腐",
+      "existingId": 267,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "糖拌西红柿",
+      "existingId": 268,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "素炒豆角",
+      "existingId": 269,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "红烧冬瓜",
+      "existingId": 270,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "红烧茄子",
+      "existingId": 271,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "脆皮豆腐",
+      "existingId": 272,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "芹菜拌茶树菇",
+      "existingId": 273,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "茄子炖土豆",
+      "existingId": 274,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "莴笋叶煎饼",
+      "existingId": 275,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "菠菜炒鸡蛋",
+      "existingId": 276,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "葱煎豆腐",
+      "existingId": 277,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒜蓉炒芹菜",
+      "existingId": 278,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒜蓉空心菜",
+      "existingId": 279,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "existingId": 280,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "虎皮青椒",
+      "existingId": 281,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蚝油三鲜菇",
+      "existingId": 282,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蚝油生菜",
+      "existingId": 283,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "西红柿炒鸡蛋",
+      "existingId": 284,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "西红柿豆腐汤羹",
+      "existingId": 285,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "西葫芦炒鸡蛋",
+      "existingId": 286,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "话梅煮毛豆",
+      "existingId": 287,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "酸辣土豆丝",
+      "existingId": 30,
+      "enabled": false,
+      "reason": "existing-name"
+    },
+    {
+      "name": "金针菇日本豆腐煲",
+      "existingId": 288,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "金钱蛋",
+      "existingId": 289,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "陕北熬豆角",
+      "existingId": 290,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "雷椒皮蛋",
+      "existingId": 291,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "韭菜炒蛋",
+      "existingId": 292,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "鸡蛋火腿炒黄瓜",
+      "existingId": 293,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "微波炉鸡蛋羹",
+      "existingId": 294,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "蒸箱鸡蛋羹",
+      "existingId": 295,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "鸡蛋羹",
+      "existingId": 296,
+      "enabled": true,
+      "reason": "same-source-identity"
+    },
+    {
+      "name": "鸡蛋花",
+      "existingId": 297,
+      "enabled": true,
+      "reason": "same-source-identity"
+    }
+  ],
+  "backupPath": null
+}

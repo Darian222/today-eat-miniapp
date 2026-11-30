@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-10-18T06:24:22.846Z",
+  "repository": "https://github.com/Jumpy-pku/DiNeR",
+  "license": null,
+  "description": "Source code and data for DiNeR: a Large Realistic Dataset for Evaluating Compositional Generalization(EMNLP 2023 main conference paper)",
+  "defaultBranch": "main",
+  "revision": "b144feaa8969776c2525126e18644ad828161864",
+  "commitDate": "2024-06-07T05:57:42Z"
+}

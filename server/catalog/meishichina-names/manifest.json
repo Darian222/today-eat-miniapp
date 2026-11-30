@@ -1,0 +1,212 @@
+{
+  "source": "美食天下",
+  "startedAt": "2026-10-15T16:13:17+00:00",
+  "updatedAt": "2026-10-15T16:14:06+00:00",
+  "authorization": {
+    "basis": "用户确认已取得授权",
+    "scope": "recipe-name-only",
+    "allowedFields": [
+      "name",
+      "sourceUrl"
+    ],
+    "allowedUse": "展示菜谱名称及原文链接"
+  },
+  "policy": {
+    "recipeDetailRequests": 0,
+    "rawHtmlStored": false,
+    "requestMode": "ordinary-public-list-pages",
+    "minimumIntervalSeconds": 2,
+    "maximumRequests": 18,
+    "maximumNames": 500,
+    "deduplication": "菜名去除空白及大小写差异后、规范原文URL分别去重",
+    "cuisine": "不把列表品类当作菜系，不采集或推断菜系",
+    "uncollected": "描述、作者、食材、步骤、图片和营养值均不采集"
+  },
+  "requestCount": 18,
+  "recipeCount": 171,
+  "namesSha256": "b56d42617131cfba5eb5ddd3b5d5c1daa5c38c467335d241cf2362928a23646f",
+  "stopReason": "request-limit",
+  "requests": [
+    {
+      "url": "https://home.meishichina.com/recipe/recai/",
+      "requestedAt": "2026-10-15T16:13:17+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "47d4fcdac004c87a07832b6e1cabb1186defba507348c66ebf3ee6bd9d209df0",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:18+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/liangcai/",
+      "requestedAt": "2026-10-15T16:13:20+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "65686a520b9593e8485e97ed47a4b6d33aaaf633cf4d7dc31ef3b6b41083aa9f",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:20+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/tanggeng/",
+      "requestedAt": "2026-10-15T16:13:22+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "2b024293844814c73bb12196d6549a4b7e4b75d11d16650b97978bcc752972da",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:24+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/zhushi/",
+      "requestedAt": "2026-10-15T16:13:26+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "70e6abb998a3a2b7b463532a1cf3b14fe80aec092d46d4ed128006236232b0c2",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:27+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/recai/page/2/",
+      "requestedAt": "2026-10-15T16:13:29+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "caa6792384c1c396a1dd0d1bf6ceddefacc8e7375d0cc90fac222021fd80ba63",
+      "addedCount": 7,
+      "completedAt": "2026-10-15T16:13:29+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/liangcai/page/2/",
+      "requestedAt": "2026-10-15T16:13:31+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "bdee1044f40d17b015f17b48c069b56ab267300ec9f18f8f6e3014f837bfd950",
+      "addedCount": 8,
+      "completedAt": "2026-10-15T16:13:32+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/tanggeng/page/2/",
+      "requestedAt": "2026-10-15T16:13:34+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "322b89c2ca757187beefe716cab423502abe9992f423f48c971b6b907272fc09",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:36+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/zhushi/page/2/",
+      "requestedAt": "2026-10-15T16:13:38+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "57f4a87e424e712524c8d9fd961c63c1c6be3404fa264867fdfe26072b330c23",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:38+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/recai/page/3/",
+      "requestedAt": "2026-10-15T16:13:40+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "3c536a3f2078e2f3f5489a0e34140cecc46d9f9469739436495ee939441ef95d",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:41+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/liangcai/page/3/",
+      "requestedAt": "2026-10-15T16:13:43+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "4e0995a12a246933d2cab7e64df2a1b0ef1cdf86df68ea0a214bcdc24e6eaeb5",
+      "addedCount": 8,
+      "completedAt": "2026-10-15T16:13:43+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/tanggeng/page/3/",
+      "requestedAt": "2026-10-15T16:13:45+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "dc1879328d6087d61c256e6df48c3f6310d41a0bc6143fa71d28e3b1ff44e1f8",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:46+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/zhushi/page/3/",
+      "requestedAt": "2026-10-15T16:13:48+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "c756287486e7a19dc2667ac1b4c1c169fe5898e33a89d45ba820883ccff4f7aa",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:49+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/recai/page/4/",
+      "requestedAt": "2026-10-15T16:13:51+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "1a863a123f91d3782154584ca4e2109be0cba845fbaf5eddc57019648a98f912",
+      "addedCount": 9,
+      "completedAt": "2026-10-15T16:13:51+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/liangcai/page/4/",
+      "requestedAt": "2026-10-15T16:13:53+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "da1140042658e18f66f59dabd903abcdd8e4b8a271126a20ea47f990845ef094",
+      "addedCount": 9,
+      "completedAt": "2026-10-15T16:13:54+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/tanggeng/page/4/",
+      "requestedAt": "2026-10-15T16:13:56+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "19f75d29c88171cb7dae41b3c817fe5909bcad22bf56060d02b97ae78b71e6e0",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:57+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/zhushi/page/4/",
+      "requestedAt": "2026-10-15T16:13:59+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "d7a7954e5397b5ddad09a7d07b118722900232c7bb149a6a83956108f01f3ce8",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:13:59+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/recai/page/5/",
+      "requestedAt": "2026-10-15T16:14:01+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "524d0ac21719ea6265b1b535ec7beb6892fe9737fe09077017d800cbdaef38c3",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:14:03+00:00"
+    },
+    {
+      "url": "https://home.meishichina.com/recipe/liangcai/page/5/",
+      "requestedAt": "2026-10-15T16:14:05+00:00",
+      "attempt": 1,
+      "status": 200,
+      "count": 10,
+      "namesSha256": "8ec095c40247ec9cfe81049ae8be58198bdd491fcf62947334b9442aada94c56",
+      "addedCount": 10,
+      "completedAt": "2026-10-15T16:14:06+00:00"
+    }
+  ],
+  "failures": []
+}

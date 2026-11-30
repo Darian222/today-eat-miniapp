@@ -1,0 +1,14 @@
+{
+  "name": "chinese-recipe-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "check:model": "node --env-file-if-exists=.env scripts/check-model.js",
+    "verify:model": "node --env-file-if-exists=.env scripts/verify-model.js",
+    "test": "node --test test/*.test.js",
+    "evaluate": "node scripts/evaluate.js"
+  }
+}

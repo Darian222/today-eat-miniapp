@@ -1,0 +1,4 @@
+.webview-page { width: 100%; height: 100vh; }
+.webview-empty { padding: 80rpx 40rpx; display: flex; flex-direction: column; align-items: center; gap: 24rpx; color: #6B7762; font-size: 25rpx; text-align: center; line-height: 1.8; }
+.webview-symbol { font-size: 72rpx; }
+.webview-empty button { margin-top: 12rpx; padding: 14rpx 30rpx; border-radius: 16rpx; background: #344A3C; color: #FFFFFF; font-size: 24rpx; }

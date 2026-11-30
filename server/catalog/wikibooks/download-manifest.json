@@ -1,0 +1,31 @@
+{
+  "source": "Chinese Wikibooks cookbook",
+  "siteUrl": "https://zh.wikibooks.org",
+  "apiEndpoint": "https://zh.wikibooks.org/w/api.php",
+  "startedAt": "2026-10-15T15:37:51+00:00",
+  "completedAt": "2026-10-15T15:37:58+00:00",
+  "status": "complete",
+  "prefixes": [
+    "食谱/",
+    "食譜/"
+  ],
+  "prefixCandidateCounts": {
+    "食谱/": 191,
+    "食譜/": 119
+  },
+  "redirectsIncluded": false,
+  "uniqueCandidateCount": 310,
+  "downloadedPageCount": 310,
+  "failedCount": 0,
+  "requestCount": 4,
+  "rightsInfo": {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+    "text": "Creative Commons Attribution-Share Alike 4.0"
+  },
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "pageSelection": "All non-redirect main-namespace titles beginning with 食谱/ or 食譜/; source candidates include non-recipe, foreign-cuisine, and incomplete pages. No recipe import or publication is performed.",
+  "mediaIncluded": false,
+  "rawDataPath": "raw/pages.json",
+  "sourceDigestSha256": "229f3c7a02b68d1accde3574b65d77d2fff063a82eb5e782f5664bb799d11fbb"
+}

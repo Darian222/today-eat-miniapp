@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "retrievedAt": "2026-10-16T12:11:22.483Z",
+  "provider": "USDA FoodData Central",
+  "officialApiGuide": "https://fdc.nal.usda.gov/api-guide/",
+  "officialDataDocumentation": "https://fdc.nal.usda.gov/data-documentation/",
+  "officialDownloads": "https://fdc.nal.usda.gov/download-datasets/",
+  "license": "CC0 1.0",
+  "licenseEvidence": "https://fdc.nal.usda.gov/api-guide/",
+  "accessMethod": "官方API Guide明确支持DEMO_KEY作初步探索；仅使用官方示例公开凭据；日志和文件不保存查询凭据。",
+  "apiEndpoint": "https://api.nal.usda.gov/fdc/v1/foods",
+  "fdcIds": [
+    170457,
+    169655,
+    174158,
+    171077,
+    172217,
+    173468
+  ],
+  "rawFile": "raw/foods-sr-legacy.json",
+  "rawFileSha256": "f7556ff253a86b0f91723d32cd8dc47164eadff358db58c214c0b76ee07dc6e7",
+  "nutrientBasis": "All six nutrients are explicitly present per 100 g of edible portion in the source records, including source-provided zero values. Missing values are never synthesized.",
+  "rejectedMatches": [
+    {
+      "recipeId": 184,
+      "referenceId": 169702,
+      "reason": "Millet, raw is Panicum miliaceum L., not a verified match for Chinese foxtail millet (Setaria italica)."
+    }
+  ]
+}

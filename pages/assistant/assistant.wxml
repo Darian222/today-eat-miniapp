@@ -1,0 +1,36 @@
+<view class="page-shell assistant-page">
+  <view class="ui-topline"><text class="ui-kicker">今天吃食 / 饮食助手</text><button class="ui-round-button" aria-label="设置长期口味偏好" bindtap="onProfile">⌘</button></view>
+  <view class="assistant-hero"><view class="assistant-spark">✦</view><view><text class="cloud-title">{{recipeName ? '厨房里的小疑问。' : '这一餐，听你的。'}}</text><text class="cloud-copy">{{recipeName ? '正在讨论：' + recipeName : '告诉我口味与食材，一起找下一餐的灵感。'}}</text></view></view>
+  <view wx:if="{{!recipeName}}" class="assistant-stages"><view class="active"><text>01</text><text>说出需求</text></view><text>→</text><view class="{{analysis ? 'active' : ''}}"><text>02</text><text>确认条件</text></view><text>→</text><view class="{{answer ? 'active' : ''}}"><text>03</text><text>算法推荐</text></view></view>
+  <view class="surface cloud-card prompt-card">
+    <view class="prompt-heading"><text>你希望这一餐是什么样？</text><text>{{message.length}} / 500</text></view>
+    <textarea class="cloud-input prompt" value="{{message}}" bindinput="onInput" disabled="{{busy}}" maxlength="500" placeholder="比如：两个人，不能吃辣，有番茄和鸡蛋…" />
+    <view wx:if="{{!recipeName}}" class="assistant-examples"><text class="example-label">试着这样说</text><button wx:for="{{examples}}" wx:key="*this" data-text="{{item}}" disabled="{{busy}}" bindtap="onExample">{{item}} <text>↗</text></button></view>
+    <button wx:if="{{!recipeName}}" class="cloud-button" bindtap="onAnalyze" loading="{{busy}}" disabled="{{busy || !message}}">{{analysis ? '重新识别需求' : '先识别这一餐的需求'}}</button>
+    <button wx:else class="cloud-button" bindtap="onSubmit" loading="{{busy}}" disabled="{{busy || !message}}">问问做法</button>
+    <text class="prompt-note">{{recipeName ? '做法以当前菜谱为准，不编造营养数值。' : '先识别，再由你确认。长期忌口会继续执行。'}}</text>
+  </view>
+  <view wx:if="{{error}}" class="cloud-error">{{error}}</view>
+  <view wx:if="{{analysis}}" class="surface cloud-card">
+    <view class="intent-heading"><text class="ui-number">02 / 确认这一餐</text><view class="cloud-badge">{{analysis.modeLabel}}</view></view><text class="ui-section-title">这些条件，听你的</text><text class="cloud-hint">识别结果可以修改，确认后才进行推荐。</text>
+    <view class="intent-grid"><view><text>用餐人数</text><input class="cloud-input" type="number" value="{{draft.people}}" data-field="people" bindinput="onDraftInput" disabled="{{busy}}" /></view><view><text>最多用时 / 分钟</text><input class="cloud-input" type="number" value="{{draft.maxTime}}" placeholder="不限" data-field="maxTime" bindinput="onDraftInput" disabled="{{busy}}" /></view></view>
+    <view class="cloud-chips"><picker range="{{spicyOptions}}" value="{{draft.maxSpicy}}" bindchange="onDraftSpicy" disabled="{{busy}}"><view class="cloud-chip">{{spicyOptions[draft.maxSpicy]}} ▾</view></picker><picker range="{{cuisines}}" value="{{cuisineIndex}}" bindchange="onDraftCuisine" disabled="{{busy}}"><view class="cloud-chip">{{cuisines[cuisineIndex]}} ▾</view></picker><picker range="{{diets}}" value="{{dietIndex}}" bindchange="onDraftDiet" disabled="{{busy}}"><view class="cloud-chip">{{diets[dietIndex]}} ▾</view></picker></view>
+    <text wx:if="{{draft.minSpicy > 0}}" class="cloud-hint">已把「{{spicyOptions[draft.minSpicy]}}」当作辣度目标：优先只推该辣度及以上；库里没有时会明确告诉你放宽到了哪一档。</text>
+    <text class="cloud-label">想用的食材（逗号或顿号分隔）</text><input class="cloud-input" value="{{draft.ingredientsText}}" data-field="ingredientsText" bindinput="onDraftInput" disabled="{{busy}}" />
+    <text class="cloud-label">这次不吃的食材</text><input class="cloud-input" value="{{draft.excludeIngredientsText}}" data-field="excludeIngredientsText" bindinput="onDraftInput" disabled="{{busy}}" />
+    <text class="cloud-hint">本次条件可主动修改；长期保存的忌口和更严格的饮食偏好仍会执行。食材匹配不是“仅需这些食材”，请核对菜谱。</text>
+    <button class="cloud-button confirm-intent" bindtap="onSubmit" loading="{{busy}}" disabled="{{busy}}">确认条件，寻找合口味的菜谱 →</button>
+  </view>
+  <view wx:if="{{answer}}" class="surface cloud-card assistant-answer"><view class="answer-heading"><text class="answer-symbol">✦</text><view class="cloud-badge">{{modeLabel}}</view></view><text class="answer">{{answer}}</text><view wx:if="{{demoData}}" class="cloud-hint">推荐包含模拟用户行为，仅供演示。</view></view>
+  <view wx:if="{{answer && algorithmText}}" class="intent-pipeline"><text>01 理解需求：{{analysis.modeLabel}}</text><text>02 算法排序：{{algorithmText}}</text><text>03 提供做法：以菜谱库为准，大模型只辅助解释</text></view>
+  <view wx:if="{{answer && recommendation}}" class="surface cloud-card">
+    <text class="ui-section-title">这一餐为什么这样推荐</text>
+    <text class="cloud-hint">{{recommendation.cfReady ? '已启用协同过滤，结合相似用户偏好排序。' : '协同过滤条件尚不足，本次采用冷启动推荐或随机探索。'}}</text>
+    <text class="cloud-hint">已记录 {{recommendation.behaviorRecipeCount}} 道菜的行为 · {{recommendation.neighborCount}} 位相似用户 · {{recommendation.totalCandidates}} 道符合条件的菜谱</text>
+    <view class="cloud-chips"><text wx:for="{{weightRows}}" wx:key="key" class="cloud-chip">{{item.label}} {{item.percent}}%</text></view>
+    <text class="cloud-hint">{{recommendation.notice}}。权重用于排序，不代表喜欢概率；收藏和评价可帮助后续推荐。</text>
+  </view>
+  <view wx:for="{{items}}" wx:key="id" class="surface cloud-card cloud-recipe assistant-recipe" data-id="{{item.id}}" data-people="{{item.suggestedPeople}}" bindtap="onDetail"><view class="assistant-dish"><view class="ui-plate">{{item.emoji}}</view></view><view class="cloud-info"><text class="cloud-name">{{item.name}}</text><text class="cloud-meta">{{item.cuisine}} · {{item.cookingTime}}分钟</text><text class="cloud-reason">算法依据：{{item.reason}}</text><text wx:if="{{item.aiReason}}" class="cloud-reason">AI 解释：{{item.aiReason}}</text></view><text class="recipe-arrow">↗</text></view>
+  <view class="cloud-link" bindtap="onHistory">查看最近的问答记录</view>
+  <view wx:for="{{messages}}" wx:key="id" class="surface cloud-card message-card {{item.role === 'user' ? 'my-message' : ''}}"><view class="cloud-badge">{{item.role === 'user' ? '我的问题' : '助手回复'}}</view><text class="answer">{{item.content}}</text></view>
+</view>

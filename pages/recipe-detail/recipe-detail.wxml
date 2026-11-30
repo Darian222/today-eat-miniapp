@@ -1,0 +1,35 @@
+<view class="page-shell detail-page">
+  <view wx:if="{{loading}}" class="cloud-empty"><view class="ui-empty-symbol">🍲</view>正在打开这份厨房灵感…</view>
+  <view wx:if="{{error}}" class="cloud-error">{{error}}<button wx:if="{{!contextChanged}}" size="mini" bindtap="onRetry">重新打开</button></view>
+  <block wx:if="{{recipe && !loading && !error}}">
+    <view wx:if="{{offlineCopy}}" class="detail-source-notice">当前展示离线菜谱副本。联网同步后可确认最新上架状态并提交反馈。<button size="mini" bindtap="onRetry">重试连接</button></view>
+    <view class="detail-cover"><text class="cover-cuisine">{{recipe.cuisine}} / 中华菜谱</text><button class="cover-favorite {{state.favorite ? 'active' : ''}}" aria-label="{{state.favorite ? '取消收藏菜谱' : '收藏菜谱'}}" disabled="{{busy || offlineCopy}}" bindtap="onFavorite">{{state.favorite ? '♥' : '♡'}}</button><view class="detail-orbit"></view><view class="ui-plate">{{recipe.emoji}}</view><text class="detail-cover-caption">把喜欢的味道，带回自己的厨房。</text></view>
+    <text class="cloud-hint">{{recipe.cuisineGroup || "中华菜谱"}}{{(recipe.metadataFlags && recipe.metadataFlags.browseOnly) ? " · 辅助配方，不参与推荐" : ""}}</text><view class="detail-heading"><text class="cloud-title">{{recipe.name}}</text><text class="cloud-copy">{{recipe.description}}</text><view class="detail-facts"><view><text>{{(recipe.metadataFlags && recipe.metadataFlags.cookingTimeUnknown) ? "待核对" : recipe.cookingTime}} <text wx:if="{{!(recipe.metadataFlags && recipe.metadataFlags.cookingTimeUnknown)}}" class="fact-unit">分钟</text></text><text>预计用时</text></view><view><text>{{recipe.difficulty}}</text><text>制作难度</text></view><view><text>{{recipe.dietType}}</text><text>{{spicyLabels[recipe.spicyLevel]}}</text></view></view></view>
+    <view class="detail-actions"><button disabled="{{offlineCopy}}" bindtap="onAsk"><text>✦</text> 问问这道菜的做法 ↗</button><button class="quiet" disabled="{{busy || offlineCopy}}" bindtap="onDislike">{{state.dislike ? '恢复推荐' : '暂不推荐'}}</button></view>
+    <view wx:if="{{recipe.metadataFlags && (recipe.metadataFlags.servingsEstimated || recipe.metadataFlags.cookingTimeEstimated || recipe.metadataFlags.cuisineInferred)}}" class="detail-source-notice">{{recipe.metadataFlags.servingsEstimated ? '原文人数未明确，暂不计算食材倍数。' : ''}}{{recipe.metadataFlags.cookingTimeEstimated ? '用时为导入估计，包含腌制或炖煮的菜请以步骤为准。' : ''}}{{recipe.metadataFlags.cuisineInferred ? '菜系为整理分类。' : ''}}营养未提供时不参与减脂筛选。</view>
+    <view wx:if="{{recipe.preparations && recipe.preparations.length}}" class="surface cloud-card"><text class="ui-section-title">备料说明</text><text wx:for="{{recipe.preparations}}" wx:key="*this" class="detail-paragraph">{{item}}</text></view>
+
+    <view class="surface cloud-card ingredient-card"><view class="ui-section ingredient-heading"><view><text class="ui-number">01 / 准备这一餐</text><text class="ui-section-title">食材清单</text></view><text class="serving-badge">{{(recipe.metadataFlags && (recipe.metadataFlags.servingsUnknown || recipe.metadataFlags.servingsEstimated)) ? "原文人数待核对" : "基准 " + recipe.servings + " 人份"}}</text></view><text wx:if="{{!(recipe.metadataFlags && (recipe.metadataFlags.servingsUnknown || recipe.metadataFlags.servingsEstimated))}}" class="cloud-hint">本次{{people}}人用餐，主食材按约{{portionScale}}倍准备，调味品酌量调整；制作时间会随份量变化。</text><text wx:else class="cloud-hint">原文人数未明确，暂不计算食材倍数，请按实际用餐情况核对原文用量。</text><view class="ingredient {{checkedIngredients[index] ? 'checked' : ''}}" wx:for="{{recipe.ingredients}}" wx:key="*this" data-index="{{index}}" bindtap="onIngredientTap"><text class="ingredient-check">{{checkedIngredients[index] ? '✓' : ''}}</text><text>{{item}}</text></view><text class="ingredient-tip">轻点勾选已准备的食材，仅在本页标记。</text><view class="allergen-note" wx:if="{{recipe.allergens.length}}"><text>! 已标注过敏原</text><text wx:for="{{recipe.allergens}}" wx:key="*this">{{item}} </text><text>请同时核对实际食材与调味品包装。</text></view></view>
+
+    <view class="surface cloud-card cooking-card"><text class="ui-number">02 / 开始下厨</text><text class="ui-section-title">慢慢做，好好吃</text><view class="step" wx:for="{{recipe.steps}}" wx:key="*this"><view class="step-line"><text class="step-number">{{index + 1}}</text></view><text class="step-body">{{item}}</text></view></view>
+    <view wx:if="{{recipe.videoLinks && recipe.videoLinks.length}}" class="surface cloud-card video-card">
+      <text class="ui-number">02+ / 跟着视频做</text>
+      <text class="ui-section-title">教程参考</text>
+      <view wx:for="{{recipe.videoLinks}}" wx:key="url" class="video-item">
+        <view class="video-main">
+          <text class="video-title">{{item.title}}</text>
+          <text class="video-meta">{{item.platform || '抖音'}}<text wx:if="{{item.likeCount !== undefined}}"> · 点赞 {{item.likeCount}}</text><text wx:if="{{item.publishedAt}}"> · {{item.publishedAt}}</text></text>
+        </view>
+        <view class="video-actions">
+          <button size="mini" bindtap="onOpenVideo" data-url="{{item.url}}">观看视频</button>
+          <button size="mini" class="quiet" bindtap="onCopyVideo" data-url="{{item.url}}">复制链接</button>
+        </view>
+      </view>
+      <text class="video-tip">视频由对应平台创作者发布，本站仅提供公开链接；做法、用量与过敏原以菜谱步骤和实际食材为准。</text>
+    </view>
+    <view wx:if="{{recipe.notes && recipe.notes.length}}" class="surface cloud-card"><text class="ui-section-title">注意事项与补充</text><text wx:for="{{recipe.notes}}" wx:key="*this" class="detail-paragraph">{{item}}</text></view>
+    <view class="surface cloud-card feedback-card"><text class="ui-number">03 / 记住你的偏爱</text><text class="ui-section-title">这道菜，合你的口味吗？</text><text class="cloud-hint">1星不喜欢，5星很喜欢。你的反馈会参与后续推荐。</text><view class="rating"><button wx:for="{{stars}}" wx:key="*this" data-value="{{item}}" class="{{state.rating >= item ? 'active' : ''}}" aria-label="评{{item}}星" disabled="{{busy || offlineCopy}}" bindtap="onRate">{{state.rating >= item ? '★' : '☆'}}</button></view><text class="rating-state">{{state.rating ? '已记录你的 ' + state.rating + ' 星评价' : '轻点星星，告诉我们你的感受'}}</text></view>
+    <view class="cloud-hint recipe-source">来源：{{recipe.source}}。{{recipe.sourceLicense ? '来源许可：' + recipe.sourceLicense + '。' : ''}}食材与过敏原以实际使用为准。<text wx:if="{{recipe.sourceChanges}}" class="detail-source-changes">改编说明：{{recipe.sourceChanges}}</text><button wx:if="{{recipe.sourceUrl}}" class="detail-source-button" bindtap="onCopySource">复制原文链接</button><button wx:if="{{recipe.sourceLicenseUrl}}" class="detail-source-button" bindtap="onCopySourceLicense">复制许可链接</button><button wx:if="{{recipe.sourceHistoryUrl}}" class="detail-source-button" bindtap="onCopySourceHistory">复制贡献者历史链接</button><button wx:if="{{recipe.sourceText}}" class="detail-source-button" bindtap="onToggleOriginal">{{showOriginal ? '收起来源原文' : '查看来源原文'}}</button><text wx:if="{{showOriginal && recipe.sourceText}}" class="detail-original">{{recipe.sourceText}}</text></view>
+    <view class="cook-dock"><view><text class="dock-title">{{justCooked ? '又多了一份厨房记忆' : '这一餐，值得记下来'}}</text><text class="dock-copy">{{cookSaveError || (justCooked ? '可到记录页补实际金额' : '制作后再点，不会自动记录')}}</text></view><button loading="{{busy}}" disabled="{{busy || justCooked || (offlineCopy && !cookSavePending)}}" bindtap="onCook">{{justCooked ? '已记录 ✓' : cookSavePending ? '重试保存' : '我做过了'}}</button></view>
+  </block>
+</view>

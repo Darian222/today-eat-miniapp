@@ -1,0 +1,64 @@
+<view class="page-shell catalog-menu-page">
+  <view class="page-heading">
+    <text class="section-eyebrow">今天吃食 · 菜谱</text>
+    <text class="page-title">好好吃饭，从这里选</text>
+    <text class="page-subtitle">查看食材用量与完整做法，首页三个推荐也从这里选菜。</text>
+  </view>
+  <view class="surface catalog-status">
+    <view class="status-heading">
+      <view class="status-copy">
+        <text class="source-label">{{sourceLabel}}</text>
+        <text class="catalog-count">{{connected ? totalCount + ' 道已上架菜谱' : '等待同步菜谱'}}</text>
+      </view>
+      <button class="sync-button" bindtap="onRefresh" loading="{{loading}}" disabled="{{loading}}">{{loading ? '同步中' : loggedIn ? '同步菜谱' : '微信登录'}}</button>
+    </view>
+    <text class="status-notice">{{notice}}</text>
+    <text class="sync-error" wx:if="{{error}}">{{error}}</text>
+    <button class="settings-link" wx:if="{{!loggedIn}}" bindtap="onLogin">微信登录后同步菜谱 ›</button>
+  </view>
+  <view wx:if="{{totalCount > 0}}">
+    <view class="search-box">
+      <text class="search-symbol">⌕</text>
+      <input class="search-input" placeholder="搜索菜名、食材或菜系" value="{{searchText}}" bindinput="onSearchInput" confirm-type="search" maxlength="100" />
+    </view>
+    <scroll-view class="menu-tabs" scroll-x enhanced show-scrollbar="{{false}}">
+      <button wx:for="{{cuisineGroups}}" wx:key="*this" class="menu-tab {{activeCuisineGroup === item ? 'active' : ''}}" data-value="{{item}}" bindtap="onCuisineGroupTap">{{item}}</button>
+    </scroll-view>
+    <scroll-view class="menu-tabs" scroll-x enhanced show-scrollbar="{{false}}">
+      <button wx:for="{{menuTabs}}" wx:key="*this" class="menu-tab {{activeTab === item ? 'active' : ''}}" data-value="{{item}}" bindtap="onTabTap">{{item}}</button>
+    </scroll-view>
+    <view class="result-heading"><text>{{searchText || activeTab !== '全部' || activeCuisineGroup !== '全部' ? '找到 ' + matchedCount + ' 道菜谱' : '全部 ' + totalCount + ' 道菜谱'}}</text><text>点开查看做法</text></view>
+    <button wx:for="{{items}}" wx:key="recipeId" class="surface food-item" data-id="{{item.recipeId}}" bindtap="onDetail">
+      <view class="food-top">
+        <text class="food-symbol">{{item.emoji}}</text>
+        <view class="food-copy"><text class="food-name">{{item.name}}</text><text class="food-category">{{item.cuisineGroup}} · {{item.cuisine === '待确认' ? item.mealRole : item.cuisine + ' · ' + item.mealRole}}</text></view>
+        <text class="detail-arrow">›</text>
+      </view>
+      <text class="food-description">{{item.description}}</text>
+      <text class="food-ingredients" wx:if="{{item.ingredientSummary}}">{{item.ingredientSummary}}</text>
+      <view class="food-tags"><text>{{item.timeLabel}}</text><text>{{item.nutritionLabel}}</text></view>
+      <text wx:if="{{item.browseOnly}}" class="food-ingredients">辅助配方，仅供浏览与制作参考</text>
+    </button>
+    <view class="surface empty-state" wx:if="{{!matchedCount}}">
+      <text class="empty-title">没有找到对应菜谱</text>
+      <text class="empty-desc">试试其他菜名或食材，也可以切换分类。</text>
+      <button class="button-quiet empty-action" bindtap="onClearSearch">查看全部菜谱</button>
+    </view>
+    <view class="pagination" wx:if="{{pageCount > 1}}">
+      <button class="page-button" bindtap="onPreviousPage" disabled="{{!hasPrevious}}">上一页</button>
+      <text class="page-label">{{page}} / {{pageCount}}</text>
+      <button class="page-button" bindtap="onNextPage" disabled="{{!hasNext}}">下一页</button>
+    </view>
+  </view>
+  <view class="surface empty-state" wx:if="{{!totalCount}}">
+    <text class="empty-symbol">食</text>
+    <text class="empty-title">{{connected ? '暂时没有已上架菜谱' : '把中华菜谱带到手边'}}</text>
+    <text class="empty-desc">{{connected ? '管理员上架菜谱后，同步即可查看。' : '微信登录后可同步完整做法。同步过的菜谱也能离线查看。'}}</text>
+    <button class="button-primary empty-action" bindtap="onConnect" loading="{{loading}}" disabled="{{loading}}">{{loggedIn ? '重新同步' : '微信登录'}}</button>
+  </view>
+  <text class="management-note">菜谱内容和上架状态由管理后台维护。</text>
+  <view class="surface legacy-card" wx:if="{{hasLegacyData}}">
+    <view class="legacy-copy"><text class="legacy-title">旧版数据备份</text><text class="legacy-description">本机保留 {{customCount}} 项自定义、{{overrideCount}} 项修改和 {{excludedCount}} 项隐藏记录，可复制备份。</text></view>
+    <button class="backup-button" bindtap="onExportLegacy">复制备份</button>
+  </view>
+</view>

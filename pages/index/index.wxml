@@ -1,0 +1,314 @@
+<view class="page-shell recommend-page">
+  <view class="page-heading">
+    <text class="page-title">今天吃点什么？</text>
+    <text class="page-subtitle">选一种方式，安排好这一餐。</text>
+  </view>
+  <view class="recommendation-modes" role="group" aria-label="选择推荐方式">
+    <button wx:for="{{recommendationModes}}" wx:key="key" class="mode-button {{filters.mode === item.key ? 'active' : ''}}" data-value="{{item.key}}" bindtap="onModeTap" aria-pressed="{{filters.mode === item.key}}">{{item.label}}</button>
+  </view>
+  <view class="surface decision-card {{decisionStage === 'result' ? 'has-result' : ''}} {{decisionStage === 'idle' ? 'is-idle' : ''}}">
+    <view wx:if="{{decisionStage === 'idle'}}" class="decision-idle">
+      <text class="decision-kicker">{{selectedMode.label}}</text>
+      <text class="decision-title">{{decisionView.title}}</text>
+      <text class="decision-copy">{{decisionView.description}}</text>
+      <button class="button-primary decision-start" loading="{{decisionView.busy}}" disabled="{{decisionView.busy}}" bindtap="onPrimaryAction">{{decisionView.actionLabel}}</button>
+    </view>
+
+    <view wx:elif="{{decisionStage === 'loading'}}" class="decision-motion">
+      <text class="motion-caption">正在为你选餐</text><text class="motion-hint">结合当前条件、账号偏好与反馈</text>
+      <view class="cancel-decision" bindtap="onCancelDecision">取消推荐</view>
+    </view>
+    <view wx:elif="{{decisionStage === 'countdown'}}" class="decision-motion">
+      <text class="motion-caption">准备开始</text>
+      <text class="countdown-number">{{countdown}}</text>
+      <text class="motion-hint">今天的答案就要出现</text>
+      <view class="cancel-decision" bindtap="onCancelDecision">取消抽选</view>
+    </view>
+
+    <view wx:elif="{{decisionStage === 'rolling'}}" class="decision-motion rolling-state">
+      <text class="motion-caption">正在筛选</text>
+      <text class="rolling-progress">{{decisionCandidateCount}} 个候选 · {{selectedMode.label}} · {{rollingStep}}/{{rollingTotal}}</text>
+      <text class="rolling-name">{{currentFood.name}}</text>
+      <text class="motion-hint">{{currentFood.category}} · {{currentFood.spicyLabel}} · {{currentFood.dietType}}</text>
+      <view class="cancel-decision" bindtap="onCancelDecision">取消抽选</view>
+    </view>
+
+    <view wx:else class="result-content">
+      <view class="result-topline flex-between">
+        <text class="result-kicker">TODAY'S PICK</text>
+        <view class="favorite-state {{isFavorite ? 'active' : ''}}" bindtap="onFavoriteTap">
+          {{feedbackSaving ? '保存中…' : isFavorite ? '已收藏' : '收藏'}}
+        </view>
+      </view>
+      <view class="food-emoji">{{currentFood.emoji}}</view>
+      <text class="food-name">{{currentFood.name}}</text>
+      <text class="food-desc">{{currentFood.desc}}</text>
+      <view class="food-meta-row">
+        <text class="food-meta">{{currentFood.category}}</text>
+        <text class="food-meta">{{currentFood.spicyLabel}}</text>
+        <text class="food-meta">{{currentFood.dietType}}</text>
+        <text wx:if="{{currentFood.cuisine}}" class="food-meta">{{currentFood.cuisine}}</text>
+      </view>
+      <view class="result-disclosure">
+        <button class="result-disclosure-toggle" bindtap="onToggleRecipeDetails" aria-expanded="{{showRecipeDetails}}" aria-controls="selected-recipe-details"><text>食材与做法</text><text>{{showRecipeDetails ? '收起 −' : '展开 ＋'}}</text></button>
+        <view wx:if="{{showRecipeDetails}}" id="selected-recipe-details" class="food-profile-summary">
+        <text>口味：{{currentFood.tasteLabel}}</text>
+        <text>份量：{{currentFood.portionLabel}}</text>
+        <text>{{currentFood.perServingNutritionLabel}}</text>
+        <text wx:if="{{currentFood.nutrition}}" class="estimate-note">营养为对应份量的估算，实际配方、用油和酱料会影响数值。</text>
+        <text class="recipe-section-label">食材</text>
+        <text wx:for="{{recipeDetails.ingredients}}" wx:key="index">{{item}}</text>
+        <text wx:if="{{!recipeDetails.ingredients.length}}" class="estimate-note">食材资料待补充。</text>
+        <block wx:if="{{recipeDetails.preparations.length}}"><text class="recipe-section-label">准备工作</text><text wx:for="{{recipeDetails.preparations}}" wx:key="index">{{index + 1}}. {{item}}</text></block>
+        <text class="recipe-section-label">做法步骤</text>
+        <text wx:for="{{recipeDetails.steps}}" wx:key="index">{{index + 1}}. {{item}}</text>
+        <text wx:if="{{!recipeDetails.steps.length}}" class="estimate-note">做法资料待补充。</text>
+        <block wx:if="{{recipeDetails.notes.length}}"><text class="recipe-section-label">小贴士</text><text wx:for="{{recipeDetails.notes}}" wx:key="index">{{item}}</text></block>
+        <button wx:if="{{currentFood.recipeId}}" class="editor-save open-recipe-button" bindtap="onOpenRecommendedRecipe">打开完整菜谱 →</button>
+        </view>
+      </view>
+      <view wx:if="{{currentFood.recommendation}}" class="result-disclosure">
+        <button class="result-disclosure-toggle" bindtap="onToggleRecommendationDetails" aria-expanded="{{showRecommendationDetails}}" aria-controls="selected-recommendation-details"><text>为什么推荐</text><text>{{showRecommendationDetails ? '收起 −' : '展开 ＋'}}</text></button>
+        <view wx:if="{{showRecommendationDetails}}" id="selected-recommendation-details" class="recommendation-explanation">
+          <text class="explanation-reason">{{currentFood.recommendation.reason}}</text>
+          <text class="estimate-note">{{currentFood.recommendation.source || '推荐依据'}} · {{currentFood.recommendation.label}}</text>
+          <view class="explanation-rows"><view wx:for="{{currentFood.recommendation.scoreRows}}" wx:key="label"><text>{{item.label}}</text><text>{{item.value}}</text></view></view>
+          <text class="estimate-note">分数用于本次排序或抽选，不代表喜欢概率。</text>
+        </view>
+      </view>
+      <view class="after-meal-note">
+        <text class="after-meal-title">先决定，后记账</text>
+        <text class="after-meal-copy">{{filters.people}} 人用餐，吃完后可在“记录”页填写实际总金额。</text>
+      </view>
+      <text class="meal-time">适合：{{currentFood.mealTimeLabel}}</text>
+
+      <view class="feedback-row flex-between">
+        <view class="button-quiet feedback-button {{feedbackLocked ? 'feedback-disabled' : ''}}" bindtap="onDislikeTap">{{feedbackLocked ? '正在换一个…' : '不想吃，换一个'}}</view>
+        <view class="button-quiet feedback-button" bindtap="onFavoriteTap">{{isFavorite ? '取消收藏' : '收藏这个'}}</view>
+      </view>
+
+      <view wx:if="{{!resultConfirmed}}" class="button-primary confirm-button" bindtap="onConfirmEat">就吃它，先记下来</view>
+      <view wx:else class="confirmed-panel">
+        <text class="confirmed-title">已记下，用餐后再补实际金额</text>
+        <view class="history-link" bindtap="onViewHistory">去记录页查看</view>
+      </view>
+      <view class="again-link" bindtap="onStartDecision">再选一个</view>
+    </view>
+  </view>
+
+  <view wx:if="{{recommendationNotice && !accountConstraintsBlocked && decisionStage !== 'loading'}}" class="selection-notice">{{recommendationNotice}}</view>
+
+  <view id="meal-filters" class="surface filter-card">
+    <view class="filter-heading flex-between">
+      <view><text class="section-title">用餐偏好</text><text class="local-caption">口味、人数和忌口，按你的想法来</text></view>
+      <button class="filter-toggle" bindtap="onToggleFilters">{{filtersExpanded ? '收起' : '调整'}}</button>
+    </view>
+    <view wx:if="{{!filtersExpanded}}" class="filter-summary"><text>{{filters.category}}</text><text>{{filters.diet}}</text><text>{{filters.mode === 'fat-loss' ? '为自己安排' : filters.people + ' 人用餐'}}</text><text>{{recentDays ? '近 ' + recentDays + ' 天不重复' : '允许重复'}}</text></view>
+    <view hidden="{{!filtersExpanded}}">
+    <button class="reset-link filter-reset" bindtap="onResetFilters">恢复默认</button>
+    <view wx:if="{{filters.mode !== 'preference'}}" class="preference-editor exclusion-editor">
+      <text class="filter-label">我的忌口</text>
+      <text class="editor-hint">所有推荐模式共用，按已标注食材排除。</text>
+      <text class="editor-field-label">不吃的食材</text>
+      <input class="recommendation-input" maxlength="160" placeholder="例如：花生、虾；以实际配料为准" value="{{preferenceInputs.excludeIngredients}}" data-field="excludeIngredients" bindinput="onPreferenceInput" />
+      <button class="editor-save" bindtap="onSavePreferences">保存忌口</button>
+    </view>
+    <view class="filter-group">
+      <text class="filter-label">分类</text>
+      <scroll-view class="choice-scroll" scroll-x enable-flex>
+        <view
+          wx:for="{{categories}}"
+          wx:key="*this"
+          class="choice-chip {{filters.category === item ? 'active' : ''}}"
+          data-value="{{item}}"
+          bindtap="onCategoryTap"
+        >{{item}}</view>
+      </scroll-view>
+    </view>
+
+    <view class="filter-group">
+      <text class="filter-label">辣度上限</text>
+      <scroll-view class="choice-scroll" scroll-x enable-flex>
+        <view
+          wx:for="{{spicyOptions}}"
+          wx:key="key"
+          class="choice-chip {{filters.maxSpicy === item.key ? 'active' : ''}}"
+          data-value="{{item.key}}"
+          bindtap="onSpicyTap"
+        >{{item.label}}</view>
+      </scroll-view>
+    </view>
+
+    <view class="filter-group">
+      <text class="filter-label">荤素</text>
+      <view class="choice-row">
+        <view
+          wx:for="{{dietOptions}}"
+          wx:key="*this"
+          class="choice-chip {{filters.diet === item ? 'active' : ''}}"
+          data-value="{{item}}"
+          bindtap="onDietTap"
+        >{{item}}</view>
+      </view>
+    </view>
+
+    <view class="filter-group">
+      <text class="filter-label">用餐时段</text>
+      <scroll-view class="choice-scroll" scroll-x enable-flex>
+        <view
+          wx:for="{{mealTimeOptions}}"
+          wx:key="*this"
+          class="choice-chip {{filters.mealTime === item ? 'active' : ''}}"
+          data-value="{{item}}"
+          bindtap="onMealTimeTap"
+        >{{item}}</view>
+      </scroll-view>
+    </view>
+
+    <view wx:if="{{filters.mode !== 'fat-loss'}}" class="people-row flex-between">
+      <view>
+        <text class="filter-label people-label">用餐人数</text>
+        <text class="people-caption">用于匹配更合适的用餐场景</text>
+      </view>
+      <view class="stepper">
+        <view class="stepper-button {{filters.people <= 1 ? 'disabled' : ''}}" bindtap="onPeopleMinus">−</view>
+        <text class="stepper-value">{{filters.people}} 人</text>
+        <view class="stepper-button {{filters.people >= 99 ? 'disabled' : ''}}" bindtap="onPeoplePlus">+</view>
+      </view>
+    </view>
+    </view>
+    <text wx:if="{{ingredientExcludedCount}}" class="editor-hint">因命中忌口或食材资料不全，已排除 {{ingredientExcludedCount}} 项。</text>
+    <text wx:if="{{filters.mode === 'fat-loss' && isPersonalNutritionReady}}" class="editor-hint">筛选条件随你的身体资料与餐次更新。仅推荐份量和营养资料完整的菜肴与主食。</text>
+  </view>
+
+  <view wx:if="{{filters.mode === 'preference'}}" id="preference-settings" class="surface preference-card">
+    <view class="profile-heading">
+      <view class="profile-symbol preference-symbol">心</view>
+      <view class="profile-heading-copy"><text class="profile-kicker">从喜欢出发</text><text class="section-title">我的口味偏好</text></view>
+      <text class="profile-badge">{{favoritesCount}} 项收藏</text>
+      <button class="preference-toggle" bindtap="onTogglePreferences" aria-expanded="{{preferenceExpanded}}" aria-label="{{preferenceExpanded ? '收起口味偏好设置' : '展开口味偏好设置'}}">{{preferenceExpanded ? '收起 ↑' : '展开 ↓'}}</button>
+    </view>
+    <text class="profile-intro">告诉我们你爱吃什么，联网时会结合账号收藏、评分和近期反馈推荐。</text>
+    <view wx:if="{{preferenceSummary}}" class="preference-summary"><text>当前偏爱</text><text>{{preferenceSummary}}</text></view>
+    <view hidden="{{!preferenceExpanded}}">
+    <text class="editor-field-label">喜欢的口味</text>
+    <input class="recommendation-input" maxlength="160" placeholder="例如：清淡、酸甜、香辣" value="{{preferenceInputs.tastes}}" data-field="tastes" bindinput="onPreferenceInput" />
+    <text class="editor-field-label">喜欢的食材</text>
+    <input class="recommendation-input" maxlength="160" placeholder="例如：鸡肉、番茄、豆腐" value="{{preferenceInputs.ingredients}}" data-field="ingredients" bindinput="onPreferenceInput" />
+    <text class="editor-field-label">喜欢的菜系</text>
+    <input class="recommendation-input" maxlength="160" placeholder="例如：川菜、粤菜、家常菜" value="{{preferenceInputs.cuisines}}" data-field="cuisines" bindinput="onPreferenceInput" />
+    <text class="editor-field-label">不吃的食材（所有模式生效）</text>
+    <input class="recommendation-input" maxlength="160" placeholder="例如：花生、虾；以实际配料为准" value="{{preferenceInputs.excludeIngredients}}" data-field="excludeIngredients" bindinput="onPreferenceInput" />
+    <text class="editor-hint">多个选项用顿号或逗号分隔，保存后生效。</text>
+    <button class="editor-save" bindtap="onSavePreferences">保存我的偏好</button>
+    </view>
+  </view>
+
+  <view wx:if="{{filters.mode === 'fat-loss'}}" id="body-profile" class="surface body-profile-card">
+    <view class="profile-heading">
+      <view class="profile-symbol body-symbol">衡</view>
+      <view class="profile-heading-copy"><text class="profile-kicker">仅本机保存</text><text class="section-title">我的身体资料</text></view>
+      <button class="preference-toggle body-profile-toggle" bindtap="onToggleBodyProfile" aria-label="{{bodyProfileExpanded ? '收起我的身体资料' : '展开我的身体资料'}}" aria-expanded="{{bodyProfileExpanded}}" aria-controls="body-profile-details">{{bodyProfileExpanded ? '收起 −' : '展开 ＋'}}</button>
+    </view>
+    <view wx:if="{{bodyProfileExpanded}}" id="body-profile-details">
+    <view wx:if="{{bodyProfileEditing || !bodyPlan || bodyPlan.status !== 'ready'}}">
+      <text class="profile-intro">填写身高、体重和日常活动，先估算你的每日目标，再安排这一餐。适用于成年人。</text>
+      <view class="body-input-grid">
+        <view><text class="editor-field-label">身高（cm）</text><input class="recommendation-input" type="digit" maxlength="6" placeholder="例如 165" value="{{bodyInputs.heightCm}}" data-field="heightCm" bindinput="onBodyInput" /></view>
+        <view><text class="editor-field-label">体重（kg）</text><input class="recommendation-input" type="digit" maxlength="6" placeholder="例如 60" value="{{bodyInputs.weightKg}}" data-field="weightKg" bindinput="onBodyInput" /></view>
+        <view><text class="editor-field-label">年龄（岁）</text><input class="recommendation-input" type="number" maxlength="3" placeholder="例如 28" value="{{bodyInputs.age}}" data-field="age" bindinput="onBodyInput" /></view>
+        <view><text class="editor-field-label">目标体重（kg，选填）</text><input class="recommendation-input" type="digit" maxlength="6" placeholder="留空也可估算" value="{{bodyInputs.targetWeightKg}}" data-field="targetWeightKg" bindinput="onBodyInput" /></view>
+      </view>
+      <view class="body-option-group">
+        <text class="editor-field-label">计算用性别</text>
+        <view class="body-choice-row"><button wx:for="{{bodySexOptions}}" wx:key="key" class="body-option {{bodyInputs.sex === item.key ? 'active' : ''}}" data-field="sex" data-value="{{item.key}}" bindtap="onBodyOption">{{item.label}}</button></view>
+      </view>
+      <view class="body-option-group">
+        <text class="editor-field-label">日常活动量</text>
+        <view class="body-choice-grid"><button wx:for="{{activityOptions}}" wx:key="key" class="body-option {{bodyInputs.activityLevel === item.key ? 'active' : ''}}" data-field="activityLevel" data-value="{{item.key}}" bindtap="onBodyOption">{{item.label}}</button></view>
+      </view>
+      <view class="body-option-group">
+        <text class="editor-field-label">当前目标</text>
+        <view class="body-choice-row"><button wx:for="{{goalOptions}}" wx:key="key" class="body-option {{bodyInputs.goal === item.key ? 'active' : ''}}" data-field="goal" data-value="{{item.key}}" bindtap="onBodyOption">{{item.label}}</button></view>
+      </view>
+      <view class="body-option-group">
+        <text class="editor-field-label">适用情况</text>
+        <view class="body-choice-row"><button wx:for="{{specialStatusOptions}}" wx:key="key" class="body-option {{bodyInputs.specialStatus === item.key ? 'active' : ''}}" data-field="specialStatus" data-value="{{item.key}}" bindtap="onBodyOption">{{item.label}}</button></view>
+      </view>
+      <text wx:if="{{bodyInputError}}" class="profile-error">{{bodyInputError}}</text>
+      <text wx:elif="{{bodyPlan && bodyPlan.status === 'unsupported'}}" class="profile-error">{{bodyPlan.notice}}</text>
+      <text wx:if="{{bodyProfileDirty}}" class="profile-draft-note">资料尚未保存，保存后重新计算推荐目标。</text>
+      <button class="profile-save" bindtap="onSaveBodyProfile">保存资料并估算目标</button>
+      <button wx:if="{{bodyPlan && bodyPlan.status === 'ready'}}" class="profile-cancel" bindtap="onCancelBodyEdit">取消修改</button>
+    </view>
+    <view wx:else class="body-target-summary">
+      <text class="body-summary-line">{{bodyProfile.heightCm}} cm · {{bodyProfile.weightKg}} kg · {{bodyProfile.age}} 岁</text>
+      <view class="daily-energy-target"><text class="target-label">每日能量目标 · {{bodyPlan.goalLabel}}</text><view><text class="target-value">{{bodyPlan.dailyEnergyKcal}}</text><text class="target-unit">千卡 / 天</text></view><text class="target-subline">根据身体资料与活动量进行本地估算</text></view>
+      <view class="body-metric-grid"><view><text>BMI</text><text>{{bodyPlan.bmiText}}</text></view><view><text>每日蛋白质</text><text>{{bodyPlan.dailyProteinG}} g</text></view><view><text>每日纤维</text><text>{{bodyPlan.dailyFiberG}} g</text></view></view>
+      <view class="meal-target-panel"><text class="meal-target-title">{{filters.mealTime === '不限' ? '当前按午餐预算' : personalizedMeal.mealTime + '预算'}}</text><text class="meal-target-energy">约 {{personalizedMeal.mealEnergyKcal}} 千卡 / 人</text><text class="meal-target-note">一人用餐 · 菜品份量与搭配会共同参与计算</text></view>
+      <text wx:if="{{bodyPlan.notice}}" class="estimate-note">{{bodyPlan.notice}}</text>
+      <view class="profile-actions"><button bindtap="onEditBodyProfile">修改身体资料</button><button class="profile-clear" bindtap="onClearBodyProfile">清除资料</button></view>
+    </view>
+    </view>
+  </view>
+
+  <view class="recommendation-helpers">
+    <button bindtap="onGoAssistant"><text>饮食助手</text><text>说说食材和想法</text></button>
+    <button bindtap="onGoMenu"><text>逛逛菜单</text><text>自己找一道喜欢的</text></button>
+  </view>
+
+  <view wx:if="{{filters.mode === 'fat-loss'}}" class="surface nutrition-planning-card">
+    <view class="planning-heading"><text class="profile-kicker">从一餐到一天</text><text class="section-title">饮食规划</text><text class="planning-source">{{aiCapabilityText}}</text></view>
+    <text class="profile-intro">先按菜谱营养生成搭配，再让 AI 解释这餐和一天的安排。身体描述可在单独确认后交给 AI 整理。</text>
+    <text wx:if="{{nutritionAiNotice}}" class="estimate-note">{{nutritionAiNotice}}</text>
+    <view class="planning-actions">
+      <button disabled="{{!isPersonalNutritionReady || accountConstraintsBlocked}}" bindtap="onBuildMealSuggestion"><text class="planning-action-symbol">餐</text><text class="planning-action-title">这一餐怎么搭</text><text class="planning-action-copy">菜品、份量与依据</text></button>
+      <button disabled="{{!isPersonalNutritionReady || accountConstraintsBlocked}}" bindtap="onBuildDayPlan"><text class="planning-action-symbol">日</text><text class="planning-action-title">安排一天饮食</text><text class="planning-action-copy">按餐次分配目标</text></button>
+    </view>
+    <text wx:if="{{!isPersonalNutritionReady}}" class="editor-hint">保存身体资料后即可生成搭配与一日计划。</text>
+    <button class="goal-chat-toggle" bindtap="onToggleGoalChat"><text>聊聊我的身体与目标</text><text>{{goalChatVisible ? '收起 −' : '填写 ＋'}}</text></button>
+    <view wx:if="{{goalChatVisible}}" class="goal-chat-panel">
+      <text class="editor-hint">例如：我 28 岁，女性，身高 165 cm，体重 60 kg，平时久坐，想温和减脂。</text>
+      <textarea class="goal-chat-input" maxlength="800" auto-height placeholder="说说你的身高、体重和目标…" value="{{goalChatMessage}}" bindinput="onGoalChatInput" />
+      <button class="editor-save" bindtap="onAnalyzeGoalChat">整理成身体资料</button>
+      <button class="editor-save" loading="{{nutritionAiBusy}}" disabled="{{nutritionAiBusy}}" bindtap="onAnalyzeGoalChatWithAI">确认后用 AI 整理</button>
+      <text class="estimate-note">仅在你确认后发送当次描述，身体档案继续保存在本机；识别结果需核对后填入、保存。</text>
+      <view wx:if="{{goalChatPreview}}" class="goal-chat-preview">
+        <text class="planning-result-title">请核对识别结果</text>
+        <text class="editor-hint">{{goalChatPreview.summary}}</text>
+        <view wx:for="{{goalChatPreview.changes}}" wx:key="label" class="goal-chat-change"><text>{{item.label}}</text><text>{{item.displayValue || item.value}}</text></view>
+        <text class="estimate-note">填入后仍需核对并保存，才会更新推荐目标。</text>
+        <button wx:if="{{goalChatPreview.changes.length}}" class="editor-save" bindtap="onApplyGoalChat">填入身体资料</button>
+      </view>
+    </view>
+    <view wx:if="{{nutritionMealSuggestion}}" class="planning-result">
+      <view class="planning-result-heading"><text class="planning-result-title">这一餐的搭配</text><text wx:if="{{nutritionMealSuggestion.items.length}}">约 {{nutritionMealSuggestion.energyKcal}} 千卡</text></view>
+      <view wx:for="{{nutritionMealSuggestion.items}}" wx:key="id" class="planning-food-row"><text class="planning-food-emoji">{{item.emoji}}</text><view><text class="planning-food-name">{{item.name}}</text><text class="planning-food-portion">{{item.portionLabel}}</text></view></view>
+      <text wx:if="{{nutritionMealSuggestion.notice}}" class="estimate-note">{{nutritionMealSuggestion.notice}}</text>
+      <button wx:if="{{nutritionMealSuggestion.items.length}}" class="editor-save" loading="{{nutritionAiBusy}}" disabled="{{nutritionAiBusy || accountConstraintsBlocked}}" bindtap="onExplainMealWithAI">AI 解释这餐搭配</button>
+      <text wx:if="{{aiMealExplanation}}" class="estimate-note">搭配说明：{{aiMealExplanation}}</text>
+    </view>
+    <view wx:if="{{nutritionDayPlan}}" class="planning-result day-plan-result">
+      <view class="planning-result-heading"><text class="planning-result-title">一天的饮食安排</text><text wx:if="{{nutritionDayPlan.totalEnergyKcal > 0}}">合计约 {{nutritionDayPlan.totalEnergyKcal}} 千卡</text></view>
+      <text wx:if="{{nutritionDayPlan.partial}}" class="plan-partial-label">部分餐次还需补齐，请查看各餐说明。</text>
+      <view wx:for="{{nutritionDayPlan.meals}}" wx:for-item="meal" wx:key="label" class="day-plan-meal">
+        <view class="day-plan-meal-heading"><text>{{meal.label}}</text><text>约 {{meal.energyKcal}} 千卡</text></view>
+        <view wx:for="{{meal.items}}" wx:for-item="dish" wx:key="id" class="planning-food-row"><text class="planning-food-emoji">{{dish.emoji}}</text><view><text class="planning-food-name">{{dish.name}}</text><text class="planning-food-portion">{{dish.portionLabel}}</text></view></view>
+        <text wx:if="{{meal.notice}}" class="estimate-note">{{meal.notice}}</text>
+      </view>
+      <text wx:if="{{nutritionDayPlan.notice}}" class="estimate-note">{{nutritionDayPlan.notice}}</text>
+      <button wx:if="{{nutritionDayPlan.totalEnergyKcal > 0}}" class="editor-save" loading="{{nutritionAiBusy}}" disabled="{{nutritionAiBusy || accountConstraintsBlocked}}" bindtap="onExplainDayWithAI">AI 解释一天安排</button>
+      <text wx:if="{{aiDayExplanation}}" class="estimate-note">一天安排说明：{{aiDayExplanation}}</text>
+    </view>
+  </view>
+  <view class="home-information">
+    <button class="home-information-toggle" bindtap="onToggleRecommendationInfo" aria-expanded="{{recommendationInfoExpanded}}"><text>选餐说明与隐私</text><text>{{recommendationInfoExpanded ? '收起' : '查看'}}</text></button>
+    <view wx:if="{{recommendationInfoExpanded}}" class="home-information-content">
+      <text>{{selectedMode.description}}</text>
+      <text>推荐会结合你的口味、忌口和反馈。账号饮食限制核对完成后，可在本次使用期间离线选餐；菜单也支持查看已保存的菜谱。</text>
+      <text>身体资料保存在本机。只有在你单独确认后，才会将当次身体与目标描述交给 AI 整理。</text>
+      <text>菜谱会在登录后自动更新，食材和营养资料以菜谱详情为准。</text>
+      <button loading="{{catalogLoading}}" disabled="{{catalogLoading || onlineSignalsLoading}}" bindtap="onRefreshRecipeCatalog">重新加载菜谱</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,2 @@
+@import "../../styles/cloud.wxss";
+.route-message { margin-top: 36rpx; padding: 40rpx; text-align: center; }

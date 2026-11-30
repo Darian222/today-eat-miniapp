@@ -1,0 +1,66 @@
+<view class="page-shell profile-page">
+  <view class="ui-topline"><text class="ui-kicker">今天吃食 / 我的口味档案</text><text class="ui-status"><text class="ui-dot"></text>{{busy ? '正在同步' : connected ? '已登录' : loggedIn ? '等待同步' : '尚未登录'}}</text></view>
+  <view class="profile-hero"><view class="profile-avatar">食</view><view class="profile-hero-copy"><text class="profile-welcome">{{connected ? '每一种偏爱，都值得记住' : '收藏喜欢的，照顾自己的'}}</text><text class="profile-name">{{connected ? user.nickname : '我的口味档案'}}</text><text class="profile-identity">{{connected ? (authMode === 'wechat' ? '微信登录 · 普通用户' : '访客调试 · 普通用户') : '微信登录后管理偏好与收藏'}}</text></view></view>
+  <view wx:if="{{connected}}" class="profile-metrics"><view><text>{{favorites.length}}</text><text>在线收藏</text></view><view><text>{{history.length}}</text><text>最近制作</text></view><view><text>{{behaviorCount}}</text><text>累计反馈</text></view></view>
+  <view class="surface cloud-card service-card">
+    <view class="service-card-heading"><view><text class="section-title">{{loggedIn ? '我的在线资料' : '开启你的口味档案'}}</text><text class="cloud-hint">{{loggedIn ? '偏好、收藏与记录随你的账号保存' : '微信登录后，自动同步偏好与收藏'}}</text></view></view>
+    <button wx:if="{{loggedIn || busy}}" class="cloud-button" loading="{{busy}}" disabled="{{busy || saving || profileSaving || deleting}}" bindtap="onConnect">{{busy ? '正在同步个人资料' : '刷新个人资料'}}</button>
+    <button wx:else class="cloud-button" bindtap="onLogin">微信登录</button>
+    <view wx:if="{{status}}" class="cloud-hint">{{status}}</view><view wx:if="{{error}}" class="cloud-error">{{error}}</view>
+    <text wx:if="{{nicknameDirty || preferenceDirty}}" class="draft-notice">有修改尚未保存，请在对应位置保存或取消。</text>
+  </view>
+  <block wx:if="{{connected}}">
+    <view class="profile-account-row"><text>账号 #{{user.id}} · 展示昵称由你填写</text><button bindtap="onToggleNickname" disabled="{{busy || saving || profileSaving || deleting}}">{{editingNickname ? '收起编辑 ↑' : '修改称呼 ›'}}</button></view>
+    <view wx:if="{{editingNickname}}" class="surface cloud-card">
+      <text class="section-title">一个你喜欢的称呼</text>
+      <text class="cloud-hint">{{authMode === 'wechat' ? '微信登录 · 普通用户' : '访客调试 · 普通用户'}}。小程序账号不能进入管理员工作台。</text>
+      <text class="cloud-label">展示昵称（可选，自行填写）</text>
+      <input class="cloud-input" value="{{nickname}}" bindinput="onNicknameInput" maxlength="24" placeholder="用你喜欢的称呼，不必填写真实姓名" disabled="{{busy || saving || profileSaving || deleting}}" />
+      <text wx:if="{{nicknameDirty}}" class="draft-notice">昵称尚未保存</text>
+      <button class="cloud-button" bindtap="onSaveNickname" loading="{{profileSaving}}" disabled="{{busy || saving || profileSaving || deleting}}">保存展示昵称</button>
+      <button wx:if="{{nicknameDirty}}" class="draft-cancel" bindtap="onCancelNicknameEdit" disabled="{{busy || saving || profileSaving || deleting}}">取消昵称修改</button>
+      <text class="cloud-hint">这不是自动获取的微信昵称，可以不填写真实姓名。</text>
+    </view>
+
+    <view class="ui-section"><view><text class="ui-section-title">我的厨房收藏夹</text><text class="ui-section-copy">喜欢的味道，下次更好找。</text></view><button class="library-refresh" bindtap="onRefreshLibrary" disabled="{{busy || saving || profileSaving || deleting}}">刷新 ↻</button></view>
+    <view class="ui-segmented library-tabs"><button class="{{libraryTab === 'favorites' ? 'active' : ''}}" data-tab="favorites" bindtap="onLibraryTab">收藏 {{favorites.length}}</button><button class="{{libraryTab === 'history' ? 'active' : ''}}" data-tab="history" bindtap="onLibraryTab">制作记录</button><button class="{{libraryTab === 'dislikes' ? 'active' : ''}}" data-tab="dislikes" bindtap="onLibraryTab">暂不推荐</button></view>
+    <view class="profile-library">
+      <block wx:if="{{libraryTab === 'favorites'}}"><view wx:for="{{favorites}}" wx:key="id" class="surface cloud-card cloud-recipe" data-id="{{item.id}}" bindtap="onDetail"><view class="library-dish"><view class="ui-plate">{{item.emoji}}</view></view><view class="cloud-info"><text class="cloud-name">{{item.name}}</text><text class="cloud-meta">{{item.enabled ? item.cuisine : '已下架'}} · {{item.cookingTime}}分钟</text></view><text class="library-arrow">↗</text></view><view wx:if="{{!favorites.length}}" class="cloud-empty"><view class="ui-empty-symbol">♡</view><text class="ui-empty-title">把喜欢的味道，先收藏起来</text><text>在菜谱详情轻点收藏，下次就能在这里找到。</text></view></block>
+      <block wx:if="{{libraryTab === 'history'}}"><view wx:for="{{history}}" wx:key="id" class="surface cloud-card history-tile" data-id="{{item.recipe.id}}" bindtap="onDetail"><text class="history-mark">✓</text><view><text class="cloud-name">{{item.recipe.name}}</text><text class="cloud-meta">{{item.dateText}}</text></view><text class="library-arrow">↗</text></view><view wx:if="{{!history.length}}" class="cloud-empty"><view class="ui-empty-symbol">◷</view><text class="ui-empty-title">等你留下第一份厨房记忆</text><text>在菜谱详情点击“我做过了”即可记录。</text></view></block>
+      <block wx:if="{{libraryTab === 'dislikes'}}"><view wx:for="{{dislikes}}" wx:key="id" class="surface cloud-card cloud-row dislike-tile"><text>{{item.name}}</text><button size="mini" data-id="{{item.id}}" disabled="{{busy || saving || profileSaving || deleting}}" bindtap="onRestore">恢复推荐</button></view><view wx:if="{{!dislikes.length}}" class="cloud-empty"><view class="ui-empty-symbol">✓</view><text class="ui-empty-title">没有暂不推荐的菜谱</text><text>不喜欢的味道可以屏蔽，也随时可以恢复。</text></view></block>
+    </view>
+
+    <view class="surface cloud-card">
+      <text class="ui-number">TASTE PROFILE / 长期设置</text><text class="ui-section-title">照顾你的每一种口味</text><text class="cloud-hint">喜欢的菜系影响排序；忌口与过敏原优先执行。</text>
+      <view class="preference-heading"><text class="cloud-label">喜欢的菜系</text><text class="preference-count">可多选 · 已选 {{preference.cuisines.length}}</text></view>
+      <checkbox-group bindchange="onCuisines">
+        <view class="preference-grid" id="cuisine-options">
+          <label wx:for="{{cuisineChoices}}" wx:key="name" class="preference-option {{item.checked ? 'selected' : ''}} {{!cuisinesExpanded && index >= 9 && !item.checked ? 'preference-option-hidden' : ''}}">
+            <checkbox value="{{item.name}}" checked="{{item.checked}}" disabled="{{busy || saving || profileSaving || deleting}}" color="#5B734B" /><text>{{item.name}}</text>
+          </label>
+        </view>
+      </checkbox-group>
+      <button wx:if="{{cuisineChoices.length > 9}}" class="preference-expand" bindtap="onToggleCuisines" disabled="{{busy || saving || profileSaving || deleting}}" aria-expanded="{{cuisinesExpanded}}" aria-controls="cuisine-options">{{cuisinesExpanded ? '收起其他菜系 −' : '展开全部菜系（' + cuisineChoices.length + '）＋'}}</button>
+      <text class="cloud-label">过敏原（排除已标注的菜谱）</text>
+      <checkbox-group bindchange="onAllergies">
+        <view class="preference-grid allergy-grid">
+          <label wx:for="{{allergyChoices}}" wx:key="name" class="preference-option {{item.checked ? 'selected' : ''}}">
+            <checkbox value="{{item.name}}" checked="{{item.checked}}" disabled="{{busy || saving || profileSaving || deleting}}" color="#BB5433" /><text>{{item.name}}</text>
+          </label>
+        </view>
+      </checkbox-group>
+      <text class="cloud-copy">食材和调味品品牌可能有差异，请核对包装；未标注不代表不含过敏原。</text>
+      <view class="preference-row"><text>辣度上限</text><picker range="{{spicyOptions}}" value="{{preference.maxSpicy}}" bindchange="onSpicy" disabled="{{busy || saving || profileSaving || deleting}}">{{spicyOptions[preference.maxSpicy]}} ▾</picker></view>
+      <view class="preference-row"><text>饮食类型</text><picker range="{{dietOptions}}" value="{{dietIndex}}" bindchange="onDiet" disabled="{{busy || saving || profileSaving || deleting}}">{{dietOptions[dietIndex]}} ▾</picker></view>
+      <view class="preference-row"><text>通常用餐人数</text><input type="number" maxlength="2" value="{{preference.people}}" bindinput="onPeople" disabled="{{busy || saving || profileSaving || deleting}}" /></view>
+      <view class="preference-row"><text>近期制作去重</text><picker range="{{avoidOptions}}" value="{{avoidIndex}}" bindchange="onAvoid" disabled="{{busy || saving || profileSaving || deleting}}">{{preference.avoidDays}} 天 ▾</picker></view>
+      <text wx:if="{{preferenceDirty}}" class="draft-notice">偏好尚未保存，当前推荐仍使用已保存的设置。</text>
+      <button class="cloud-button" loading="{{saving}}" disabled="{{busy || saving || profileSaving || deleting}}" bindtap="onSave">保存偏好</button>
+      <button wx:if="{{preferenceDirty}}" class="draft-cancel" bindtap="onCancelPreferenceEdit" disabled="{{busy || saving || profileSaving || deleting}}">取消偏好修改</button>
+    </view>
+    <view class="profile-privacy"><text class="section-title">你掌控自己的在线数据</text><text class="cloud-hint">管理员可查看账号编号、展示昵称、登录时间、你填写的偏好与菜谱使用记录，用于推荐和系统管理；不获取手机号、微信头像，旧版菜单备份和账目不上传。小程序账号不能进入管理员工作台。</text></view>
+    <view wx:if="{{authMode === 'wechat'}}" class="cloud-hint">已使用微信账号登录。同一微信账号在同一小程序和服务中可恢复在线偏好与收藏；原本地用餐记录不自动同步。</view>
+    <view wx:else class="cloud-hint">当前为访客调试模式。清理微信数据会丢失访客凭据，不支持跨设备同步登录。旧访客数据不会自动合并到微信账号。</view>
+    <button class="danger-button" bindtap="onDeleteAccount" loading="{{deleting}}" disabled="{{busy || saving || profileSaving || deleting}}">删除我的在线数据</button>
+  </block>
+</view>
